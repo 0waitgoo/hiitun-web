@@ -15,7 +15,7 @@ The overview below is the full text of https://media.hiitun.top/llms.txt, follow
 
 ## Platforms
 
-- 15 platforms: Douyin, Xiaohongshu, Bilibili, Weibo, Zhihu, Toutiao, Baijiahao, WeChat Video, WeChat Official Account, X (Twitter), Instagram, Facebook, YouTube, TikTok, Telegram
+- 15 platforms: Douyin, Xiaohongshu, Bilibili, Weibo, Zhihu, Toutiao, Kuaishou, WeChat Video, WeChat Official Account, X (Twitter), Instagram, Facebook, YouTube, TikTok, Telegram
 
 ## Plans (USD)
 
