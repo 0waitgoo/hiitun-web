@@ -2,12 +2,25 @@
 
 > 盒豚生活是微信公众号，提供全平台查券返利服务：查商家隐藏优惠券、返佣金、全平台比价。查券和比价服务免费。
 
-## 官网
+## 开始使用
 
-- https://www.hiitun.top/
-- 常见问题：https://www.hiitun.top/faq.html
-- 使用教程：https://www.hiitun.top/how-it-works.html
-- 服务条款：https://www.hiitun.top/terms.html
+- [使用教程](https://www.hiitun.top/how-it-works.md)：三步学会查券返利——关注公众号、复制商品链接发给公众号、领券下单。
+- [常见问题](https://www.hiitun.top/faq.md)：盒豚生活是什么、支持哪些平台、查券是否收费等常见疑问解答。
+
+## 查券与比价
+
+- [使用教程：各平台怎么查](https://www.hiitun.top/how-it-works.md)：淘宝、京东、拼多多、抖音、唯品会的操作方法。
+- [常见问题：查券与比价](https://www.hiitun.top/faq.md)：怎么查券、羊毛群里的商品能不能返、“找+商品名”怎么比价。
+
+## 返利与提现
+
+- [常见问题：返利与提现](https://www.hiitun.top/faq.md)：返利怎么算、每月 25 日到账、到账后怎么提现、支持支付宝还是微信、提现是否收费。
+- [服务条款：下单与返利](https://www.hiitun.top/terms.md)：返利按阿里平台相关规则核算，按月于每月 25 日结算；订单取消、退款、退货或未满足平台条件时，返利可能无法产生或被调整。
+
+## 规则与服务
+
+- [服务条款](https://www.hiitun.top/terms.md)：服务内容、下单与返利、费用、退款政策、使用规范、违约责任、第三方服务、服务变更与责任、联系方式。
+- [常见问题：联系客服](https://www.hiitun.top/faq.md)：服务咨询电话 15813327359，经营主体佛山市南海区合豚互联网服务部。
 
 ## 支持的平台
 
@@ -37,3 +50,8 @@
 ## 经营主体
 
 佛山市南海区合豚互联网服务部。
+
+## 可选
+
+- [完整文档（llms-full.txt）](https://www.hiitun.top/llms-full.txt)：产品介绍、使用流程、返利规则与关键文档的完整内容，供智能体一次读取。
+- [盒豚生活官网](https://www.hiitun.top/)：网站首页。
