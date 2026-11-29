@@ -1,0 +1,674 @@
+# HIITUN Matrix — Full Documentation
+
+> HIITUN Matrix is a desktop workspace for Windows and macOS that manages multiple social media accounts from one place. Log in once per account, write once with built-in AI or your own AI API, and publish to 15 platforms. Drafts, content and account tokens stay on the local device by default.
+
+This file contains the full text of the HIITUN Matrix documentation, so an AI agent can read it in one fetch. For the link index, see https://media.hiitun.top/llms.txt.
+
+The overview below is the full text of https://media.hiitun.top/llms.txt, followed by the full text of each linked document.
+
+
+---
+
+# HIITUN Matrix
+
+> HIITUN Matrix is a desktop workspace for Windows and macOS that manages multiple social media accounts from one place. Log in once per account, write once with built-in AI or your own AI API, and publish to 15 platforms. Drafts, content and account tokens stay on the local device by default.
+
+## Platforms
+
+- 15 platforms: Douyin, Xiaohongshu, Bilibili, Weibo, Zhihu, Toutiao, Baijiahao, WeChat Video, WeChat Official Account, X (Twitter), Instagram, Facebook, YouTube, TikTok, Telegram
+
+## Plans (USD)
+
+- Explore: free, 3 platform accounts, 1 automation profile, 0 starting points
+- Standard: $19 per month, 50 platform accounts, 8 automation profiles, 500 points per paid billing cycle
+- Pro: $99 one-time payment, permanent activation, 50 platform accounts, 8 automation profiles, 3,000 points once
+- Standard and Pro have the same features; only the payment method differs.
+- Points: $1 buys 1,000 points in the app. Built-in AI costs 1 point per successful generation or rewrite. Using your own AI API costs no points; you pay the provider directly.
+- Plans cover software use only; third-party API fees are separate.
+
+## Download
+
+- Windows x64 and macOS (Apple Silicon and Intel) installers are available on the website and as direct GitHub Releases downloads, no account needed.
+- The macOS installers are currently unsigned and not notarized by Apple.
+
+## Documentation
+
+- [HIITUN Matrix — Product Overview](https://media.hiitun.top/en.md): What HIITUN Matrix does, the 15 supported platforms, the three-step workflow, local-first data, download links, plans and FAQ.
+- [Account / Log in](https://media.hiitun.top/account.md): Sign in with the HIITUN account email and password registered in the desktop app; buy or manage Standard and Pro memberships.
+- [Privacy Policy](https://media.hiitun.top/privacy-policy-en.md): What information HIITUN processes, local storage, AI and platform disclosures, retention, and U.S. privacy rights.
+- [Terms of Service](https://media.hiitun.top/terms-en.md): Plans, prices, renewal and cancellation, refunds, user conduct, and third-party platform terms.
+
+## Optional
+
+- [HIITUN 多账号运营工作台 (Chinese)](https://media.hiitun.top/index.md): Chinese version of the product overview: features, platforms, plans and FAQ.
+- [Privacy Policy (Chinese)](https://media.hiitun.top/privacy-policy.md): Chinese version of the Privacy Policy.
+- [Terms of Service (Chinese)](https://media.hiitun.top/terms.md): Chinese version of the Terms of Service.
+- [Product Hunt launch](https://www.producthunt.com/posts/hiitun-matrix): HIITUN Matrix on Product Hunt.
+
+
+---
+
+## Product Overview (English)
+
+Source: https://media.hiitun.top/en.md
+
+# HIITUN Multi-Account Media Workspace
+
+> Sign in once to connect Chinese and global platforms, publish with AI, and choose a monthly plan for your account volume.
+
+## One account, manage every platform
+
+Sign in once, connect Chinese and global platforms, and use AI to create and publish with fewer switches.
+
+- 15 Chinese and global platforms
+- AI content generation and publishing
+- Free to start
+- Three plans, upgrade anytime
+
+## Chinese and global platforms, in one workspace
+
+15 platforms, one view of account status and publishing. Available capabilities depend on platform authorization.
+
+### Chinese platforms (9)
+
+- Douyin
+- Xiaohongshu
+- WeChat Video (WeChat Channels)
+- WeChat Official Account
+- Weibo
+- Bilibili
+- Toutiao
+- Zhihu
+- Kuaishou
+
+### Global platforms (6)
+
+- X (formerly Twitter)
+- Facebook
+- Instagram
+- YouTube
+- TikTok
+- Telegram
+
+## Sign in once, the full workflow
+
+Accounts, AI tasks, and publishing queues in one app: Home, platform accounts, AI automation, publishing history, and settings.
+
+- Platform account center: connect accounts and view account status and publishing health.
+- AI automation: content generation, platform adaptation, and an automated publishing queue.
+
+Interface preview below uses sample data, not real accounts.
+
+### Interface preview (sample data)
+
+- Account workspace: 8 of 10 connected accounts, 2 of 2 workspace profiles, 14 local drafts saved on this device.
+- Connected accounts: 12 platform accounts across 6 platforms; 10 healthy connections, 2 need attention (re-sign-in).
+- AI automation: 3 tasks running today; 8 items in the automated publishing queue.
+- Sample accounts: X @hiitun_matrix (healthy), Instagram @hiitun_daily (healthy), YouTube HIITUN Channel (healthy), TikTok HIITUN Studio (needs attention).
+
+## Three steps, to get started
+
+1. **Connect accounts** — Connect accounts and choose a workspace profile. Limits follow your plan.
+2. **Prepare content** — Organize content, add AI when needed. Stored locally.
+3. **Review and publish** — Check accounts, confirm publishing. You confirm.
+
+## Your content stays on your own device
+
+Drafts and assets stay local; platforms and AI connect when you act.
+
+- **Stored locally** — Drafts, assets, and settings stay on-device.
+- **Sent when you act** — Connect platforms when you act.
+- **Use your chosen AI** — AI requests go only to your chosen provider.
+
+Accounts, subscriptions, and website logs follow the Privacy Policy.
+
+## Download HIITUN v0.1.24
+
+Choose the installer for your computer.
+
+- **Windows x64** (Windows 10 / 11, .exe, 264 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-win-x64-Setup.exe>
+- **Apple Silicon** (.dmg, 339 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-mac-arm64.dmg>
+- **Intel Mac** (.dmg, 351 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-mac-x64.dmg>
+
+Find your chip type in About This Mac. The Mac installers are currently unsigned and not notarized.
+
+## Choose a plan, and start today
+
+Start free and upgrade when you need to.
+
+### Explore — Free
+
+For individual creators. Starts with 0 points.
+
+- 3 platform accounts
+- 1 workspace profile
+- Local drafts and asset library
+- Manual editing and publishing
+- Use your own AI API
+
+### Standard — $19 / month
+
+For consistent operations. USD, billed monthly.
+
+- 50 platform accounts
+- 8 workspace profiles
+- Local drafts and asset library
+- Manual editing and publishing
+- 500 points per paid billing cycle
+
+### Pro — $99 / lifetime
+
+For studios and creator teams. USD, one-time payment.
+
+- 50 platform accounts
+- 8 workspace profiles
+- Local drafts and asset library
+- Manual editing and publishing
+- 3,000 points with purchase
+
+Sign in to buy a membership and sync it to the desktop app. Buy 1,000 points for $1 in the app.
+
+## Frequently Asked Questions
+
+**What is the difference between the three plans?**
+
+Free supports 3 accounts and 1 configuration. Standard and Pro each support 50 accounts and 8 configurations.
+
+**How is AI usage billed?**
+
+Built-in AI costs 1 point per successful generation or rewrite. For your own API, you pay the provider directly.
+
+**Are drafts and assets uploaded to HIITUN's cloud?**
+
+Drafts and assets stay on-device; platforms and AI connect when you act. Account and subscription data follow the Privacy Policy.
+
+**How do I sign in?**
+
+Select "Log in" and use the HIITUN account email and password from the desktop app.
+
+## Contact
+
+- Support: [support@hiitun.com](mailto:support@hiitun.com)
+- Privacy Policy: <https://media.hiitun.top/privacy-policy-en.html>
+- Terms of Service: <https://media.hiitun.top/terms-en.html>
+
+
+---
+
+## Product Overview (Chinese)
+
+Source: https://media.hiitun.top/index.md
+
+# HIITUN 多账号运营工作台
+
+> 登录一次，连接中国和全球平台。用 AI 生成内容、安排任务并发布，少切换，更多产出。
+
+## 一个账号，管理所有平台
+
+登录一次，连接中国和全球平台。用 AI 生成内容、安排任务并发布，少切换，更多产出。
+
+- 15 个中国与全球平台
+- AI 内容生成与发布
+- 免费起步
+- 三档计划，随时升级
+
+## 中国与全球平台，一处连接
+
+15 个平台，统一账号状态与发布流程。具体能力以平台授权为准。
+
+### 中国平台（9 个）
+
+- 抖音
+- 小红书
+- 视频号（WeChat Channels）
+- 公众号（WeChat Official）
+- 微博
+- 哔哩哔哩
+- 今日头条
+- 知乎
+- 快手
+
+### 全球平台（6 个）
+
+- X（原 Twitter）
+- Facebook
+- Instagram
+- YouTube
+- TikTok
+- Telegram
+
+## 登录一次，运营全流程
+
+账号、AI 任务、发布队列，都在软件里：首页、平台账号、AI 自动运营、发布记录、设置。
+
+- 账号与平台：接入账号，查看账号状态与发布健康度。
+- AI 自动运营：内容生成、平台适配、自动发布队列。
+
+以下界面预览使用示例数据，不是真实账号。
+
+### 界面预览（示例数据）
+
+- 账号工作台：已连接账号 8 / 10，运营配置 2 / 2，本地草稿 14，保存在此设备。
+- 已接入账号：12 个平台账号、6 个平台；10 个正常连接，2 个待处理（需要重新登录）。
+- AI 自动运营：今日任务 3 个运行中，自动发布队列 8 项。
+- 示例账号：X @hiitun_matrix（正常）、Instagram @hiitun_daily（正常）、YouTube HIITUN Channel（正常）、TikTok HIITUN Studio（待处理）。
+
+## 三步，开始运营
+
+1. **连接账号**——连接账号，选择运营配置。计划决定额度。
+2. **准备内容**——整理内容，需要时接入 AI。本地保存。
+3. **检查并发布**——检查账号，一键确认发布。由你确认。
+
+## 内容留在你自己的设备
+
+草稿和素材本地保存，只有在你操作时才连接平台或 AI。
+
+- **本地保存**——草稿、素材与配置保存在本机。
+- **按操作发送**——按你的操作连接平台。
+- **使用自选 AI**——AI 只发送到你选择的服务商。
+
+账号、订阅和网站日志按隐私政策处理。
+
+## 下载 HIITUN v0.1.24
+
+选择与你的电脑匹配的安装包。
+
+- **Windows x64**（Windows 10 / 11，.exe，264 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-win-x64-Setup.exe>
+- **Apple 芯片**（.dmg，339 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-mac-arm64.dmg>
+- **Intel 芯片**（.dmg，351 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-mac-x64.dmg>
+
+在 Mac 的「关于本机」查看芯片型号。Mac 安装包目前未通过 Apple 签名和公证。
+
+## 选一个计划，马上开始
+
+免费开始，按需升级。
+
+### 体验版——0 元
+
+适合个人创作者。初始 0 积分。
+
+- 3 个平台账号管理
+- 1 个运营配置
+- 本地草稿与素材库
+- 手动编辑和发布
+- 使用自己的 AI API
+
+### 标准版——$19 / 月
+
+适合稳定运营。美元，按月订阅。
+
+- 50 个平台账号管理
+- 8 个运营配置
+- 本地草稿与素材库
+- 手动编辑和发布
+- 每个成功付款周期赠 500 积分
+
+### 专业版——$99 / 永久
+
+适合团队与矩阵运营。美元，一次付款。
+
+- 50 个平台账号管理
+- 8 个运营配置
+- 本地草稿与素材库
+- 手动编辑和发布
+- 一次赠 3,000 积分
+
+登录后购买会员，权益自动同步到桌面软件。积分包可在客户端购买，每 1 美元兑换 1,000 积分。
+
+## 常见问题
+
+**三个计划的主要区别是什么？**
+
+体验版支持 3 个平台账号和 1 个配置。标准版和专业版均支持 50 个平台账号和 8 个配置。
+
+**使用 AI 如何计费？**
+
+内置 AI 每次成功生成或改写扣 1 积分。使用自有 API 时，费用由你向所选提供商支付。
+
+**草稿和素材会上传到 HIITUN 云端吗？**
+
+草稿和素材保存在本机，操作时才连接平台或 AI。账号与订阅信息按隐私政策处理。
+
+**如何登录？**
+
+点击“登录”，使用桌面软件注册的 HIITUN 账号邮箱和密码登录。
+
+## 联系方式
+
+- 支持邮箱：[support@hiitun.com](mailto:support@hiitun.com)
+- 隐私政策：<https://media.hiitun.top/privacy-policy.html>
+- 服务条款：<https://media.hiitun.top/terms.html>
+
+
+---
+
+## Account / Log in
+
+Source: https://media.hiitun.top/account.md
+
+# 登录 · HIITUN 多账号运营
+
+> 使用桌面软件中注册的邮箱和密码登录 HIITUN 多账号运营工作台账号。
+
+## 登录 HIITUN
+
+使用桌面软件中注册的邮箱和密码登录。
+
+账号共用，工作资料保存在本机。草稿、素材、社媒授权与配置目前保存在桌面设备，不会因网页登录而上传或同步。
+
+- 登录方式：邮箱 + 密码。
+- 首次登录请验证邮箱并设置密码；已有账号也可用此流程重置密码。
+- 邮箱验证码：输入邮箱后获取验证码，验证通过后设置新密码并确认。
+
+## 你已登录
+
+登录后可查看当前会员状态，会员状态与桌面软件共用同一账号数据。
+
+### 选择会员计划
+
+- **标准版**：$19 / 月。
+- **专业版**：$99 / 永久。
+
+付款由 Waffo 安全处理；确认后会员状态会同步到桌面软件。可打开安全结账页面、刷新会员状态、取消自动续费。
+
+你的 HIITUN 账号已验证。桌面软件中的草稿、素材、社媒授权和其他工作数据仍保存在本机；当前网站不提供跨设备数据同步。
+
+## 相关链接
+
+- 下载桌面软件：<https://media.hiitun.top/#download>
+- 服务条款：<https://media.hiitun.top/terms.html>
+- 隐私政策：<https://media.hiitun.top/privacy-policy.html>
+
+继续即表示你已阅读并同意服务条款和隐私政策。
+
+
+---
+
+## Privacy Policy (English)
+
+Source: https://media.hiitun.top/privacy-policy-en.md
+
+# Privacy Policy
+
+Individual data controller: Li Jiawei (李嘉伟) · Updated: September 14, 2026
+
+This Policy applies to media.hiitun.top, HIITUN account services, and the HIITUN Matrix Manager desktop software. The individual data controller is Li Jiawei (李嘉伟) (“HIITUN,” “we,” or “us”). It explains what information we process, why we process it, when a third party you choose receives it, and how you can exercise privacy rights.
+
+## 1. Information We Process
+
+- Website and security information: When you visit the website, hosting and network providers may process your IP address, request time, page address, browser and device information, diagnostics, and security logs to deliver pages, troubleshoot issues, and prevent abuse. The website is hosted by Vercel; technical logs are handled under the service configuration and retention rules that apply to that service.
+
+- HIITUN account and authentication information: When you register or sign in, we process your email address, account identifier, creation time, email verification code and its expiry, sign-in status, and session expiry information. Passwords are stored as salted hashes; verification codes and session tokens are not stored in directly usable plain text. The authentication service may use request IP addresses, email addresses, and rate-limit records to prevent spam registration, brute-force attempts, and abuse. Email verification codes are sent by an email provider.
+
+- Desktop operations data: When you add accounts or create content in the software, platform names, account names or identifiers, social-platform authorization data (such as cookies or session data), drafts and copy, image and video assets, publishing tasks and schedules, execution logs, post links, operational statistics, proxy settings, and software preferences are primarily stored on your device. AI service addresses, model settings, and API keys you enter are also stored in local settings.
+
+- Subscription and support information: If you request a subscription, make a payment, or contact support, we may process your account email, selected plan, order reference or payment status, and messages or attachments you send. We use this information to activate a plan, address payment issues, provide support, and meet legal obligations. Full payment credentials such as card numbers and security codes are handled by Waffo or the payment partner named on the purchase page; HIITUN does not store full card numbers or security codes.
+
+## 2. Local Storage, AI Requests, and Social Platform Actions
+
+The desktop software writes operations data to the application data folder on your device and processes it through its local service. Except for account authentication, website operation, online actions you request, and the cases described in this Policy, using the software does not automatically synchronize your drafts, assets, social account cookies, publishing logs, or AI keys to the HIITUN website. You are responsible for securing your device and operating-system account and backing up important data.
+
+When you choose to use an AI feature, the software sends your prompts, text, or requested assets, together with the API credentials needed for the request, to the AI provider you configure or select. That provider processes the request under its own terms and privacy policy. When you connect a social account, publish content, collect data, or manage comments, relevant information is sent to the corresponding social platform as needed for the action you request. Review third-party permissions and rules before authorizing them.
+
+## 3. Purposes and Disclosures
+
+We use information to provide the website, account sign-in, subscription management, and support; protect service security; carry out desktop software functions you request; handle payments and disputes; and comply with legal obligations. Information may be processed by the following providers only as needed for these purposes: Vercel (website hosting and delivery), an email provider (verification or support messages), Waffo or the payment partner shown at checkout (payments and subscription management), the AI provider you select, and social media platforms you connect to or use.
+
+We do not sell personal information or provide it to third parties for cross-context behavioral advertising. We do not disclose personal information to other third parties except for your actions or authorization, service providers processing it on our instructions, legal requirements, or situations necessary to protect rights and security.
+
+## 4. Retention and Security
+
+Local operations data remains on your device until you delete it in the software or remove or clear it yourself. Uninstalling the software may not delete data from its user-data folder. Remote account, authentication, and session information is retained only as needed to provide accounts, prevent abuse, handle support or disputes, and meet legal obligations. A sign-in session may remain valid for up to 30 days; verification codes and anti-abuse rate-limit records expire and are cleared according to their validity periods. Order and payment records may be retained for tax, accounting, or dispute requirements. Each hosting or payment provider’s retention rules apply to information it processes.
+
+We use access controls and security measures appropriate to the information processed, but no transmission or storage method is guaranteed to be completely secure. Do not send passwords, payment security codes, or unrelated sensitive information to support.
+
+## 5. Privacy Rights for U.S. Residents
+
+If a state privacy law applies to the processing, you may have the right to know about or access personal information, receive a portable copy, correct or delete it, opt out of sale, sharing, or targeted advertising, and limit certain processing of sensitive personal information. Residents of some states may also appeal a decision to deny a request or use an authorized agent. Rights, exceptions, and applicability thresholds vary by state.
+
+To submit a request, email the address below and identify the right you wish to exercise and the HIITUN account involved. We may ask for reasonable identity verification to prevent unauthorized access. We will not discriminate against you for exercising a privacy right. If we deny a request covered by applicable law, you may reply to ask for a review and may also contact your state privacy regulator.
+
+## 6. Children’s Privacy
+
+The services are intended for creators and teams generally and are not directed to children under 13. We do not knowingly collect personal information from children under 13 or intentionally allow them to create accounts. If we learn that we have collected such information, we will take reasonable steps to delete it. A parent or guardian may contact us below. Where the U.S. Children’s Online Privacy Protection Act (COPPA) applies to our processing, we will comply with its requirements.
+
+## 7. International Processing
+
+The individual operator, Li Jiawei (李嘉伟), is based in China. If you access the website or software from the United States, account authentication and support information may be processed in China. Website hosting, payment, email, AI, and social-platform providers may also process information in other countries where they operate. Data protection rules differ by location. We will use safeguards required by applicable law, and you should review the privacy information of third-party services you choose to use.
+
+## 8. Updates and Contact
+
+We may update this Policy as the software, providers, or legal requirements change. We will give appropriate notice of material changes on the website or in the software and update the date on this page.
+
+Individual data controller: Li Jiawei (李嘉伟)
+
+Privacy requests and questions: [support@hiitun.com](mailto:support@hiitun.com)
+
+Phone: +86 158 1332 7359
+
+[Terms of Service](https://media.hiitun.top/terms-en.html) · [服务条款](https://media.hiitun.top/terms.html)
+
+
+---
+
+## Terms of Service (English)
+
+Source: https://media.hiitun.top/terms-en.md
+
+# Terms of Service
+
+Service provider: Li Jiawei (李嘉伟), an individual · Updated: September 14, 2026
+
+These Terms apply when you visit media.hiitun.top, register a HIITUN account, or use the HIITUN Matrix Manager desktop software and related services. The service provider is the individual Li Jiawei (李嘉伟) (“HIITUN,” “we,” or “us”). By registering, signing in, or using the services, you agree to these Terms. If you do not agree, stop using them.
+
+## 1. Services and Accounts
+
+HIITUN Matrix Manager provides desktop tools for creators and teams, including multi-platform account management, content drafts and asset organization, content assistance, task scheduling, publishing assistance, and operational data summaries. Available features depend on the software version, subscription plan, device, and third-party platform support. HIITUN is not affiliated with any social media platform and does not guarantee that a third party will continue to support a particular feature.
+
+You must provide a working email address and protect your login credentials. You are responsible for actions initiated through your account. Before connecting a social media account, you must own it or have the account owner’s authorization and comply with that platform’s terms, automation policies, and content rules. You are responsible for reviewing scheduled tasks and content. Automation and AI output can be wrong and should not be published without review.
+
+## 2. Plans, Prices, and Subscription Requests
+
+HIITUN offers the following subscription plans in U.S. dollars. Standard is billed monthly and can be cancelled anytime; Pro is a one-time payment with permanent activation and no auto-renewal. Standard and Pro offer the same features and differ only in how you pay. A subscription provides access to the desktop software features and usage limits for the selected plan. You manage your local content, assets, and tasks on your own device. The purchase screen will control if it displays a more specific limit.
+
+| Plan | Price | Plan limits |
+
+| --- | --- | --- |
+
+| Explore | $0 / free | Up to 3 social media accounts and 1 operation configuration |
+
+| Standard | $19 / month | Up to 50 social media accounts and 8 operation configurations, 500 points per successful payment cycle |
+
+| Pro | $99 / one-time | Up to 50 social media accounts and 8 operation configurations, 3,000 points once, permanent activation, no auto-renewal |
+
+The subscription request and purchase flow is: sign in to your HIITUN account; choose a plan and review its USD price, term, limits, and renewal option; review and accept these Terms; then complete payment authorization through Waffo or the payment partner identified on the purchase page. A subscription is linked to your HIITUN account only after the payment provider confirms payment. Submitting a request or selecting a plan alone does not charge you. If online checkout is not yet available, do not pay through unofficial channels; contact support to ask about availability.
+
+The price shown on the confirmation screen controls. Taxes may be added where required by law and will be shown before payment. Payments are handled by Waffo or the payment partner named on the purchase page and are also subject to that provider’s terms.
+
+## 3. Renewal, Subscription Management, and Cancellation
+
+Monthly fees are billed in advance. The payment provider may renew a plan only if you expressly select and authorize automatic renewal on its payment page, at the disclosed amount and interval. Without that authorization, the plan will not renew automatically. Pro is a one-time payment and does not renew. If the renewal price or interval changes, we will give notice through the purchase page or another appropriate channel before the next charge and obtain renewed consent where required by law.
+
+You may cancel automatic renewal through the payment provider’s subscription-management page or by contacting support. Cancellation prevents the next billing cycle from renewing; the already-paid current term generally remains available through its end, unless a refund is required by law or promised on the purchase page. We or the payment provider may suspend subscription features if payment fails until the payment status is resolved.
+
+## 4. Refund Policy
+
+Subscription fees provide digital access to HIITUN Matrix Manager and the plan limits for a billing term. Except where the purchase page expressly promises otherwise, the service has a material problem, a charge is duplicated or unauthorized, or applicable law requires a refund, a term that has started is generally not refunded on a prorated basis for unused days. Canceling automatic renewal affects future billing and does not itself refund the current term. Request a refund through the payment provider or contact support with your order reference. Eligibility, timing, and delivery of a refund are governed by applicable rules and the payment provider. Nothing here limits consumer rights that cannot be waived by law.
+
+## 5. User Conduct and Content
+
+You may not use the services for fraud, infringement, harassment, unlawful content, bypassing platform security, unauthorized account access, misuse of automation, or interference with HIITUN, social media platforms, or other services. You must own or obtain the rights and permissions needed to submit, store, generate, and publish your content, and you are responsible for assessing its legality, accuracy, and suitability.
+
+AI features use an API that you configure or an AI service that you select. You must follow that provider’s terms and content policies and are responsible for any fees it charges. AI output may be inaccurate, duplicated, or incomplete. Verify it before use; you remain responsible for the content you publish and the actions taken through your accounts.
+
+## 6. Breach, Suspension, and Termination
+
+If we reasonably believe that you have breached these Terms, applicable law, or a third-party platform’s rules, or that your conduct threatens account, data, or service security, we may ask you to correct the issue, restrict relevant features, suspend your account, or terminate the affected service based on the circumstances. We may act immediately for serious conduct such as fraud, infringement, interference with platform operations, or bypassing security controls. We will follow any notice or appeal procedure required by law.
+
+You are responsible, to the extent required by law, for harm your breach causes to us or another person. Termination does not affect payment obligations or refund rights that arose earlier, or obligations that legally continue. You may stop using the software and cancel renewal as described above.
+
+## 7. Third-Party Platforms and Availability
+
+The software may interact with social media platforms, AI services, payment services, and website hosting services. Each is operated by its provider and governed by its own terms and privacy policy. Changes to platform rules, interfaces, login checks, content moderation, or availability may limit, delay, or prevent a feature. We do not control third parties and do not guarantee successful publication, that an account will remain unrestricted, or any particular business result. You are responsible for your third-party accounts, content, publishing permissions, and use.
+
+We make reasonable efforts to maintain the services, but may change or suspend features for maintenance, security, legal requirements, or events outside our control. We are responsible as required by law; these Terms do not exclude liability that cannot legally be excluded.
+
+## 8. Changes to These Terms
+
+We may update these Terms when our services or legal requirements change. We will give notice of material changes through the website, software, or another appropriate method. Updated Terms apply from the date shown on this page. If you continue using the services after that date, you accept the updated Terms.
+
+## 9. Contact
+
+Service provider: Li Jiawei (李嘉伟), an individual
+
+Email: [support@hiitun.com](mailto:support@hiitun.com)
+
+Phone: +86 158 1332 7359
+
+[Privacy Policy](https://media.hiitun.top/privacy-policy-en.html) · [隐私政策](https://media.hiitun.top/privacy-policy.html)
+
+
+---
+
+## Privacy Policy (Chinese)
+
+Source: https://media.hiitun.top/privacy-policy.md
+
+# 隐私政策
+
+个人信息处理者：李嘉伟 · 更新日期：2026年9月14日
+
+本政策适用于 media.hiitun.top、HIITUN 账号服务及 HIITUN 矩阵管理器桌面软件。个人信息处理者为 李嘉伟个人 （“我们”）。本政策说明我们收集什么信息、为何处理、何时由您选择的第三方接收，以及您可以如何行使隐私权利。
+
+## 1. 我们处理的信息
+
+- 网站访问与安全信息： 访问网站时，托管和网络服务可能处理 IP 地址、请求时间、页面地址、浏览器和设备信息、诊断及安全日志，用于传输网页、排查故障和防止滥用。网站由 Vercel 托管，相关技术日志依其服务配置和保留规则处理。
+
+- HIITUN 账号与认证信息： 注册或登录时，我们处理邮箱地址、账号标识、创建时间、邮箱验证码及其有效期、登录状态和会话到期信息。密码以带盐哈希形式保存；验证码和会话令牌不会以可直接使用的明文形式保存。认证服务可能使用请求 IP、邮箱和限流记录来防止垃圾注册、暴力尝试和滥用。登录验证码通过邮件服务商发送。
+
+- 桌面端运营数据： 当您在软件中添加账号或创作内容时，平台名称、账号昵称或标识、社交平台登录授权信息（例如 Cookie 或会话数据）、草稿和文案、图片及视频素材、发布任务与时间、执行日志、作品链接、运营统计、代理设置及软件偏好主要保存在您的设备本地。AI 服务地址、模型及您输入的 API 密钥也保存在本机设置中。
+
+- 订阅与支持信息： 当您申请订阅、付款或联系支持时，我们可能处理账号邮箱、所选计划、订单编号或支付状态、您发送的消息及附件，用于开通计划、处理付款问题、提供支持及履行法律义务。支付卡号等完整支付凭证由 Waffo 或购买页面列明的支付合作方处理；HIITUN 不保存完整卡号或安全码。
+
+## 2. 本地保存、AI 请求与社交平台操作
+
+桌面软件将运营资料和工作数据写入您设备上的应用数据目录，并由软件的本机服务处理。除账号登录认证、网站运行、您请求的在线操作及本政策说明的情形外，我们不会因为您在本机使用软件而自动把草稿、素材、社交账号 Cookie、发布日志或 AI 密钥同步上传至 HIITUN 网站。您应保护设备和操作系统账号，并为重要数据自行备份。
+
+当您主动使用 AI 功能时，软件会把您提交的提示词、文本或所需素材，以及请求所需的 API 凭据发送至您配置或选择的 AI 服务提供商。该提供商依据其自身条款和隐私政策处理请求。连接社交账号、发布内容、采集数据或管理评论时，相关数据会按您发起的操作发送给对应社交平台。请在授权前确认第三方的权限和规则。
+
+## 3. 使用目的与披露对象
+
+我们为提供网站、账号登录、订阅管理和客户支持，维护服务安全，处理您请求的桌面软件功能，处理付款及争议，并遵守法律义务而使用相关信息。仅在实现这些目的所需的范围内，信息可能由以下服务提供商处理：Vercel（网站托管及交付）、邮件服务商（发送验证码或支持邮件）、Waffo 或购买页面列出的支付合作方（支付和订阅管理）、您选择的 AI 提供商，以及您连接或操作的社交媒体平台。
+
+我们不会出售个人信息，也不会将个人信息提供给第三方用于跨情境行为广告。除您的主动操作、您授权的服务、受我们指示处理信息的服务商、法律要求或为保护权利和安全所必要的情形外，我们不会向其他第三方披露个人信息。
+
+## 4. 保存期限与安全
+
+本机运营数据会保留在您的设备上，直至您在软件中删除或卸载、清理相关数据；卸载软件不一定会删除用户数据目录中的资料。远程账号、认证和会话信息仅在提供账号服务、防止滥用、处理支持或争议及履行法律义务所需期间保存。登录会话最长有效期为 30 天；邮箱验证码及反滥用限流记录按其有效时间过期清理。订单和支付记录可能依税务、财务及争议处理要求保留。托管和支付服务商各自的数据保留规则适用于其处理的信息。
+
+我们采取与所处理信息相适应的访问控制和安全措施，但任何传输或存储方式都无法保证绝对安全。请勿把密码、支付安全码或与服务无关的敏感信息发送给支持人员。
+
+## 5. 美国居民的隐私权利
+
+若您居住的美国州隐私法适用于相关处理，您可能有权知悉或访问个人信息、取得可携带副本、更正或删除信息、选择退出出售/共享或定向广告，以及在法律规定的范围内限制敏感个人信息处理。部分州居民还可以对我们拒绝处理请求提出申诉，或通过授权代理人提交请求。权利范围、例外和适用门槛因州而异。
+
+您可通过本页末尾的邮箱提出请求，说明希望行使的权利和涉及的 HIITUN 账号。为防止他人访问您的信息，我们可能要求合理的身份核验。我们不会因您依法行使隐私权利而歧视您。如我们拒绝适用法律所涵盖的请求，您可回复该决定并要求复核；您也可向居住州的隐私监管机构投诉。
+
+## 6. 儿童隐私
+
+服务面向一般创作者和团队，不面向 13 岁以下儿童。我们不会在明知的情况下收集 13 岁以下儿童的个人信息，也不会故意允许其创建账号。如果我们发现已收集此类信息，将采取合理措施删除。家长或监护人可通过下方渠道联系我们。美国《儿童在线隐私保护法》（COPPA）适用于相关处理时，我们将遵守其要求。
+
+## 7. 国际处理
+
+我们的经营主体位于中国。您从美国访问网站或使用软件时，账号认证和支持信息可能在中国处理；网站托管、支付、邮件、AI 及社交平台服务商也可能在其运营的其他国家或地区处理信息。不同地区的数据保护规则可能不同。我们会依据适用法律采取所需的保护措施；使用第三方服务时，您也应查看该服务商的隐私说明。
+
+## 8. 政策更新与联系我们
+
+我们可能因软件、服务商或法律变化更新本政策。重大变化会在网站或软件中以适当方式提示，并更新本页日期。
+
+个人信息处理者：李嘉伟
+
+隐私请求与咨询： [support@hiitun.com](mailto:support@hiitun.com)
+
+电话： +86 158 1332 7359
+
+[服务条款](https://media.hiitun.top/terms.html) · [Terms of Service](https://media.hiitun.top/terms-en.html)
+
+
+---
+
+## Terms of Service (Chinese)
+
+Source: https://media.hiitun.top/terms.md
+
+# 服务条款
+
+服务提供方：李嘉伟（个人） · 更新日期：2026年9月14日
+
+本条款适用于您访问 media.hiitun.top、注册 HIITUN 账号或使用 HIITUN 矩阵管理器桌面软件及相关服务。服务提供方为 李嘉伟个人 （“HIITUN”“我们”）。注册、登录或使用服务即表示您同意本条款；如您不同意，请停止使用。
+
+## 1. 服务内容与账号
+
+HIITUN 矩阵管理器为创作者和运营团队提供多平台账号管理、内容草稿与素材整理、内容辅助、任务编排、发布协助及运营数据整理等桌面软件功能。可用功能取决于软件版本、所选订阅计划、设备环境及第三方平台支持情况。我们不代表任何社交媒体平台，也不保证第三方平台持续支持特定功能。
+
+您须提供可用的邮箱并妥善保管登录凭据。您对账号下发起的操作负责。连接社交媒体账号前，您须拥有该账号或取得账号所有者授权，并遵守该平台的服务条款、自动化政策和内容规则。您应检查计划任务和发布内容；自动化及 AI 生成结果可能出错，不应在未经审核时直接用于发布。
+
+## 2. 订阅计划、价格与申请流程
+
+HIITUN 提供以下美元订阅计划。标准版按月计费，可随时取消；专业版为一次性付款，永久激活，不自动续费。标准版和专业版功能相同，只差付款方式。订阅用于解锁所选计划规定的桌面软件功能和使用额度；您本机内容、素材及任务数据仍由您在本机管理。具体额度以购买时页面显示为准。
+
+| 计划 | 价格（美元） | 计划额度 |
+
+| --- | --- | --- |
+
+| 体验版（Explore） | $0 / 免费 | 最多管理 3 个平台账号、1 个运营配置 |
+
+| 标准版（Standard） | $19 / 月 | 最多管理 50 个平台账号、8 个运营配置，每成功付款周期赠 500 积分 |
+
+| 专业版（Pro） | $99 / 一次性 | 最多管理 50 个平台账号、8 个运营配置，一次性赠 3,000 积分，永久激活，不自动续费 |
+
+订阅申请和购买流程为：使用 HIITUN 账号登录，选择计划并核对美元金额、订阅周期、适用额度及续费选项；阅读并确认本条款后，跳转至 Waffo 或购买页面标明的支付合作方完成支付授权；支付方确认成功后，订阅才会关联至您的 HIITUN 账号。提交申请或仅选择计划不会产生扣款。在线购买尚未开放时，请勿向非官方渠道付款；如需询问开放情况，可联系本页列出的支持渠道。
+
+价格以购买确认页为准。适用法律要求收取的税费可能另计，并会在付款前显示。支付由 Waffo 或购买页面列明的支付合作方处理；其支付服务还受其自身条款约束。
+
+## 3. 自动续费、订阅管理与取消
+
+月费按月预先计费。只有您在支付方页面明确选择并授权自动续费后，支付方才可按页面披露的金额和周期续收费用；未作该项授权时，不会自动续费。专业版为一次性付款，不自动续费。续费金额或周期发生变化时，我们会在下一次扣款前通过购买页面或适当渠道告知，并在法律要求时重新取得授权。
+
+您可以通过支付方提供的订阅管理入口或联系支持渠道取消自动续费。取消会阻止下一计费周期的续费；已付款的当前周期通常仍可使用至期末，法律要求退款或购买页另有说明的除外。支付失败时，我们或支付方可暂停需订阅的功能，直至付款状态恢复。
+
+## 4. 退款政策
+
+订阅费用对应 HIITUN 矩阵管理器的数字软件访问权限和计划额度。除购买确认页另有明确承诺、服务存在重大问题、重复或未经授权扣款，或适用法律要求退款的情况外，已开始的计费周期通常不按未使用天数比例退款。取消自动续费只影响之后的计费周期，不会自动退还当前周期费用。请通过支付方渠道申请原路退款，或联系支持邮箱并提供订单参考信息；退款资格、处理时间及款项到账由适用规则和支付方共同决定。任何内容均不限制您依法享有的消费者权利。
+
+## 5. 用户行为与内容责任
+
+您不得利用服务实施欺诈、侵权、骚扰、传播违法内容、绕过平台安全措施、未经授权访问账号、滥用自动化功能或干扰 HIITUN、社交媒体平台及其他服务的运行。您须拥有或取得对提交、保存、生成及发布内容所需的权利与授权，并自行判断其合法性、准确性和适用性。
+
+AI 功能使用您自行配置的 API 或您选择的 AI 服务。您应遵守该服务的条款和内容政策，并承担其可能向您收取的费用。AI 输出可能不准确、重复或不完整；您须在使用前核实，并对最终发布内容和账号操作负责。
+
+## 6. 违约处理、暂停与终止
+
+若我们有合理依据认为您违反本条款、适用法律或第三方平台规则，或您的行为危及账号、数据或服务安全，我们可根据情节通知您改正、限制相关功能、暂停账号或终止服务。对于欺诈、侵权、干扰平台运行、绕过安全措施或其他严重违规行为，我们可立即采取必要措施；法律要求通知或申诉流程的，我们会依法处理。
+
+您因违约给我们或第三方造成损害的，应在法律规定范围内承担责任。终止服务不影响终止前已产生的付款义务、退款权利或依法应继续履行的义务。您可停止使用软件并按前述方式取消续费。
+
+## 7. 第三方平台与服务可用性
+
+本软件可能与社交媒体平台、AI 服务、支付服务及网站托管服务交互。第三方由其各自运营方负责，并适用各自的条款和隐私政策。平台规则、接口、登录验证、内容审核或服务可用性变化，可能导致功能受限、延迟或无法使用；我们不控制第三方，也不保证发布成功、账号不受限制或特定运营结果。您对第三方账号、内容、发布授权和使用行为负责。
+
+我们会合理维护服务，但可能因维护、安全、法律要求或不可控事件调整、暂停部分功能。我们按适用法律承担责任；本条款不排除法律禁止排除的责任。
+
+## 8. 条款更新
+
+我们可能因服务或法律变化更新本条款。重大变化会通过网站、软件或其他适当方式提示；更新后的条款自标注日期起适用。您在生效后继续使用服务，即表示接受更新后的条款。
+
+## 9. 联系我们
+
+服务提供方：李嘉伟（个人）
+
+邮箱： [support@hiitun.com](mailto:support@hiitun.com)
+
+电话： +86 158 1332 7359
+
+[隐私政策](https://media.hiitun.top/privacy-policy.html) · [Privacy Policy](https://media.hiitun.top/privacy-policy-en.html)

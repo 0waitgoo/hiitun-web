@@ -20,13 +20,16 @@
 - Windows x64 and macOS (Apple Silicon and Intel) installers are available on the website and as direct GitHub Releases downloads, no account needed.
 - The macOS installers are currently unsigned and not notarized by Apple.
 
-## Links
+## Documentation
 
-- [HIITUN Matrix (English)](https://media.hiitun.top/en/)
-- [HIITUN 多账号运营工作台 (Chinese)](https://media.hiitun.top/)
-- [Account / Log in](https://media.hiitun.top/account.html)
-- [Privacy Policy](https://media.hiitun.top/privacy-policy-en.html)
-- [Terms of Service](https://media.hiitun.top/terms-en.html)
-- [Privacy Policy (Chinese)](https://media.hiitun.top/privacy-policy.html)
-- [Terms of Service (Chinese)](https://media.hiitun.top/terms.html)
-- [Product Hunt launch](https://www.producthunt.com/posts/hiitun-matrix)
+- [HIITUN Matrix — Product Overview](https://media.hiitun.top/en.md): What HIITUN Matrix does, the 15 supported platforms, the three-step workflow, local-first data, download links, plans and FAQ.
+- [Account / Log in](https://media.hiitun.top/account.md): Sign in with the HIITUN account email and password registered in the desktop app; buy or manage Standard and Pro memberships.
+- [Privacy Policy](https://media.hiitun.top/privacy-policy-en.md): What information HIITUN processes, local storage, AI and platform disclosures, retention, and U.S. privacy rights.
+- [Terms of Service](https://media.hiitun.top/terms-en.md): Plans, prices, renewal and cancellation, refunds, user conduct, and third-party platform terms.
+
+## Optional
+
+- [HIITUN 多账号运营工作台 (Chinese)](https://media.hiitun.top/index.md): Chinese version of the product overview: features, platforms, plans and FAQ.
+- [Privacy Policy (Chinese)](https://media.hiitun.top/privacy-policy.md): Chinese version of the Privacy Policy.
+- [Terms of Service (Chinese)](https://media.hiitun.top/terms.md): Chinese version of the Terms of Service.
+- [Product Hunt launch](https://www.producthunt.com/posts/hiitun-matrix): HIITUN Matrix on Product Hunt.
