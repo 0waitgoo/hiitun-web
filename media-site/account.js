@@ -59,6 +59,7 @@
     '你已登录': 'You are signed in',
     '你的 HIITUN 账号已验证。': 'Your HIITUN account is verified.',
     '当前会员': 'Current membership',
+    '积分余额': 'Points balance',
     '未开通会员': 'No active membership',
     '可选择下方付费套餐': 'Choose a paid plan below',
     '/ 月': '/ month',
@@ -165,7 +166,8 @@
     if (body !== undefined) headers['Content-Type'] = 'application/json';
     if (token) headers.Authorization = `Bearer ${token}`;
     try {
-      const response = await fetch(path, {
+      const endpoint = path.startsWith('/auth/') ? `https://api.hiitun.top/__hiitun_auth__${path}` : `https://api.hiitun.top${path}`;
+      const response = await fetch(endpoint, {
         method: body === undefined ? 'GET' : 'POST',
         headers,
         body: body === undefined ? undefined : JSON.stringify(body),
@@ -275,7 +277,17 @@
     document.querySelector('#account-email').textContent = email;
     document.querySelector('#account-avatar').textContent = (email.trim()[0] || 'H').toUpperCase();
     renderMembership();
+    void refreshPoints();
     if (paymentReturned) setStatus(checkoutStatus, text('付款已完成跳转，正在等待支付方确认；可稍后刷新会员状态。'), 'success');
+  }
+
+  async function refreshPoints() {
+    const target = document.querySelector('#account-points');
+    if (!target) return;
+    try {
+      const result = await request('/api/waffo/points');
+      target.textContent = Number(result.balance).toLocaleString(language === 'en' ? 'en-US' : 'zh-CN');
+    } catch { target.textContent = '—'; }
   }
 
   function renderMembership() {
@@ -512,6 +524,7 @@
       const result = await request('/auth/redeem', { code });
       input.value = '';
       if (result.user) { signedInUser = result.user; renderMembership(); }
+      void refreshPoints();
       const points = Number(result.pointsGranted);
       const message = points > 0
         ? (language === 'en' ? `Redeemed successfully: ${points.toLocaleString('en-US')} points added.` : `兑换成功，已到账 ${points.toLocaleString('zh-CN')} 积分。`)
