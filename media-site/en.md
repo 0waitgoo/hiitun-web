@@ -6,14 +6,14 @@
 
 Sign in once, connect Chinese and global platforms, and use AI to create and publish with fewer switches.
 
-- 15 Chinese and global platforms
+- 16 Chinese and global platforms
 - AI content generation and publishing
 - Free to start
 - Three plans, upgrade anytime
 
 ## Chinese and global platforms, in one workspace
 
-15 platforms, one view of account status and publishing. Available capabilities depend on platform authorization.
+16 platforms, one view of account status and publishing. Available capabilities depend on platform authorization.
 
 ### Chinese platforms (9)
 
@@ -26,6 +26,7 @@ Sign in once, connect Chinese and global platforms, and use AI to create and pub
 - Toutiao
 - Zhihu
 - Kuaishou
+- Sohu Follow
 
 ### Global platforms (6)
 
@@ -70,7 +71,7 @@ Accounts, subscriptions, and website logs follow the Privacy Policy.
 
 ## Download HIITUN v0.1.24
 
-Choose the installer for your computer.
+This update adds Sohu Follow sign-in and publishing and lists payment methods for points purchases.
 
 - **Windows x64** (Windows 10 / 11, .exe, 264 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-win-x64-Setup.exe>
 - **Apple Silicon** (.dmg, 339 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-mac-arm64.dmg>

@@ -1,10 +1,10 @@
 # HIITUN Matrix
 
-> HIITUN Matrix is a desktop workspace for Windows and macOS that manages multiple social media accounts from one place. Log in once per account, write once with built-in AI or your own AI API, and publish to 15 platforms. Drafts, content and account tokens stay on the local device by default.
+> HIITUN Matrix is a desktop workspace for Windows and macOS that manages multiple social media accounts from one place. Log in once per account, write once with built-in AI or your own AI API, and publish to 16 platforms. Drafts, content and account tokens stay on the local device by default.
 
 ## Platforms
 
-- 15 platforms: Douyin, Xiaohongshu, Bilibili, Weibo, Zhihu, Toutiao, Kuaishou, WeChat Video, WeChat Official Account, X (Twitter), Instagram, Facebook, YouTube, TikTok, Telegram
+- 16 platforms: Douyin, Xiaohongshu, Bilibili, Weibo, Zhihu, Toutiao, Kuaishou, Sohu Follow, WeChat Video, WeChat Official Account, X (Twitter), Instagram, Facebook, YouTube, TikTok, Telegram
 
 ## Plans (USD)
 
@@ -22,7 +22,7 @@
 
 ## Documentation
 
-- [HIITUN Matrix — Product Overview](https://media.hiitun.top/en.md): What HIITUN Matrix does, the 15 supported platforms, the three-step workflow, local-first data, download links, plans and FAQ.
+- [HIITUN Matrix — Product Overview](https://media.hiitun.top/en.md): What HIITUN Matrix does, the 16 supported platforms, the three-step workflow, local-first data, download links, plans and FAQ.
 - [Account / Log in](https://media.hiitun.top/account.md): Sign in with the HIITUN account email and password registered in the desktop app; buy or manage Standard and Pro memberships.
 - [Privacy Policy](https://media.hiitun.top/privacy-policy-en.md): What information HIITUN processes, local storage, AI and platform disclosures, retention, and U.S. privacy rights.
 - [Terms of Service](https://media.hiitun.top/terms-en.md): Plans, prices, renewal and cancellation, refunds, user conduct, and third-party platform terms.

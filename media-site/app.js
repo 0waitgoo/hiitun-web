@@ -27,7 +27,7 @@
 
     "客户端下载": "Downloads",
     "下载 HIITUN": "Download HIITUN",
-    "选择与你的电脑匹配的安装包。": "Choose the installer for your computer.",
+    "新版加入搜狐关注流登录与发布，并在积分购买区展示付款方式。": "This update adds Sohu Follow sign-in and publishing and lists payment methods for points purchases.",
     "Apple 芯片": "Apple Silicon",
     "Intel 芯片": "Intel Mac",
     "下载 Windows": "Download for Windows",
@@ -59,7 +59,7 @@
     '内容生成与发布': 'Content generation and publishing',
     '三档计划，随时升级': 'Three plans, upgrade anytime',
     '登录一次，管理日常运营': 'One sign-in for daily operations',
-    '15 个平台': '15 platforms',
+    '16 个平台': '16 platforms',
     '月付计划': 'Monthly plans',
     '下载软件': 'Download the app',
     '百度网盘 · 提取码': 'Baidu Netdisk · Code',
@@ -96,7 +96,7 @@
     'THE SOFTWARE INTERFACE': 'THE SOFTWARE INTERFACE',
     'PLATFORM COVERAGE': 'PLATFORM COVERAGE',
     '一处连接。': 'in one workspace.',
-    '15 个平台，统一账号状态与发布流程。': '15 platforms, one view of account status and publishing.',
+    '16 个平台，统一账号状态与发布流程。': '16 platforms, one view of account status and publishing.',
     '具体能力以平台授权为准。': 'Available capabilities depend on platform authorization.',
     '运营全流程。': 'the full workflow.',
     '账号、AI 任务、发布队列，都在软件里。': 'Accounts, AI tasks, and publishing queues in one app.',
@@ -133,7 +133,7 @@
     '登录 HIITUN 后连接你拥有的账号。平台 Logo 和名称与桌面软件保持一致，具体接入与发布能力以平台授权为准。': 'Connect your accounts after signing in to HIITUN. Platform logos and names match the desktop app; available connections and publishing depend on platform authorization.',
     '中国平台': 'Chinese platforms',
     '全球平台': 'Global platforms',
-    '9 个平台': '9 platforms',
+    '10 个平台': '10 platforms',
     '6 个平台': '6 platforms',
     '平台接入和发布能力以软件内实际授权与平台规则为准。': 'Connections and publishing depend on in-app authorization and each platform’s rules.',
     '平台、账号与 AI 发布，': 'Platforms, accounts, and AI publishing,',
@@ -304,13 +304,13 @@
       title: 'HIITUN 多账号运营工作台',
       description: '登录一次，连接中国和全球平台。用 AI 生成内容、安排任务并发布，选择适合你的会员计划。',
       ogTitle: 'HIITUN 多账号运营工作台',
-      ogDescription: '15 个中国与全球平台、AI 内容发布和灵活的会员计划。'
+      ogDescription: '16 个中国与全球平台、AI 内容发布和灵活的会员计划。'
     },
     en: {
       title: 'HIITUN Multi-Account Media Workspace',
       description: 'Sign in once to connect Chinese and global platforms, publish with AI, and choose a monthly plan for your account volume.',
       ogTitle: 'HIITUN Multi-Account Media Workspace',
-      ogDescription: '15 Chinese and global platforms, AI publishing, and clear monthly plans.'
+      ogDescription: '16 Chinese and global platforms, AI publishing, and clear monthly plans.'
     }
   };
 

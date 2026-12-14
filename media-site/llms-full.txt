@@ -1,6 +1,6 @@
 # HIITUN Matrix — Full Documentation
 
-> HIITUN Matrix is a desktop workspace for Windows and macOS that manages multiple social media accounts from one place. Log in once per account, write once with built-in AI or your own AI API, and publish to 15 platforms. Drafts, content and account tokens stay on the local device by default.
+> HIITUN Matrix is a desktop workspace for Windows and macOS that manages multiple social media accounts from one place. Log in once per account, write once with built-in AI or your own AI API, and publish to 16 platforms. Drafts, content and account tokens stay on the local device by default.
 
 This file contains the full text of the HIITUN Matrix documentation, so an AI agent can read it in one fetch. For the link index, see https://media.hiitun.top/llms.txt.
 
@@ -11,11 +11,11 @@ The overview below is the full text of https://media.hiitun.top/llms.txt, follow
 
 # HIITUN Matrix
 
-> HIITUN Matrix is a desktop workspace for Windows and macOS that manages multiple social media accounts from one place. Log in once per account, write once with built-in AI or your own AI API, and publish to 15 platforms. Drafts, content and account tokens stay on the local device by default.
+> HIITUN Matrix is a desktop workspace for Windows and macOS that manages multiple social media accounts from one place. Log in once per account, write once with built-in AI or your own AI API, and publish to 16 platforms. Drafts, content and account tokens stay on the local device by default.
 
 ## Platforms
 
-- 15 platforms: Douyin, Xiaohongshu, Bilibili, Weibo, Zhihu, Toutiao, Kuaishou, WeChat Video, WeChat Official Account, X (Twitter), Instagram, Facebook, YouTube, TikTok, Telegram
+- 16 platforms: Douyin, Xiaohongshu, Bilibili, Weibo, Zhihu, Toutiao, Kuaishou, Sohu Follow, WeChat Video, WeChat Official Account, X (Twitter), Instagram, Facebook, YouTube, TikTok, Telegram
 
 ## Plans (USD)
 
@@ -33,7 +33,7 @@ The overview below is the full text of https://media.hiitun.top/llms.txt, follow
 
 ## Documentation
 
-- [HIITUN Matrix — Product Overview](https://media.hiitun.top/en.md): What HIITUN Matrix does, the 15 supported platforms, the three-step workflow, local-first data, download links, plans and FAQ.
+- [HIITUN Matrix — Product Overview](https://media.hiitun.top/en.md): What HIITUN Matrix does, the 16 supported platforms, the three-step workflow, local-first data, download links, plans and FAQ.
 - [Account / Log in](https://media.hiitun.top/account.md): Sign in with the HIITUN account email and password registered in the desktop app; buy or manage Standard and Pro memberships.
 - [Privacy Policy](https://media.hiitun.top/privacy-policy-en.md): What information HIITUN processes, local storage, AI and platform disclosures, retention, and U.S. privacy rights.
 - [Terms of Service](https://media.hiitun.top/terms-en.md): Plans, prices, renewal and cancellation, refunds, user conduct, and third-party platform terms.
@@ -60,14 +60,14 @@ Source: https://media.hiitun.top/en.md
 
 Sign in once, connect Chinese and global platforms, and use AI to create and publish with fewer switches.
 
-- 15 Chinese and global platforms
+- 16 Chinese and global platforms
 - AI content generation and publishing
 - Free to start
 - Three plans, upgrade anytime
 
 ## Chinese and global platforms, in one workspace
 
-15 platforms, one view of account status and publishing. Available capabilities depend on platform authorization.
+16 platforms, one view of account status and publishing. Available capabilities depend on platform authorization.
 
 ### Chinese platforms (9)
 
@@ -80,6 +80,7 @@ Sign in once, connect Chinese and global platforms, and use AI to create and pub
 - Toutiao
 - Zhihu
 - Kuaishou
+- Sohu Follow
 
 ### Global platforms (6)
 
@@ -124,7 +125,7 @@ Accounts, subscriptions, and website logs follow the Privacy Policy.
 
 ## Download HIITUN v0.1.24
 
-Choose the installer for your computer.
+This update adds Sohu Follow sign-in and publishing and lists payment methods for points purchases.
 
 - **Windows x64** (Windows 10 / 11, .exe, 264 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-win-x64-Setup.exe>
 - **Apple Silicon** (.dmg, 339 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-mac-arm64.dmg>
@@ -207,14 +208,14 @@ Source: https://media.hiitun.top/index.md
 
 登录一次，连接中国和全球平台。用 AI 生成内容、安排任务并发布，少切换，更多产出。
 
-- 15 个中国与全球平台
+- 16 个中国与全球平台
 - AI 内容生成与发布
 - 免费起步
 - 三档计划，随时升级
 
 ## 中国与全球平台，一处连接
 
-15 个平台，统一账号状态与发布流程。具体能力以平台授权为准。
+16 个平台，统一账号状态与发布流程。具体能力以平台授权为准。
 
 ### 中国平台（9 个）
 
@@ -227,6 +228,7 @@ Source: https://media.hiitun.top/index.md
 - 今日头条
 - 知乎
 - 快手
+- 搜狐关注流
 
 ### 全球平台（6 个）
 
@@ -271,7 +273,7 @@ Source: https://media.hiitun.top/index.md
 
 ## 下载 HIITUN v0.1.24
 
-选择与你的电脑匹配的安装包。
+新版加入搜狐关注流登录与发布，并在积分购买区展示付款方式。
 
 - **Windows x64**（Windows 10 / 11，.exe，264 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-win-x64-Setup.exe>
 - **Apple 芯片**（.dmg，339 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-mac-arm64.dmg>

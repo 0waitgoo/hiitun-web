@@ -6,14 +6,14 @@
 
 登录一次，连接中国和全球平台。用 AI 生成内容、安排任务并发布，少切换，更多产出。
 
-- 15 个中国与全球平台
+- 16 个中国与全球平台
 - AI 内容生成与发布
 - 免费起步
 - 三档计划，随时升级
 
 ## 中国与全球平台，一处连接
 
-15 个平台，统一账号状态与发布流程。具体能力以平台授权为准。
+16 个平台，统一账号状态与发布流程。具体能力以平台授权为准。
 
 ### 中国平台（9 个）
 
@@ -26,6 +26,7 @@
 - 今日头条
 - 知乎
 - 快手
+- 搜狐关注流
 
 ### 全球平台（6 个）
 
@@ -70,7 +71,7 @@
 
 ## 下载 HIITUN v0.1.24
 
-选择与你的电脑匹配的安装包。
+新版加入搜狐关注流登录与发布，并在积分购买区展示付款方式。
 
 - **Windows x64**（Windows 10 / 11，.exe，264 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-win-x64-Setup.exe>
 - **Apple 芯片**（.dmg，339 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-mac-arm64.dmg>
