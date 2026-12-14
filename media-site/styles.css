@@ -500,3 +500,8 @@ h1 span, .section-heading h2 span, .privacy-copy h2 span { color: #a8b8ff; }
   .platform-showcase-note { margin-top: 11px; font-size: 9px; text-align: left; }
 }
 
+
+.payment-options { margin-top: 24px; padding: 20px; border: 1px solid rgba(107,179,186,.35); border-radius: 16px; background: rgba(87,192,184,.06); text-align: center; }
+.payment-options h3 { margin: 0; font-size: 17px; }
+.payment-options p { margin: 8px 0; font-size: 15px; line-height: 1.7; text-wrap: balance; }
+.payment-options small { color: var(--muted); font-size: 13px; line-height: 1.65; }

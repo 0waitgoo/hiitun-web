@@ -70,7 +70,7 @@
     '输入兑换码': 'Enter redemption code',
     '立即兑换': 'Redeem',
     '兑换成功，会员状态已更新。': 'Redemption successful. Membership updated.',
-    '付款由 Waffo 安全处理；确认后会员状态会同步到桌面软件。': 'Payments are securely processed by Waffo. Your membership syncs to the desktop app after confirmation.',
+    '付款方式包括微信支付、支付宝、Visa、Mastercard、Apple Pay 和 Google Pay，以结账页显示为准。Waffo 确认付款后，会员状态会同步到桌面软件。': 'Payment methods include WeChat Pay, Alipay, Visa, Mastercard, Apple Pay and Google Pay. Check available options at checkout. Your membership syncs to the desktop app after Waffo confirms payment.',
     '打开安全结账页面': 'Open secure checkout',
     '刷新会员状态': 'Refresh membership',
     '取消自动续费': 'Cancel renewal',
