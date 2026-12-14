@@ -301,7 +301,7 @@
       });
     }
     if (cancelSubscriptionButton) {
-      cancelSubscriptionButton.hidden = !isActive || Boolean(membership?.cancelAtPeriodEnd);
+      cancelSubscriptionButton.hidden = !isActive || Boolean(membership?.lifetime) || Boolean(membership?.cancelAtPeriodEnd);
       cancelSubscriptionButton.disabled = checkoutPending;
     }
     if (!membership || membership.plan === 'none') {
