@@ -503,5 +503,7 @@ h1 span, .section-heading h2 span, .privacy-copy h2 span { color: #a8b8ff; }
 
 .payment-options { margin-top: 24px; padding: 20px; border: 1px solid rgba(107,179,186,.35); border-radius: 16px; background: rgba(87,192,184,.06); text-align: center; }
 .payment-options h3 { margin: 0; font-size: 17px; }
-.payment-options p { margin: 8px 0; font-size: 15px; line-height: 1.7; text-wrap: balance; }
+.payment-list { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin: 14px 0 12px; padding: 0; list-style: none; }
+.payment-item { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-soft); color: var(--text); font-size: 13px; font-weight: 600; }
+.payment-item img { width: 32px; height: 22px; flex-shrink: 0; border-radius: 4px; }
 .payment-options small { color: var(--muted); font-size: 13px; line-height: 1.65; }

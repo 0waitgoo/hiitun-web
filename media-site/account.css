@@ -64,6 +64,8 @@
 .account-plan-button small { color: var(--muted); font-size: 10px; font-weight: 500; }
 .account-plan-button:disabled { opacity: .58; cursor: not-allowed; }
 .account-plan-pro { border-color: rgba(74, 188, 164, .38); background: rgba(39, 119, 115, .13); }
+.account-payment-icons { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 11px 0 6px; }
+.account-payment-icons img { width: 32px; height: 21px; border-radius: 4px; }
 .account-plan-note { margin: 9px 0 3px; color: var(--quiet); font-size: 10px; line-height: 1.7; }
 .account-plan-controls { display: flex; justify-content: space-between; gap: 10px; margin-top: 5px; }
 .account-plan-refresh, .account-plan-cancel { min-height: 34px; padding: 0 11px; border: 1px solid var(--line); border-radius: 9px; background: transparent; color: var(--muted); font-size: 11px; cursor: pointer; }
