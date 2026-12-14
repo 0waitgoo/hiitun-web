@@ -17,7 +17,7 @@
 
 ## Download
 
-- Windows x64 and macOS (Apple Silicon and Intel) installers are available on the website and as direct GitHub Releases downloads, no account needed.
+- Windows x64 and macOS (Apple Silicon) installers are available on the website and as direct GitHub Releases downloads, no account needed.
 - The macOS installers are currently unsigned and not notarized by Apple.
 
 ## Documentation
