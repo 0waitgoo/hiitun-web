@@ -99,6 +99,7 @@
     '服务条款': 'Terms of Service',
     '和': 'and',
     '隐私政策': 'Privacy Policy',
+    '。': '.',
     '佛山市南海区合豚互联网服务部': 'Foshan Nanhai Hetun Internet Service Department'
   };
 
@@ -128,7 +129,7 @@
   };
 
   let language = readSetting(LANGUAGE_KEY, 'zh') === 'en' ? 'en' : 'zh';
-  let theme = readSetting(THEME_KEY, root.dataset.theme || 'dark') === 'light' ? 'light' : 'dark';
+  let theme = readSetting(THEME_KEY, root.dataset.theme || 'light') === 'dark' ? 'dark' : 'light';
   let mode = 'login';
   let codeTimer = null;
   let signedInUser = null;
@@ -240,7 +241,7 @@
   function applyTheme(nextTheme, persist = false) {
     theme = nextTheme === 'light' ? 'light' : 'dark';
     root.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'light' ? '#f4f7fb' : '#070b16');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'light' ? '#f8fbff' : '#070b16');
     document.querySelector('meta[name="color-scheme"]')?.setAttribute('content', theme);
     updateControls();
     if (persist) saveSetting(THEME_KEY, theme);

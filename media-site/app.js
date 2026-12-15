@@ -10,6 +10,33 @@
   const languageLabel = languageButton?.querySelector('.language-label');
 
   const copy = {
+    '免费下载桌面端': 'Download desktop app',
+    '登录 / 管理订阅': 'Log in / Manage plan',
+    '下载桌面端体验全部功能': 'Download desktop app for all features',
+    'AI 积分': 'AI points',
+    '文本生成按次扣除': 'Pay per text request',
+    '登录一次，': 'Sign in once,',
+    '账号与发布': 'Accounts & publishing',
+    '首页': 'Home',
+    '发布记录': 'Publishing history',
+    '设置': 'Settings',
+    '12 个账号': '12 accounts',
+    '周一运营贴 · X': 'Monday post · X',
+    '产品更新 · Instagram': 'Product update · Instagram',
+    '连接账号，选择运营配置。': 'Connect accounts and choose a workspace profile.',
+    'Windows 和 Mac Apple 芯片版已优化浅色主题对比度、隔离手动与自动发布队列并支持清空全部日志，新增 Instagram 登录与发布支持。': 'Windows and Mac Apple Silicon now feature refined light-theme contrast, isolated manual/automation queues, clear-all-logs, and Instagram sign-in and publishing.',
+    '百度网盘（国内分流下载）': 'Baidu Netdisk (China Mirror)',
+    '内含 Windows x64 与 Mac Apple 芯片版 v0.1.33 安装包，适合国内网络下载': 'Includes Windows x64 and Mac Apple Silicon v0.1.33 installers for faster downloads in mainland China',
+    '提取码：jndf': 'Code: jndf',
+    '前往百度网盘': 'Open Baidu Netdisk',
+    'AI 文本按积分使用': 'Use AI text generation with points',
+    '界面预览 · 示例数据': 'Interface preview · Sample data',
+    'Mac 安装包目前未通过 Apple 签名和公证。': 'The Mac installer is currently unsigned and not notarized.',
+    '付款方式': 'Payment methods',
+    '微信支付': 'WeChat Pay',
+    '支付宝': 'Alipay',
+    '可用方式因地区和购买类型而异，请以结账页显示为准。': 'Available options vary by region and purchase type. Check the options shown at checkout.',
+    'AI 文本每次成功生成或改写扣 1 积分。': 'AI text generation or rewriting costs 1 point per successful request.',
     "免费起步": "Free to start",
     "免费开始，按需升级。": "Start free and upgrade when you need to.",
     "0 元": "Free",
@@ -332,9 +359,9 @@
   }));
 
   let language = readSetting('hiitun-site-language', 'zh');
-  let theme = readSetting('hiitun-site-theme', root.dataset.theme || 'dark');
+  let theme = readSetting('hiitun-site-theme', root.dataset.theme || 'light');
   if (language !== 'en') language = 'zh';
-  if (theme !== 'light') theme = 'dark';
+  if (theme !== 'dark') theme = 'light';
 
   body.classList.add('has-js');
 
@@ -391,7 +418,7 @@
   function applyTheme(nextTheme, persist = false) {
     theme = nextTheme === 'light' ? 'light' : 'dark';
     root.dataset.theme = theme;
-    const color = theme === 'light' ? '#f4f7fb' : '#070b16';
+    const color = theme === 'light' ? '#f8fbff' : '#070b16';
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', color);
     document.querySelector('meta[name="color-scheme"]')?.setAttribute('content', theme);
     updateControls();
@@ -452,6 +479,52 @@
       if (!navigation.contains(event.target) && !menuButton.contains(event.target)) setMenuOpen(false);
     });
   }
+
+  const previewTabs = document.querySelectorAll('.preview-mode-tabs > button[data-preview-tab]');
+  const previewNavItems = document.querySelectorAll('.software-preview-sidebar .preview-nav-item');
+  const previewAccountsCard = document.querySelector('.preview-table-card');
+  const previewAiCard = document.querySelector('.preview-ai-card');
+
+  function activatePreviewPane(mode) {
+    previewTabs.forEach((btn) => {
+      const isMatch = btn.dataset.previewTab === mode;
+      btn.classList.toggle('active', isMatch);
+      btn.setAttribute('aria-pressed', String(isMatch));
+    });
+    if (previewAccountsCard && previewAiCard) {
+      previewAccountsCard.classList.toggle('is-highlighted', mode === 'accounts');
+      previewAiCard.classList.toggle('is-highlighted', mode === 'ai');
+    }
+    const targetNav = mode === 'ai' ? 'ai' : mode === 'accounts' ? 'accounts' : 'overview';
+    previewNavItems.forEach((item) => {
+      const navMode = item.dataset.previewNav;
+      if (!navMode) return;
+      item.classList.toggle('active', navMode === targetNav);
+    });
+  }
+
+  previewTabs.forEach((btn) => {
+    btn.addEventListener('click', () => activatePreviewPane(btn.dataset.previewTab || 'accounts'));
+  });
+
+  previewNavItems.forEach((item) => {
+    item.addEventListener('click', () => {
+      previewNavItems.forEach((other) => other.classList.remove('active'));
+      item.classList.add('active');
+      const nav = item.dataset.previewNav;
+      if (nav === 'ai' || nav === 'history') {
+        activatePreviewPane('ai');
+      } else if (nav === 'accounts') {
+        activatePreviewPane('accounts');
+      } else if (previewAccountsCard && previewAiCard) {
+        previewAccountsCard.classList.remove('is-highlighted');
+        previewAiCard.classList.remove('is-highlighted');
+      }
+      if (nav === 'ai') {
+        previewNavItems.forEach((other) => other.classList.toggle('active', other === item));
+      }
+    });
+  });
 
   const year = document.querySelector('[data-current-year]');
   if (year) year.textContent = String(new Date().getFullYear());

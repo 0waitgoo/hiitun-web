@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#070b16">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f8fbff">
   <meta name="description" content="Sign in once to connect Chinese and global platforms, publish with AI, and choose a monthly plan for your account volume.">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://media.hiitun.top/en/">
@@ -161,8 +161,8 @@
         <a href="#plans">Plans</a>
         <a href="#download">Downloads</a>
         <a class="nav-cta" href="/account.html">Log in <span aria-hidden="true">→</span></a>
-        <div class="nav-tools" aria-label="网站显示设置">
-          <button class="utility-toggle" id="theme-toggle" type="button" aria-label="切换到白天模式" title="切换到白天模式"><span class="utility-icon" aria-hidden="true">☼</span><span class="theme-label">白天模式</span></button>
+        <div class="nav-tools" aria-label="Site display settings">
+          <button class="utility-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="utility-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
           <a class="utility-toggle language-toggle" href="/" style="text-decoration:none" aria-label="Switch language to Chinese" title="Switch language to Chinese"><span class="language-label">中文</span></a>
         </div>
       </nav>
@@ -172,13 +172,12 @@
   <main id="main">
     <section class="hero page-width" id="top" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span>HIITUN MATRIX</p>
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>HIITUN MATRIX · v0.1.34</p>
         <h1 id="hero-title">One account,<br><span>manage every platform.</span></h1>
         <p class="hero-lede">Sign in once, connect Chinese and global platforms, and use AI to create and publish with fewer switches.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#plans">View plans <span aria-hidden="true">↓</span></a>
-          <a class="button button-quiet" href="/account.html">Log in <span aria-hidden="true">→</span></a>
-          <a class="button button-download" href="#download">Download the app <span aria-hidden="true">⇩</span></a>
+          <a class="button button-primary" href="#download">Download desktop app <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="/account.html">Log in / Manage plan <span aria-hidden="true">→</span></a>
         </div>
         <div class="hero-facts" aria-label="产品特点">
           <div><strong>16</strong><span>Chinese and global platforms</span></div>
@@ -212,9 +211,9 @@
               <div class="workspace-lower">
                 <section class="accounts-card" aria-label="示例账号列表">
                   <div class="card-heading"><div><span class="workspace-overline">ACCOUNT CENTER</span><h3>Account overview</h3></div><span class="small-link">View all <b>↗</b></span></div>
-                  <div class="account-row"><span class="account-mark mark-blue">A</span><span class="account-name"><b>Brand channel</b><small>Profile 01</small></span><span class="status-chip"><i></i>Connected</span></div>
-                  <div class="account-row"><span class="account-mark mark-pink">B</span><span class="account-name"><b>Creator profile</b><small>Profile 01</small></span><span class="status-chip"><i></i>Connected</span></div>
-                  <div class="account-row"><span class="account-mark mark-teal">C</span><span class="account-name"><b>Product updates</b><small>Profile 02</small></span><span class="status-chip"><i></i>Connected</span></div>
+                  <div class="account-row"><span class="account-logo-badge"><img src="/assets/platforms/weibo.svg" alt=""></span><span class="account-name"><b>Brand channel</b><small>Profile 01</small></span><span class="status-chip"><i></i>Connected</span></div>
+                  <div class="account-row"><span class="account-logo-badge"><img src="/assets/platforms/instagram.svg" alt=""></span><span class="account-name"><b>Creator profile</b><small>Profile 01</small></span><span class="status-chip"><i></i>Connected</span></div>
+                  <div class="account-row"><span class="account-logo-badge"><img src="/assets/platforms/youtube.svg" alt=""></span><span class="account-name"><b>Product updates</b><small>Profile 02</small></span><span class="status-chip"><i></i>Connected</span></div>
                 </section>
                 <section class="draft-card" aria-label="本地草稿示意">
                   <div class="draft-orb" aria-hidden="true">✳</div>
@@ -231,7 +230,6 @@
         <div class="float-note note-top"><span class="note-icon">✦</span><span><b>Local-first</b><small>Your content stays on your device</small></span></div>
         <div class="float-note note-bottom"><span class="api-spark">AI</span><span><b>AI points</b><small>Pay per text request</small></span></div>
       </div>
-      <a class="scroll-cue" href="#platforms"><span></span>View platforms and plans</a>
     </section>
 
     <section class="capability-strip" aria-label="工作台组成">
@@ -276,11 +274,11 @@
             <span class="platform-group-count">6 platforms</span>
           </div>
           <div class="platform-logo-grid platform-logo-grid-global" aria-label="全球平台">
-            <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/x-dark.svg" alt="X"><span>X</span><small>Formerly Twitter</small></a>
+            <a class="platform-logo-card" href="#product-preview"><img class="theme-logo-light" src="/assets/platforms/x.svg" alt="X"><img class="theme-logo-dark" src="/assets/platforms/x-dark.svg" alt=""><span>X</span><small>Formerly Twitter</small></a>
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/facebook.svg" alt="Facebook"><span>Facebook</span><small>Facebook</small></a>
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/instagram.svg" alt="Instagram"><span>Instagram</span><small>Instagram</small></a>
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/youtube.svg" alt="YouTube"><span>YouTube</span><small>YouTube</small></a>
-            <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/tiktok.svg" alt="TikTok"><span>TikTok</span><small>TikTok</small></a>
+            <a class="platform-logo-card" href="#product-preview"><img class="theme-logo-light" src="/assets/platforms/tiktok.svg" alt="TikTok"><img class="theme-logo-dark" src="/assets/platforms/tiktok-dark.svg" alt=""><span>TikTok</span><small>TikTok</small></a>
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/telegram.svg" alt="Telegram"><span>Telegram</span><small>Telegram</small></a>
           </div>
         </div>
@@ -314,12 +312,12 @@
         <div class="software-preview-body">
           <aside class="software-preview-sidebar" aria-label="软件导航">
             <span class="preview-sidebar-label">WORKSPACE</span>
-            <a class="preview-nav-item active" href="#product-preview"><span aria-hidden="true">⌂</span>Home</a>
-            <a class="preview-nav-item" href="#product-preview"><span aria-hidden="true">▦</span>Platform accounts</a>
-            <a class="preview-nav-item" href="#product-preview"><span aria-hidden="true">✦</span>AI automation</a>
-            <a class="preview-nav-item" href="#product-preview"><span aria-hidden="true">↗</span>Publishing history</a>
+            <button type="button" class="preview-nav-item active" data-preview-nav="overview"><span aria-hidden="true">⌂</span>Home</button>
+            <button type="button" class="preview-nav-item" data-preview-nav="accounts"><span aria-hidden="true">▦</span>Platform accounts</button>
+            <button type="button" class="preview-nav-item" data-preview-nav="ai"><span aria-hidden="true">✦</span>AI automation</button>
+            <button type="button" class="preview-nav-item" data-preview-nav="history"><span aria-hidden="true">↗</span>Publishing history</button>
             <span class="preview-sidebar-spacer"></span>
-            <a class="preview-nav-item" href="#product-preview"><span aria-hidden="true">⚙</span>Settings</a>
+            <button type="button" class="preview-nav-item" data-preview-nav="settings"><span aria-hidden="true">⚙</span>Settings</button>
           </aside>
 
           <div class="software-preview-main">
@@ -332,8 +330,8 @@
             </div>
 
             <div class="preview-mode-tabs" aria-label="软件工作区">
-              <span class="active">Platform / account operations</span>
-              <span>AI content publishing</span>
+              <button type="button" class="active" data-preview-tab="accounts" aria-pressed="true">Platform / account operations</button>
+              <button type="button" data-preview-tab="ai" aria-pressed="false">AI content publishing</button>
               <span class="preview-tab-count">12 accounts</span>
             </div>
 
@@ -345,12 +343,12 @@
 
             <div class="preview-columns">
               <section class="preview-table-card" aria-label="平台账号示例">
-                <div class="preview-card-head"><div><span class="preview-kicker">CONNECTED ACCOUNTS</span><h4>Connected platforms</h4></div><a href="#product-preview">View all <b aria-hidden="true">↗</b></a></div>
+                <div class="preview-card-head"><div><span class="preview-kicker">CONNECTED ACCOUNTS</span><h4>Connected platforms</h4></div><a href="#platforms">View all <b aria-hidden="true">↗</b></a></div>
                 <div class="preview-table-labels"><span>Platform / account</span><span>Status</span><span>Action</span></div>
-                <div class="preview-table-row"><span class="preview-platform"><i class="platform-logo logo-x">X</i><b>X</b><small>@hiitun_matrix</small></span><span class="preview-status"><i></i>Healthy</span><a href="#product-preview">View</a></div>
-                <div class="preview-table-row"><span class="preview-platform"><i class="platform-logo logo-instagram">◎</i><b>Instagram</b><small>@hiitun_daily</small></span><span class="preview-status"><i></i>Healthy</span><a href="#product-preview">View</a></div>
-                <div class="preview-table-row"><span class="preview-platform"><i class="platform-logo logo-youtube">▶</i><b>YouTube</b><small>HIITUN Channel</small></span><span class="preview-status"><i></i>Healthy</span><a href="#product-preview">View</a></div>
-                <div class="preview-table-row"><span class="preview-platform"><i class="platform-logo logo-tiktok">♪</i><b>TikTok</b><small>HIITUN Studio</small></span><span class="preview-status preview-status-warn"><i></i>Needs attention</span><a href="#product-preview">View</a></div>
+                <div class="preview-table-row"><span class="preview-platform"><i class="platform-logo-chip"><img class="theme-logo-light" src="/assets/platforms/x.svg" alt=""><img class="theme-logo-dark" src="/assets/platforms/x-dark.svg" alt=""></i><b>X</b><small>@hiitun_matrix</small></span><span class="preview-status"><i></i>Healthy</span><a href="#download">View</a></div>
+                <div class="preview-table-row"><span class="preview-platform"><i class="platform-logo-chip"><img src="/assets/platforms/instagram.svg" alt=""></i><b>Instagram</b><small>@hiitun_daily</small></span><span class="preview-status"><i></i>Healthy</span><a href="#download">View</a></div>
+                <div class="preview-table-row"><span class="preview-platform"><i class="platform-logo-chip"><img src="/assets/platforms/youtube.svg" alt=""></i><b>YouTube</b><small>HIITUN Channel</small></span><span class="preview-status"><i></i>Healthy</span><a href="#download">View</a></div>
+                <div class="preview-table-row"><span class="preview-platform"><i class="platform-logo-chip"><img class="theme-logo-light" src="/assets/platforms/tiktok.svg" alt=""><img class="theme-logo-dark" src="/assets/platforms/tiktok-dark.svg" alt=""></i><b>TikTok</b><small>HIITUN Studio</small></span><span class="preview-status preview-status-warn"><i></i>Needs attention</span><a href="#download">View</a></div>
               </section>
 
               <section class="preview-ai-card" aria-label="AI 自动运营界面预览">
@@ -370,7 +368,7 @@
               </section>
             </div>
 
-            <div class="software-preview-note"><span><i></i>Interface preview · Sample data</span><span>Sign in to use all features <b aria-hidden="true">→</b></span></div>
+            <div class="software-preview-note"><span><i></i>Interface preview · Sample data</span><a href="#download">Download desktop app for all features <b aria-hidden="true">→</b></a></div>
           </div>
         </div>
       </div>
