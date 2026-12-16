@@ -10,6 +10,77 @@
   const languageLabel = languageButton?.querySelector('.language-label');
 
   const copy = {
+    '一次创作，': 'Create once,',
+    '同步发往 16 个平台。': 'publish to 16 platforms.',
+    '告别浏览器来回切号、登录频繁掉线与重复改稿。把国内外 16 个社媒账号放进同一个本地工作台——独立环境自动保活，AI 一键改写适配各平台口吻，一键确认或队列自动分发。': 'Stop juggling browser tabs, expiring logins, and repetitive formatting. Keep 16 Chinese & global accounts online in one local workspace, adapt copy with AI, and publish together.',
+    '▶ 在线体验工作台': '▶ Try interactive workspace',
+    '0 元免费体验版起 · 无需绑卡 · 支持 Windows 10/11 与 Mac Apple Silicon': 'Starts at $0 Explore plan · No card required · Windows 10/11 & Apple Silicon',
+    '16 大平台': '16 platforms',
+    '国内与出海全覆盖': 'Chinese & global channels',
+    '独立隔离': 'Session isolation',
+    '自动保活减少反复扫码': 'Auto keep-alive logins',
+    '草稿与账号留在本机': 'Drafts & cookies stay on device',
+    '本机引擎就绪': 'Local engine ready',
+    '跨平台一键分发': 'One-click multi-publish',
+    '运行正常': 'Healthy',
+    '在线账号': 'Online accounts',
+    '本地素材': 'Local assets',
+    '同步目标矩阵': 'Sync targets',
+    '体验全部': 'Try live demo',
+    '小红书种草号': 'Xiaohongshu',
+    '已改写图文笔记': 'Adapted lifestyle note',
+    '已同步': 'Synced',
+    '@hiitun_daily · 配图帖': '@hiitun_daily · Carousel',
+    '@hiitun_matrix · 英文短推': '@hiitun_matrix · Concise post',
+    '一份原稿，多端风格': 'One brief, native tone',
+    '自动按小红书、X 与公众号读者习惯改写标题、正文与标签。': 'Tailor headlines, copy, and tags for Xiaohongshu, X, and WeChat readers automatically.',
+    '点击下方在线试玩': 'Try interactive workspace',
+    '按次适配多个平台': 'Multi-platform adaptation',
+    '过去手动切号发文': 'Manual multi-platform posting',
+    '耗时耗力': 'Time-consuming',
+    '同时开十几个浏览器标签，账号经常掉线重复扫码': 'Juggling a dozen browser tabs and scanning QR codes repeatedly',
+    '同一篇内容要手动改写 6 遍口吻、配图比例和标签': 'Rewriting copy, tags, and aspect ratios 6 times by hand',
+    '草稿、图片、发布记录散落在手机与电脑各处': 'Drafts and media scattered across chats and folders',
+    '单次跨平台更新约 45 分钟 · 容易漏发或串号': '~45 min per campaign · Easy to miss or mix accounts',
+    '使用 HIITUN 矩阵工作台': 'With HIITUN Matrix Workspace',
+    '高效稳妥': 'Recommended',
+    '最多 50 个国内外账号隔离环境保活，一屏管理': 'Up to 50 isolated domestic & global accounts kept online in one view',
+    '本地素材即取即用，AI 自动生成适配各平台的文案版本': 'Local asset library plus instant AI adaptation for each channel',
+    '支持手动精准分发或自动队列定时跑，互不干扰': 'Separate manual publish & scheduled automation queues without conflict',
+    '单次全矩阵发布缩短至 ~3 分钟 · 状态一屏掌握': 'Cut distribution time to ~3 min · Clear status per channel',
+    '先在线体验，': 'Try the workspace,',
+    '再决定要不要下载。': 'before you download.',
+    '切换下方功能模块、场景标签与勾选账号，直接试玩桌面工作台的核心流程。': 'Switch views, sample campaigns, and target accounts to experience the desktop workflow live.',
+    '16 平台协同': '16 channels',
+    '自动运营': 'AI Automation',
+    '手动运营': 'Manual Publish',
+    '账号管理': 'Account Matrix',
+    '下载桌面端': 'Download app',
+    '下载完整版 v0.1.34 ↓': 'Download v0.1.34 ↓',
+    'AI 一键分发': 'AI Automation',
+    'AI 自动运营': 'AI Automation',
+    '手动一键分发': 'Manual Publish',
+    '账号保活矩阵': 'Account Matrix',
+    '本地素材库': 'Local Assets',
+    '交互体验版': 'Live sandbox',
+    '可点击上方标签与场景按钮体验完整交互': 'Click the tabs and scenarios above to explore live behavior',
+    '立即下载桌面端开始使用': 'Download desktop app',
+    '不止是多发，': 'More than cross-posting,',
+    '更是你的增长中台。': 'your daily growth hub.',
+    '把琐碎重复的机械操作交给软件，你只管专心创作。': 'Let software handle the repetitive work while you focus on creating.',
+    '多号隔离，不反复扫码': 'Isolated accounts, less re-login',
+    '同一平台支持多个账号独立环境运行，自动巡检保持在线状态，打开软件就能直接发。': 'Run multiple accounts per platform in isolated environments with background session health checks.',
+    '专业版支持 50 个账号': 'Up to 50 accounts on Pro',
+    'AI 适配，手动自动双轨': 'Manual control + AI automation',
+    '需要精细排版时走手动多号同步；想保持稳定日更时切到自动运营队列，两条流水线互不冲突。': 'Hand-pick platforms for one-click manual publishing, or run scheduled AI queues in separate lanes.',
+    '图文 · 视频 · 纯文本全支持': 'Images · Video · Text',
+    '国内出海，一屏全覆盖': 'Chinese & global together',
+    '抖音、小红书、视频号、公众号与 X、Instagram、YouTube、TikTok 使用同一套高效工作流。': 'Manage Douyin, Xiaohongshu, Weibo, and WeChat alongside X, Instagram, YouTube, and TikTok.',
+    '一套操作打通 16 个平台': 'One workflow for 16 channels',
+    '把每天 45 分钟的切号发帖，压缩成 3 分钟。': 'Turn 45 minutes of tab switching into 3 minutes.',
+    '体验版 0 元起，无需绑卡即可接入 3 个账号；升级专业版一次买断永久使用。': 'Start free with 3 social accounts and local asset management, or unlock 50 accounts with a one-time Pro license.',
+    '登录 / 查看订阅': 'Log in / Plans',
+    '推荐当前设备': 'Recommended',
     '免费下载桌面端': 'Download desktop app',
     '登录 / 管理订阅': 'Log in / Manage plan',
     '下载桌面端体验全部功能': 'Download desktop app for all features',
@@ -323,7 +394,15 @@
     '示例账号列表': 'Sample account list',
     '本地草稿示意': 'Local draft preview',
     '工作台组成': 'Workspace overview',
-    '多平台运营示意': 'Multi-platform operations preview'
+    '多平台运营示意': 'Multi-platform operations preview',
+    '效率对比': 'Workflow comparison',
+    '中国平台': 'Chinese platforms',
+    '全球平台': 'Global platforms',
+    '软件界面预览，示例数据': 'Software interface preview, sample data',
+    '软件导航': 'Software navigation',
+    '软件工作区': 'Workspace modes',
+    '支持的付款方式': 'Supported payment methods',
+    '立即开始': 'Get started'
   };
 
   const pageMeta = {
@@ -415,6 +494,366 @@
     menuButton.setAttribute('aria-label', language === 'en' ? ariaCopy[label] : label);
   }
 
+  let currentPreviewTab = 'ai';
+  let currentScene = 'product';
+  let aiQueueSimulated = false;
+  let manualFormat = 'image';
+  let manualSimulated = false;
+  let accountsRegion = 'all';
+  const manualSelected = new Set(['xhs', 'douyin', 'ig', 'x']);
+
+  const previewStage = document.querySelector('#preview-stage');
+  const previewKicker = document.querySelector('#preview-kicker');
+  const previewViewTitle = document.querySelector('#preview-view-title');
+  const previewModeButtons = document.querySelectorAll('.preview-mode-tabs > button[data-preview-tab]');
+  const previewNavButtons = document.querySelectorAll('.software-preview-sidebar button.preview-nav-item[data-preview-tab]');
+  const heroDownloadCta = document.querySelector('#hero-download-cta');
+  const footerDownloadCta = document.querySelector('#footer-download-cta');
+
+  function detectVisitorOs() {
+    const ua = `${navigator.userAgent || ''} ${navigator.platform || ''}`.toLowerCase();
+    if (ua.includes('mac')) return 'mac';
+    if (ua.includes('win')) return 'win';
+    return null;
+  }
+
+  function applyOsRecommendation() {
+    const os = detectVisitorOs();
+    const isEn = language === 'en';
+    document.querySelectorAll('#download .download-card[data-os]').forEach((card) => {
+      const match = os && card.dataset.os === os;
+      card.classList.toggle('is-recommended', Boolean(match));
+      const badge = card.querySelector('[data-rec-badge]');
+      if (badge) {
+        badge.hidden = !match;
+        badge.textContent = isEn ? 'Recommended for you' : '推荐当前设备';
+      }
+    });
+    if (heroDownloadCta) {
+      const label = os === 'mac'
+        ? (isEn ? 'Download for Mac (v0.1.34)' : '免费下载 Mac 版 (v0.1.34)')
+        : os === 'win'
+          ? (isEn ? 'Download for Windows (v0.1.34)' : '免费下载 Windows 版 (v0.1.34)')
+          : (isEn ? 'Download desktop app' : '免费下载桌面端');
+      heroDownloadCta.innerHTML = `${label} <span aria-hidden="true">↓</span>`;
+    }
+    if (footerDownloadCta) {
+      const label = os === 'mac'
+        ? (isEn ? 'Download for Mac' : '立即下载 Mac 版')
+        : os === 'win'
+          ? (isEn ? 'Download for Windows' : '立即下载 Windows 版')
+          : (isEn ? 'Download desktop app' : '免费下载桌面端');
+      footerDownloadCta.innerHTML = `${label} <span aria-hidden="true">↓</span>`;
+    }
+  }
+
+  function logoHtml(plat) {
+    if (plat === 'x') {
+      return '<i class="platform-logo-chip"><img class="theme-logo-light" src="/assets/platforms/x.svg" alt=""><img class="theme-logo-dark" src="/assets/platforms/x-dark.svg" alt=""></i>';
+    }
+    if (plat === 'tiktok') {
+      return '<i class="platform-logo-chip"><img class="theme-logo-light" src="/assets/platforms/tiktok.svg" alt=""><img class="theme-logo-dark" src="/assets/platforms/tiktok-dark.svg" alt=""></i>';
+    }
+    return `<i class="platform-logo-chip"><img src="/assets/platforms/${plat}.svg" alt=""></i>`;
+  }
+
+  function renderPreviewStage() {
+    if (!previewStage) return;
+    const isEn = language === 'en';
+
+    previewModeButtons.forEach((btn) => {
+      const active = btn.dataset.previewTab === currentPreviewTab;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+    previewNavButtons.forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.previewTab === currentPreviewTab);
+    });
+
+    const headers = {
+      ai: isEn
+        ? ['AI AUTOMATION STUDIO', 'AI Automation · Cross-Platform Adaptation']
+        : ['AI AUTOMATION STUDIO', 'AI 自动运营 · 多平台改写'],
+      manual: isEn
+        ? ['MANUAL DISTRIBUTION', 'Manual Publish · Multi-Account One-Click Dispatch']
+        : ['MANUAL DISTRIBUTION', '手动运营 · 多账号勾选一键发布'],
+      accounts: isEn
+        ? ['ISOLATED ACCOUNT MATRIX', 'Account Matrix · Auto Keep-Alive']
+        : ['ISOLATED ACCOUNT MATRIX', '账号管理 · 独立环境保活巡检'],
+      assets: isEn
+        ? ['LOCAL ASSET LIBRARY', 'Local Assets · Stored On-Device']
+        : ['LOCAL ASSET LIBRARY', '本地素材库 · 硬盘直存零上云']
+    };
+
+    const [kickerText, headingText] = headers[currentPreviewTab] || headers.ai;
+    if (previewKicker) previewKicker.textContent = kickerText;
+    if (previewViewTitle) previewViewTitle.textContent = headingText;
+
+    if (currentPreviewTab === 'ai') {
+      const scenes = isEn ? {
+        product: {
+          brief: 'HIITUN v0.1.34 is live: Instagram login & publishing, frosted light mode, and isolated manual queues.',
+          tag: 'Adapting for 3 channels',
+          cards: [
+            { plat: 'xiaohongshu', name: 'Xiaohongshu', title: 'Manage 16 social platforms in one clean frosted workspace ✨', body: 'v0.1.34 just shipped! Native Instagram sign-in, isolated manual & auto queues, and zero tab chaos.', tags: '#CreatorTools #SocialMatrix' },
+            { plat: 'x', name: 'X (Twitter)', title: 'Ship once, reach 16 platforms without losing session logins.', body: 'HIITUN Matrix v0.1.34 brings full Instagram publishing, isolated manual queues, and local-first storage.', tags: '@hiitun_matrix · Concise post' },
+            { plat: 'fanhao', name: 'WeChat Official', title: 'HIITUN v0.1.34 Release: Instagram Publishing & Queue Isolation', body: 'Built for creator teams running multi-account channels. Keep cookies local and schedule cross-region drops safely.', tags: 'Long-form lead · Formatted' }
+          ]
+        },
+        creator: {
+          brief: 'Behind-the-scenes desk setup: how a solo creator runs 8 domestic & overseas accounts in 15 mins a day.',
+          tag: 'Lifestyle + Video brief',
+          cards: [
+            { plat: 'xiaohongshu', name: 'Xiaohongshu', title: 'My minimal 2026 creator workflow for managing 8 channels ☕️', body: 'Switched to a local desktop matrix app so I no longer scan QR codes five times every morning.', tags: '#DeskSetup #CreatorRoutine' },
+            { plat: 'instagram', name: 'Instagram', title: 'One shoot, 8 channels updated before coffee gets cold.', body: 'Swipe through how I batch carousels locally and sync captions cleanly across IG, X, and TikTok.', tags: '@hiitun_daily · Carousel' },
+            { plat: 'douyin', name: 'Douyin', title: 'Stop editing 6 copies manually — automate cross-platform prep', body: 'Attach local video once, adapt caption tone automatically, and track every account in one screen.', tags: 'Auto cover · Caption synced' }
+          ]
+        },
+        global: {
+          brief: 'New bilingual SaaS teardown: pricing strategy comparison between US & APAC developer tools.',
+          tag: 'CN + EN bilingual mode',
+          cards: [
+            { plat: 'zhihu', name: 'Zhihu', title: '为什么越来越多 SaaS 工具从纯订阅转向“终身买断 + 积分”？', body: '对比海外独立开发与国内团队常见定价方案，附实测转化差异与适用人群拆解。', tags: '深度长文 · 中文原稿' },
+            { plat: 'x', name: 'X (Twitter)', title: 'Why indie tools pair $19/mo tiers with $99 lifetime options.', body: 'Users love predictable local software with flexible AI credit packs. Here is what converts best.', tags: '@hiitun_matrix · English thread' },
+            { plat: 'youtube', name: 'YouTube', title: 'SaaS Pricing Breakdown (2026): Subscription vs Lifetime Key', body: 'Timestamps, benchmark numbers, and full deck included in the description.', tags: 'Community post · EN' }
+          ]
+        }
+      } : {
+        product: {
+          brief: 'HIITUN v0.1.34 正式发布：支持 Instagram 登录与发布、浅色毛玻璃界面，以及隔离手动作业队列。',
+          tag: '同步适配 3 平台风格',
+          cards: [
+            { plat: 'xiaohongshu', name: '小红书笔记', title: '做自媒体切号到怀疑人生？我把 16 个平台塞进了一个工作台✨', body: '刚升了 v0.1.34！浅色毛玻璃质感太舒服了，关键是 Instagram 也能直接连，手动和自动队列彻底分开不打架～', tags: '#自媒体效率 #多账号运营 #效率神器' },
+            { plat: 'x', name: 'X (Twitter)', title: 'Ship once, reach 16 platforms without losing session logins.', body: 'HIITUN Matrix v0.1.34 now ships full Instagram publishing, isolated manual vs. automated queues, and local-first storage.', tags: '@hiitun_matrix · 英文短推' },
+            { plat: 'fanhao', name: '微信公众号', title: 'HIITUN v0.1.34 更新：打通 Instagram，手动/自动运营彻底隔离', body: '面向多平台团队的全新浅色工作台正式可用。支持跨平台定时排期与独立日志清理，所有账号状态尽在掌控。', tags: '长文导语 · 自动排版适配' }
+          ]
+        },
+        creator: {
+          brief: '一人运营 8 个国内外账号的极简工作流：从选题、本地素材整理到每天 15 分钟发完矩阵。',
+          tag: '种草图文风格适配',
+          cards: [
+            { plat: 'xiaohongshu', name: '小红书笔记', title: '一个人管 8 个自媒体账号不崩盘的秘诀，全靠这台桌面工作台💻', body: '以前每天光扫二维码登录就要 20 分钟，现在全部账号静默保活，一次写完直接按各平台风格改好。', tags: '#一人公司 #创作者工作流' },
+            { plat: 'instagram', name: 'Instagram', title: 'One shoot, 8 channels updated before coffee cools down.', body: 'Keep raw photos on your own disk, adapt EN/ZH captions automatically, and sync every account together.', tags: '@hiitun_daily · 配图长文' },
+            { plat: 'douyin', name: '抖音', title: '别再手动改 6 遍文案了！一个本地工作台搞定全网分发', body: '支持本地视频与图文直发，选好账号直接跑，再也不用担心切浏览器传错文件。', tags: '自动配乐 · 文案同步' }
+          ]
+        },
+        global: {
+          brief: '出海产品双语拆解：为什么海外个人创作者和独立开发越来越看重“本地优先”软件体验？',
+          tag: '中英双语自动适配',
+          cards: [
+            { plat: 'zhihu', name: '知乎', title: '为什么“Local-First 本地优先”正在成为桌面工具的新分水岭？', body: '当账号登录态、原始素材与工作流都在本地受控时，创作者的安全感与响应速度完全不一样。', tags: '长文深度 · 中文输出' },
+            { plat: 'x', name: 'X (Twitter)', title: 'Local-first creator tools feel 10x faster and safer.', body: 'Keep your browser profiles, drafts, and media on disk while AI handles multi-channel adaptation.', tags: '@hiitun_matrix · 英文推文' },
+            { plat: 'youtube', name: 'YouTube', title: 'Why Local-First Workflows Win for Multi-Channel Creators', body: 'Full walkthrough + 2026 matrix benchmark links pinned below.', tags: '社区动态 · Global' }
+          ]
+        }
+      };
+      const data = scenes[currentScene] || scenes.product;
+      const pillLabels = isEn
+        ? { product: 'Product launch', creator: 'Creator review', global: 'Global bilingual' }
+        : { product: '新品上线发布', creator: '好物图文种草', global: '品牌出海双语' };
+      const btnText = aiQueueSimulated
+        ? (isEn ? '✓ Added 3 jobs to today queue' : '✓ 已排入今日自动队列 (3 条)')
+        : (isEn ? '⚡ Simulate queue sync' : '⚡ 模拟加入自动队列');
+      const stateText = aiQueueSimulated
+        ? (isEn ? '✓ Queued 09:30' : '✓ 已排期 09:30')
+        : (isEn ? 'Ready' : '待排期');
+
+      previewStage.innerHTML = `
+        <div class="preview-scene-bar">
+          <div class="preview-scene-pills">
+            ${Object.entries(pillLabels).map(([id, text]) => `<button type="button" class="preview-scene-pill${currentScene === id ? ' active' : ''}" data-scene="${id}">${text}</button>`).join('')}
+          </div>
+          <button type="button" class="preview-action-btn" id="preview-sim-queue">${btnText}</button>
+        </div>
+        <div class="preview-prompt-box">
+          <div><span>${isEn ? 'INPUT BRIEF · MASTER DRAFT' : 'INPUT BRIEF · 统一主题原稿'}</span><p>${data.brief}</p></div>
+          <span class="preview-prompt-tag">${data.tag}</span>
+        </div>
+        <div class="preview-ai-outputs">
+          ${data.cards.map((c) => `
+            <article class="preview-adapt-card${aiQueueSimulated ? ' is-synced' : ''}">
+              <div class="preview-adapt-head"><span class="preview-adapt-plat">${logoHtml(c.plat)}<b>${c.name}</b></span><span class="preview-adapt-state">${stateText}</span></div>
+              <p class="preview-adapt-title">${c.title}</p>
+              <p class="preview-adapt-body">${c.body}</p>
+              <span class="preview-adapt-tags">${c.tags}</span>
+            </article>
+          `).join('')}
+        </div>
+      `;
+    } else if (currentPreviewTab === 'manual') {
+      const accounts = [
+        { id: 'xhs', plat: 'xiaohongshu', name: isEn ? 'Xiaohongshu #1' : '#1 小红书种草号', sub: isEn ? 'Lifestyle notes' : '图文种草' },
+        { id: 'douyin', plat: 'douyin', name: isEn ? 'Douyin Studio' : '#4 抖音小豚豚', sub: isEn ? 'Video & image post' : '图文 / 视频' },
+        { id: 'weibo', plat: 'weibo', name: isEn ? 'Weibo Main' : '#2 微博羊毛豚', sub: isEn ? 'Instant feed' : '短文本 / 九宫格' },
+        { id: 'fanhao', plat: 'fanhao', name: isEn ? 'WeChat Official' : '#5 微信公众号', sub: isEn ? 'Formatted article' : '长图文' },
+        { id: 'ig', plat: 'instagram', name: 'Instagram', sub: '@hiitun_daily' },
+        { id: 'x', plat: 'x', name: 'X (Twitter)', sub: '@hiitun_matrix' }
+      ];
+      const formats = isEn
+        ? { image: 'Image + Copy', text: 'Text Only', video: 'Local Video', layout: 'Styled Card' }
+        : { image: '本地图文', text: '纯文本', video: '本地视频', layout: '爆款排版图' };
+      const selectedList = accounts.filter((a) => manualSelected.has(a.id));
+      const publishText = manualSimulated
+        ? (isEn ? `✓ Simulated dispatch to ${selectedList.length} accounts` : `✓ 已模拟并发发往 ${selectedList.length} 个账号`)
+        : (isEn ? `🚀 Simulate publish (${selectedList.length} selected)` : `🚀 模拟一键发布 (${selectedList.length} 个账号)`);
+
+      previewStage.innerHTML = `
+        <div class="preview-manual-wrap">
+          <div class="preview-scene-bar">
+            <div class="preview-scene-pills">
+              ${Object.entries(formats).map(([fid, label]) => `<button type="button" class="preview-scene-pill${manualFormat === fid ? ' active' : ''}" data-format="${fid}">${label}</button>`).join('')}
+            </div>
+            <button type="button" class="preview-action-btn" id="preview-sim-manual">${publishText}</button>
+          </div>
+          <div class="preview-manual-accounts">
+            ${accounts.map((acc) => {
+              const sel = manualSelected.has(acc.id);
+              return `
+                <button type="button" class="preview-manual-acc-btn${sel ? ' selected' : ''}" data-manual-acc="${acc.id}" aria-pressed="${sel}">
+                  <span class="preview-manual-acc-info">${logoHtml(acc.plat)}<span><b>${acc.name}</b><small>${acc.sub}</small></span></span>
+                  <span class="preview-check-pill" aria-hidden="true">${sel ? '✓' : ''}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+          <div class="preview-live-log">
+            <div class="preview-live-log-head">
+              <span>${isEn ? 'Manual Publish Queue (Isolated from AI Auto Queue)' : '手动发布队列（与自动运营队列完全隔离）'}</span>
+              <span>${selectedList.length} / ${accounts.length} ${isEn ? 'selected' : '已勾选'}</span>
+            </div>
+            <div class="preview-live-log-items">
+              ${selectedList.length === 0
+                ? `<div class="preview-live-log-row"><span>${isEn ? 'Select at least one account above to test manual dispatch.' : '请点击上方账号卡片勾选至少 1 个目标账号'}</span><b>--</b></div>`
+                : selectedList.slice(0, 3).map((acc) => `
+                  <div class="preview-live-log-row">
+                    <span>${acc.name} · ${formats[manualFormat]}</span>
+                    <b>${manualSimulated ? (isEn ? '✓ Published' : '✓ 已送达') : (isEn ? 'Ready' : '待发出')}</b>
+                  </div>
+                `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    } else if (currentPreviewTab === 'accounts') {
+      const items = [
+        { region: 'cn', plat: 'weibo', name: isEn ? '#1 Weibo Main' : '#1 微博 · 种草盒豚', status: isEn ? 'Online' : '正常 · 保活中' },
+        { region: 'cn', plat: 'douyin', name: isEn ? '#4 Douyin Daily' : '#4 抖音 · 小豚豚', status: isEn ? 'Online' : '正常 · 保活中' },
+        { region: 'cn', plat: 'xiaohongshu', name: isEn ? '#7 Xiaohongshu' : '#7 小红书笔记', status: isEn ? 'Online' : '正常 · 保活中' },
+        { region: 'cn', plat: 'sohu', name: isEn ? '#13 Sohu Follow' : '#13 搜狐关注流', status: isEn ? 'Online' : '正常 · 保活中' },
+        { region: 'en', plat: 'instagram', name: 'Instagram Daily', status: isEn ? 'Online' : '正常 · 保活中' },
+        { region: 'en', plat: 'x', name: 'X · @hiitun_matrix', status: isEn ? 'Online' : '正常 · 保活中' },
+        { region: 'en', plat: 'youtube', name: 'YouTube Studio', status: isEn ? 'Online' : '正常 · 保活中' },
+        { region: 'en', plat: 'tiktok', name: 'TikTok Creator', status: isEn ? 'Check needed' : '待一键登录' }
+      ];
+      const filtered = accountsRegion === 'all' ? items : items.filter((i) => i.region === accountsRegion);
+      const regionTabs = isEn
+        ? { all: 'All (8)', cn: 'Chinese (4)', en: 'Global (4)' }
+        : { all: '全部账号 (8)', cn: '国内平台 (4)', en: '全球平台 (4)' };
+
+      previewStage.innerHTML = `
+        <div class="preview-scene-bar">
+          <div class="preview-scene-pills">
+            ${Object.entries(regionTabs).map(([rk, label]) => `<button type="button" class="preview-scene-pill${accountsRegion === rk ? ' active' : ''}" data-region="${rk}">${label}</button>`).join('')}
+          </div>
+          <span class="preview-running"><i></i>${isEn ? 'Auto patrol every 3–5h' : '每 3–5 小时自动巡检保活'}</span>
+        </div>
+        <div class="preview-account-matrix">
+          ${filtered.map((item) => `
+            <article class="preview-matrix-item">
+              <div class="preview-matrix-top">
+                ${logoHtml(item.plat)}
+                <span class="preview-status${item.plat === 'tiktok' ? ' preview-status-warn' : ''}"><i></i>${item.status}</span>
+              </div>
+              <div><b>${item.name}</b><small>${isEn ? 'Isolated profile' : '独立指纹环境'}</small></div>
+            </article>
+          `).join('')}
+        </div>
+      `;
+    } else {
+      const assets = isEn ? [
+        { badge: '4:5 COVER', title: 'Product Launch Carousel Kit', desc: '12 local PNG slides stored on disk · zero cloud upload.' },
+        { badge: 'TEMPLATE', title: 'High-Retention Opening Hooks', desc: 'Reusable Xiaohongshu & X opener snippets ready to paste.' },
+        { badge: 'VIDEO CLIP', title: '15s Feature Walkthrough.mp4', desc: 'Synced cleanly to Douyin, Channels, YouTube Shorts, and TikTok.' }
+      ] : [
+        { badge: '4:5 封面组', title: 'v0.1.34 新品发布配图包', desc: '12 张本地高清图直存硬盘，创作时拖拽即用，零云端同步。' },
+        { badge: '文案模板', title: '高点击爆款开头与结尾组件', desc: '小红书种草标签组、X 英文钩子模板随写随插入。' },
+        { badge: '15s 视频', title: '桌面端工作流实录切片.mp4', desc: '一键分发至抖音、视频号、TikTok 与 YouTube Shorts。' }
+      ];
+
+      previewStage.innerHTML = `
+        <div class="preview-scene-bar">
+          <span class="preview-prompt-tag">${isEn ? '100% Stored on local disk · Zero cloud lock-in' : '100% 存储在你的本地电脑 · 不占云端额度'}</span>
+          <a class="preview-action-btn" href="#download">${isEn ? 'Get desktop app' : '下载体验完整素材库'} ↓</a>
+        </div>
+        <div class="preview-assets-grid">
+          ${assets.map((a) => `
+            <article class="preview-asset-card">
+              <div class="preview-asset-thumb">${a.badge}</div>
+              <b>${a.title}</b>
+              <small>${a.desc}</small>
+            </article>
+          `).join('')}
+        </div>
+      `;
+    }
+  }
+
+  previewStage?.addEventListener('click', (event) => {
+    const target = event.target instanceof Element ? event.target : null;
+    if (!target) return;
+    const sceneBtn = target.closest('[data-scene]');
+    if (sceneBtn) {
+      currentScene = sceneBtn.getAttribute('data-scene') || 'product';
+      aiQueueSimulated = false;
+      renderPreviewStage();
+      return;
+    }
+    if (target.closest('#preview-sim-queue')) {
+      aiQueueSimulated = !aiQueueSimulated;
+      renderPreviewStage();
+      return;
+    }
+    const fmtBtn = target.closest('[data-format]');
+    if (fmtBtn) {
+      manualFormat = fmtBtn.getAttribute('data-format') || 'image';
+      manualSimulated = false;
+      renderPreviewStage();
+      return;
+    }
+    const accBtn = target.closest('[data-manual-acc]');
+    if (accBtn) {
+      const id = accBtn.getAttribute('data-manual-acc');
+      if (id) {
+        if (manualSelected.has(id)) manualSelected.delete(id);
+        else manualSelected.add(id);
+        manualSimulated = false;
+        renderPreviewStage();
+      }
+      return;
+    }
+    if (target.closest('#preview-sim-manual')) {
+      if (manualSelected.size > 0) {
+        manualSimulated = !manualSimulated;
+        renderPreviewStage();
+      }
+      return;
+    }
+    const regionBtn = target.closest('[data-region]');
+    if (regionBtn) {
+      accountsRegion = regionBtn.getAttribute('data-region') || 'all';
+      renderPreviewStage();
+    }
+  });
+
+  [...previewModeButtons, ...previewNavButtons].forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const nextTab = btn.dataset.previewTab;
+      if (!nextTab) return;
+      currentPreviewTab = nextTab;
+      renderPreviewStage();
+    });
+  });
+
   function applyTheme(nextTheme, persist = false) {
     theme = nextTheme === 'light' ? 'light' : 'dark';
     root.dataset.theme = theme;
@@ -444,6 +883,8 @@
     });
     if (menuButton) setMenuOpen(menuButton.getAttribute('aria-expanded') === 'true');
     updateControls();
+    applyOsRecommendation();
+    renderPreviewStage();
     if (persist) saveSetting('hiitun-site-language', language);
   }
 
@@ -479,52 +920,6 @@
       if (!navigation.contains(event.target) && !menuButton.contains(event.target)) setMenuOpen(false);
     });
   }
-
-  const previewTabs = document.querySelectorAll('.preview-mode-tabs > button[data-preview-tab]');
-  const previewNavItems = document.querySelectorAll('.software-preview-sidebar .preview-nav-item');
-  const previewAccountsCard = document.querySelector('.preview-table-card');
-  const previewAiCard = document.querySelector('.preview-ai-card');
-
-  function activatePreviewPane(mode) {
-    previewTabs.forEach((btn) => {
-      const isMatch = btn.dataset.previewTab === mode;
-      btn.classList.toggle('active', isMatch);
-      btn.setAttribute('aria-pressed', String(isMatch));
-    });
-    if (previewAccountsCard && previewAiCard) {
-      previewAccountsCard.classList.toggle('is-highlighted', mode === 'accounts');
-      previewAiCard.classList.toggle('is-highlighted', mode === 'ai');
-    }
-    const targetNav = mode === 'ai' ? 'ai' : mode === 'accounts' ? 'accounts' : 'overview';
-    previewNavItems.forEach((item) => {
-      const navMode = item.dataset.previewNav;
-      if (!navMode) return;
-      item.classList.toggle('active', navMode === targetNav);
-    });
-  }
-
-  previewTabs.forEach((btn) => {
-    btn.addEventListener('click', () => activatePreviewPane(btn.dataset.previewTab || 'accounts'));
-  });
-
-  previewNavItems.forEach((item) => {
-    item.addEventListener('click', () => {
-      previewNavItems.forEach((other) => other.classList.remove('active'));
-      item.classList.add('active');
-      const nav = item.dataset.previewNav;
-      if (nav === 'ai' || nav === 'history') {
-        activatePreviewPane('ai');
-      } else if (nav === 'accounts') {
-        activatePreviewPane('accounts');
-      } else if (previewAccountsCard && previewAiCard) {
-        previewAccountsCard.classList.remove('is-highlighted');
-        previewAiCard.classList.remove('is-highlighted');
-      }
-      if (nav === 'ai') {
-        previewNavItems.forEach((other) => other.classList.toggle('active', other === item));
-      }
-    });
-  });
 
   const year = document.querySelector('[data-current-year]');
   if (year) year.textContent = String(new Date().getFullYear());
