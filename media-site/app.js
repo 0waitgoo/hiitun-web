@@ -11,15 +11,16 @@
 
   const copy = {
     '一次创作，': 'Create once,',
-    '同步发往 16 个平台。': 'publish to 16 platforms.',
-    '告别浏览器来回切号、登录频繁掉线与重复改稿。把国内外 16 个社媒账号放进同一个本地工作台——独立环境自动保活，AI 一键改写适配各平台口吻，一键确认或队列自动分发。': 'Stop juggling browser tabs, expiring logins, and repetitive formatting. Keep 16 Chinese & global accounts online in one local workspace, adapt copy with AI, and publish together.',
-    '▶ 在线体验工作台': '▶ Try interactive workspace',
-    '0 元免费体验版起 · 无需绑卡 · 支持 Windows 10/11 与 Mac Apple Silicon': 'Starts at $0 Explore plan · No card required · Windows 10/11 & Apple Silicon',
-    '16 大平台': '16 platforms',
-    '国内与出海全覆盖': 'Chinese & global channels',
-    '独立隔离': 'Session isolation',
-    '自动保活减少反复扫码': 'Auto keep-alive logins',
-    '草稿与账号留在本机': 'Drafts & cookies stay on device',
+    '同步 16 个平台。': 'reach 16 platforms.',
+    '一处管理国内外多账号，AI 自动适配并分发。': 'Manage every social channel locally. Adapt & publish with AI.',
+    '▶ 在线体验': '▶ Try live',
+    '0 元起 · 无需绑卡 · 支持 Windows / Mac': 'From $0 · No card required · Windows & Mac',
+    '16 平台': '16 platforms',
+    '国内与海外': 'CN & Global',
+    '自动保活': 'Keep-alive',
+    '减少扫码掉线': 'Stay signed in',
+    '本地优先': 'Local-first',
+    '数据留本机': 'On-device data',
     '本机引擎就绪': 'Local engine ready',
     '跨平台一键分发': 'One-click multi-publish',
     '运行正常': 'Healthy',
@@ -32,25 +33,24 @@
     '已同步': 'Synced',
     '@hiitun_daily · 配图帖': '@hiitun_daily · Carousel',
     '@hiitun_matrix · 英文短推': '@hiitun_matrix · Concise post',
-    '一份原稿，多端风格': 'One brief, native tone',
-    '自动按小红书、X 与公众号读者习惯改写标题、正文与标签。': 'Tailor headlines, copy, and tags for Xiaohongshu, X, and WeChat readers automatically.',
-    '点击下方在线试玩': 'Try interactive workspace',
-    '按次适配多个平台': 'Multi-platform adaptation',
-    '过去手动切号发文': 'Manual multi-platform posting',
-    '耗时耗力': 'Time-consuming',
-    '同时开十几个浏览器标签，账号经常掉线重复扫码': 'Juggling a dozen browser tabs and scanning QR codes repeatedly',
-    '同一篇内容要手动改写 6 遍口吻、配图比例和标签': 'Rewriting copy, tags, and aspect ratios 6 times by hand',
-    '草稿、图片、发布记录散落在手机与电脑各处': 'Drafts and media scattered across chats and folders',
-    '单次跨平台更新约 45 分钟 · 容易漏发或串号': '~45 min per campaign · Easy to miss or mix accounts',
-    '使用 HIITUN 矩阵工作台': 'With HIITUN Matrix Workspace',
-    '高效稳妥': 'Recommended',
-    '最多 50 个国内外账号隔离环境保活，一屏管理': 'Up to 50 isolated domestic & global accounts kept online in one view',
-    '本地素材即取即用，AI 自动生成适配各平台的文案版本': 'Local asset library plus instant AI adaptation for each channel',
-    '支持手动精准分发或自动队列定时跑，互不干扰': 'Separate manual publish & scheduled automation queues without conflict',
-    '单次全矩阵发布缩短至 ~3 分钟 · 状态一屏掌握': 'Cut distribution time to ~3 min · Clear status per channel',
-    '先在线体验，': 'Try the workspace,',
-    '再决定要不要下载。': 'before you download.',
-    '切换下方功能模块、场景标签与勾选账号，直接试玩桌面工作台的核心流程。': 'Switch views, sample campaigns, and target accounts to experience the desktop workflow live.',
+    '多端 AI 改写': 'Multi-tone AI',
+    '自动适配三端风格。': 'Auto-fit every feed.',
+    '在线试玩': 'Try live',
+    '数据存本机': 'Stored on device',
+    '按次适配平台': 'Pay per run',
+    '传统手动切号': 'Manual switching',
+    '~45 分钟/次': '~45 min / post',
+    '多标签切号，频繁掉线扫码': 'Browser tab chaos & frequent QR re-logins',
+    '手改 6 遍口吻与排版': 'Rewriting copy & tags 6 times by hand',
+    '草稿素材散落各处': 'Assets scattered across folders & chats',
+    'HIITUN 工作台': 'HIITUN Matrix',
+    '~3 分钟/次': '~3 min / post',
+    '50 账号独立隔离保活': 'Up to 50 isolated keep-alive accounts',
+    'AI 一键适配多平台口吻': 'One-click AI adaptation per channel',
+    '手动与自动队列隔离分发': 'Separate manual & auto publishing queues',
+    '在线体验，': 'Try it live,',
+    '先试再下载。': 'before downloading.',
+    '点击标签与账号，试玩核心流程。': 'Click tabs and accounts to test the workflow.',
     '16 平台协同': '16 channels',
     '自动运营': 'AI Automation',
     '手动运营': 'Manual Publish',
@@ -63,22 +63,31 @@
     '账号保活矩阵': 'Account Matrix',
     '本地素材库': 'Local Assets',
     '交互体验版': 'Live sandbox',
-    '可点击上方标签与场景按钮体验完整交互': 'Click the tabs and scenarios above to explore live behavior',
-    '立即下载桌面端开始使用': 'Download desktop app',
-    '不止是多发，': 'More than cross-posting,',
-    '更是你的增长中台。': 'your daily growth hub.',
-    '把琐碎重复的机械操作交给软件，你只管专心创作。': 'Let software handle the repetitive work while you focus on creating.',
-    '多号隔离，不反复扫码': 'Isolated accounts, less re-login',
-    '同一平台支持多个账号独立环境运行，自动巡检保持在线状态，打开软件就能直接发。': 'Run multiple accounts per platform in isolated environments with background session health checks.',
-    '专业版支持 50 个账号': 'Up to 50 accounts on Pro',
-    'AI 适配，手动自动双轨': 'Manual control + AI automation',
-    '需要精细排版时走手动多号同步；想保持稳定日更时切到自动运营队列，两条流水线互不冲突。': 'Hand-pick platforms for one-click manual publishing, or run scheduled AI queues in separate lanes.',
-    '图文 · 视频 · 纯文本全支持': 'Images · Video · Text',
-    '国内出海，一屏全覆盖': 'Chinese & global together',
-    '抖音、小红书、视频号、公众号与 X、Instagram、YouTube、TikTok 使用同一套高效工作流。': 'Manage Douyin, Xiaohongshu, Weibo, and WeChat alongside X, Instagram, YouTube, and TikTok.',
-    '一套操作打通 16 个平台': 'One workflow for 16 channels',
-    '把每天 45 分钟的切号发帖，压缩成 3 分钟。': 'Turn 45 minutes of tab switching into 3 minutes.',
-    '体验版 0 元起，无需绑卡即可接入 3 个账号；升级专业版一次买断永久使用。': 'Start free with 3 social accounts and local asset management, or unlock 50 accounts with a one-time Pro license.',
+    '支持点击上方标签试玩': 'Click tabs above to try live',
+    '三大优势，': 'Three edges,',
+    '省时省心。': 'save hours daily.',
+    '少切换，多产出。': 'Fewer switches, more output.',
+    '多号隔离保活': 'Isolated keep-alive',
+    '独立环境运行，定期巡检减少扫码。': 'Run multiple accounts per platform without constant re-login.',
+    '最多 50 个账号': 'Up to 50 accounts',
+    '手动 + 自动双轨': 'Manual + AI dual track',
+    '手动勾选同步发，AI 队列按期自动跑。': 'One-click manual batch publish or scheduled AI queues.',
+    '图文 · 视频 · 纯文本': 'Images · Video · Text',
+    '国内出海一屏管': 'CN & Global in one',
+    '覆盖国内 10 平台与全球 6 大平台。': '10 Chinese platforms + 6 global platforms under one UI.',
+    '共 16 个平台': '16 channels total',
+    '数据留在': 'Your data stays',
+    '你自己的设备。': 'on your device.',
+    '草稿与素材存本机，按需连接平台。': 'Drafts stay local; connect only when you act.',
+    '隐私政策': 'Privacy Policy',
+    '草稿、素材与配置留在本机。': 'Drafts, media & profiles stay on-device.',
+    '仅在你发布时连接目标平台。': 'Connects to platforms only when you publish.',
+    '自选 AI': 'Your AI choice',
+    '仅发送至你选择的 AI 服务商。': 'Requests go only to your chosen provider.',
+    '账号与订阅信息按隐私政策处理。': 'Accounts and billing follow the Privacy Policy.',
+    'v0.1.34：新增 Instagram 登录发布、手自动队列隔离与浅色主题优化。': 'v0.1.34 adds Instagram login & publishing, isolated queues, and light-theme polish.',
+    '3 分钟发完 16 个平台。': 'Reach 16 platforms in 3 minutes.',
+    '0 元免费体验版起，即下即用。': 'Start free with $0 Explore plan. Ready on Windows & Mac.',
     '登录 / 查看订阅': 'Log in / Plans',
     '推荐当前设备': 'Recommended',
     '免费下载桌面端': 'Download desktop app',
@@ -592,58 +601,58 @@
     if (currentPreviewTab === 'ai') {
       const scenes = isEn ? {
         product: {
-          brief: 'HIITUN v0.1.34 is live: Instagram login & publishing, frosted light mode, and isolated manual queues.',
-          tag: 'Adapting for 3 channels',
+          brief: 'HIITUN v0.1.34: Instagram publishing & isolated queues.',
+          tag: '3 channels',
           cards: [
-            { plat: 'xiaohongshu', name: 'Xiaohongshu', title: 'Manage 16 social platforms in one clean frosted workspace ✨', body: 'v0.1.34 just shipped! Native Instagram sign-in, isolated manual & auto queues, and zero tab chaos.', tags: '#CreatorTools #SocialMatrix' },
-            { plat: 'x', name: 'X (Twitter)', title: 'Ship once, reach 16 platforms without losing session logins.', body: 'HIITUN Matrix v0.1.34 brings full Instagram publishing, isolated manual queues, and local-first storage.', tags: '@hiitun_matrix · Concise post' },
-            { plat: 'fanhao', name: 'WeChat Official', title: 'HIITUN v0.1.34 Release: Instagram Publishing & Queue Isolation', body: 'Built for creator teams running multi-account channels. Keep cookies local and schedule cross-region drops safely.', tags: 'Long-form lead · Formatted' }
+            { plat: 'xiaohongshu', name: 'Xiaohongshu', title: '16 social channels, one workspace ✨', body: 'v0.1.34 adds Instagram sign-in, frosted glass & queue isolation.', tags: '#CreatorTools' },
+            { plat: 'x', name: 'X (Twitter)', title: 'Ship once, publish to 16 channels.', body: 'v0.1.34 brings full Instagram publishing and isolated queues.', tags: '@hiitun_matrix' },
+            { plat: 'fanhao', name: 'WeChat Official', title: 'HIITUN v0.1.34 Release', body: 'Local-first workspace with IG sync & scheduled drops.', tags: 'Long-form lead' }
           ]
         },
         creator: {
-          brief: 'Behind-the-scenes desk setup: how a solo creator runs 8 domestic & overseas accounts in 15 mins a day.',
-          tag: 'Lifestyle + Video brief',
+          brief: 'How one creator runs 8 domestic & global channels in 15 min/day.',
+          tag: 'Creator style',
           cards: [
-            { plat: 'xiaohongshu', name: 'Xiaohongshu', title: 'My minimal 2026 creator workflow for managing 8 channels ☕️', body: 'Switched to a local desktop matrix app so I no longer scan QR codes five times every morning.', tags: '#DeskSetup #CreatorRoutine' },
-            { plat: 'instagram', name: 'Instagram', title: 'One shoot, 8 channels updated before coffee gets cold.', body: 'Swipe through how I batch carousels locally and sync captions cleanly across IG, X, and TikTok.', tags: '@hiitun_daily · Carousel' },
-            { plat: 'douyin', name: 'Douyin', title: 'Stop editing 6 copies manually — automate cross-platform prep', body: 'Attach local video once, adapt caption tone automatically, and track every account in one screen.', tags: 'Auto cover · Caption synced' }
+            { plat: 'xiaohongshu', name: 'Xiaohongshu', title: 'Manage 8 channels without tab chaos ☕️', body: 'Auto keep-alive logins save 20 minutes every morning.', tags: '#CreatorWorkflow' },
+            { plat: 'instagram', name: 'Instagram', title: 'One shoot, 8 channels updated.', body: 'Keep media local and sync adapted captions cleanly.', tags: '@hiitun_daily' },
+            { plat: 'douyin', name: 'Douyin', title: 'One desk for local video & copy', body: 'Batch dispatch across channels in seconds.', tags: 'Auto caption' }
           ]
         },
         global: {
-          brief: 'New bilingual SaaS teardown: pricing strategy comparison between US & APAC developer tools.',
-          tag: 'CN + EN bilingual mode',
+          brief: 'Why local-first tools win for multi-channel creators.',
+          tag: 'CN + EN bilingual',
           cards: [
-            { plat: 'zhihu', name: 'Zhihu', title: '为什么越来越多 SaaS 工具从纯订阅转向“终身买断 + 积分”？', body: '对比海外独立开发与国内团队常见定价方案，附实测转化差异与适用人群拆解。', tags: '深度长文 · 中文原稿' },
-            { plat: 'x', name: 'X (Twitter)', title: 'Why indie tools pair $19/mo tiers with $99 lifetime options.', body: 'Users love predictable local software with flexible AI credit packs. Here is what converts best.', tags: '@hiitun_matrix · English thread' },
-            { plat: 'youtube', name: 'YouTube', title: 'SaaS Pricing Breakdown (2026): Subscription vs Lifetime Key', body: 'Timestamps, benchmark numbers, and full deck included in the description.', tags: 'Community post · EN' }
+            { plat: 'zhihu', name: 'Zhihu', title: '为什么“本地优先”成为桌面工具分水岭？', body: '账号状态与原始素材留在本机，更安全也更快。', tags: '中文深度' },
+            { plat: 'x', name: 'X (Twitter)', title: 'Local-first creator tools feel 10x safer.', body: 'Keep profiles & drafts on disk while AI handles adaptation.', tags: '@hiitun_matrix' },
+            { plat: 'youtube', name: 'YouTube', title: 'Local-First Multi-Channel Workflow', body: 'Full walkthrough and benchmark links below.', tags: 'Global' }
           ]
         }
       } : {
         product: {
-          brief: 'HIITUN v0.1.34 正式发布：支持 Instagram 登录与发布、浅色毛玻璃界面，以及隔离手动作业队列。',
-          tag: '同步适配 3 平台风格',
+          brief: 'HIITUN v0.1.34：支持 Instagram 发布、浅色主题与手自动队列隔离。',
+          tag: '适配 3 平台',
           cards: [
-            { plat: 'xiaohongshu', name: '小红书笔记', title: '做自媒体切号到怀疑人生？我把 16 个平台塞进了一个工作台✨', body: '刚升了 v0.1.34！浅色毛玻璃质感太舒服了，关键是 Instagram 也能直接连，手动和自动队列彻底分开不打架～', tags: '#自媒体效率 #多账号运营 #效率神器' },
-            { plat: 'x', name: 'X (Twitter)', title: 'Ship once, reach 16 platforms without losing session logins.', body: 'HIITUN Matrix v0.1.34 now ships full Instagram publishing, isolated manual vs. automated queues, and local-first storage.', tags: '@hiitun_matrix · 英文短推' },
-            { plat: 'fanhao', name: '微信公众号', title: 'HIITUN v0.1.34 更新：打通 Instagram，手动/自动运营彻底隔离', body: '面向多平台团队的全新浅色工作台正式可用。支持跨平台定时排期与独立日志清理，所有账号状态尽在掌控。', tags: '长文导语 · 自动排版适配' }
+            { plat: 'xiaohongshu', name: '小红书', title: '16 个自媒体平台，一屏搞定 ✨', body: 'v0.1.34 支持 IG 直连、浅色毛玻璃与隔离队列。', tags: '#自媒体效率' },
+            { plat: 'x', name: 'X (Twitter)', title: 'Ship once, publish to 16 channels.', body: 'v0.1.34 adds Instagram publishing and isolated queues.', tags: '@hiitun_matrix' },
+            { plat: 'fanhao', name: '公众号', title: 'HIITUN v0.1.34：打通 IG 与双队列隔离', body: '浅色工作台上线，支持跨平台定时排期。', tags: '长图文适配' }
           ]
         },
         creator: {
-          brief: '一人运营 8 个国内外账号的极简工作流：从选题、本地素材整理到每天 15 分钟发完矩阵。',
-          tag: '种草图文风格适配',
+          brief: '一人每天 15 分钟管好 8 个国内外账号的极简流程。',
+          tag: '图文种草风',
           cards: [
-            { plat: 'xiaohongshu', name: '小红书笔记', title: '一个人管 8 个自媒体账号不崩盘的秘诀，全靠这台桌面工作台💻', body: '以前每天光扫二维码登录就要 20 分钟，现在全部账号静默保活，一次写完直接按各平台风格改好。', tags: '#一人公司 #创作者工作流' },
-            { plat: 'instagram', name: 'Instagram', title: 'One shoot, 8 channels updated before coffee cools down.', body: 'Keep raw photos on your own disk, adapt EN/ZH captions automatically, and sync every account together.', tags: '@hiitun_daily · 配图长文' },
-            { plat: 'douyin', name: '抖音', title: '别再手动改 6 遍文案了！一个本地工作台搞定全网分发', body: '支持本地视频与图文直发，选好账号直接跑，再也不用担心切浏览器传错文件。', tags: '自动配乐 · 文案同步' }
+            { plat: 'xiaohongshu', name: '小红书', title: '一个人管 8 个号不掉线的秘诀 💻', body: '账号静默保活，一次写完直接多端改写。', tags: '#创作者工作流' },
+            { plat: 'instagram', name: 'Instagram', title: 'One shoot, 8 channels updated.', body: 'Keep raw photos local and adapt captions cleanly.', tags: '@hiitun_daily' },
+            { plat: 'douyin', name: '抖音', title: '别再手改 6 遍文案了！', body: '本地视频与图文直发，一键勾选即跑。', tags: '图文视频直发' }
           ]
         },
         global: {
-          brief: '出海产品双语拆解：为什么海外个人创作者和独立开发越来越看重“本地优先”软件体验？',
-          tag: '中英双语自动适配',
+          brief: '出海创作者为什么偏爱“本地优先”的多账号工具？',
+          tag: '中英双语适配',
           cards: [
-            { plat: 'zhihu', name: '知乎', title: '为什么“Local-First 本地优先”正在成为桌面工具的新分水岭？', body: '当账号登录态、原始素材与工作流都在本地受控时，创作者的安全感与响应速度完全不一样。', tags: '长文深度 · 中文输出' },
-            { plat: 'x', name: 'X (Twitter)', title: 'Local-first creator tools feel 10x faster and safer.', body: 'Keep your browser profiles, drafts, and media on disk while AI handles multi-channel adaptation.', tags: '@hiitun_matrix · 英文推文' },
-            { plat: 'youtube', name: 'YouTube', title: 'Why Local-First Workflows Win for Multi-Channel Creators', body: 'Full walkthrough + 2026 matrix benchmark links pinned below.', tags: '社区动态 · Global' }
+            { plat: 'zhihu', name: '知乎', title: '为什么“本地优先”正在成为工具分水岭？', body: '登录态与素材留在本地硬盘，安全且响应快。', tags: '中文长文' },
+            { plat: 'x', name: 'X (Twitter)', title: 'Local-first tools feel 10x faster and safer.', body: 'Keep profiles on disk while AI adapts copy.', tags: '@hiitun_matrix' },
+            { plat: 'youtube', name: 'YouTube', title: 'Local-First Multi-Channel Workflow', body: 'Full walkthrough and setup notes pinned below.', tags: 'Global' }
           ]
         }
       };
