@@ -5,12 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f8fbff">
-  <meta name="description" content="Sign in once to connect Chinese and global platforms, publish with AI, and choose a monthly plan for your account volume.">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="HIITUN Matrix (v0.1.34): Create once, reach 16 Chinese & global social platforms. Local-first desktop workspace with isolated keep-alive accounts and AI adaptation.">
+  <meta name="keywords" content="HIITUN, HIITUN Matrix, multi-account social media manager, cross-posting desktop app, AI social publishing, local-first creator workspace">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://media.hiitun.top/en/">
   <link rel="alternate" hreflang="zh-CN" href="https://media.hiitun.top/">
   <link rel="alternate" hreflang="en" href="https://media.hiitun.top/en/">
   <link rel="alternate" hreflang="x-default" href="https://media.hiitun.top/">
+  <link rel="alternate" type="text/markdown" title="Markdown Overview" href="https://media.hiitun.top/en.md">
+  <link rel="alternate" type="text/plain" title="LLM Context" href="https://media.hiitun.top/llms.txt">
   <meta property="og:url" content="https://media.hiitun.top/en/">
   <meta property="og:image" content="https://media.hiitun.top/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -36,109 +40,116 @@
   <script>try{localStorage.setItem('hiitun-site-language','en')}catch(e){}</script>
   <script src="/app.js" defer></script>
   <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "HIITUN Matrix",
-    "alternateName": "HIITUN 多账号运营工作台",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": [
-      "Windows",
-      "macOS"
-    ],
-    "url": "https://media.hiitun.top/",
-    "downloadUrl": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.34/HIITUN-Matrix-0.1.34-mac-arm64.dmg",
-    "softwareVersion": "0.1.34",
-    "inLanguage": [
-      "en",
-      "zh-CN"
-    ],
-    "author": {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
       "@type": "Organization",
+      "@id": "https://media.hiitun.top/#organization",
       "name": "HIITUN",
-      "url": "https://media.hiitun.top/"
+      "url": "https://media.hiitun.top/",
+      "logo": "https://media.hiitun.top/assets/hiitun-media-logo.svg",
+      "email": "support@hiitun.com",
+      "sameAs": [
+        "https://github.com/0waitgoo/hiitun-web",
+        "https://www.producthunt.com/posts/hiitun-matrix"
+      ]
     },
-    "description": "Desktop workspace for Windows and macOS. Manage multiple social accounts across 16 platforms from one place, write with AI using points, and publish everywhere. Drafts, content and account tokens stay local by default.",
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Explore",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "Free plan: 3 platform accounts, 1 automation profile."
-      },
-      {
-        "@type": "Offer",
-        "name": "Standard",
-        "price": "19",
-        "priceCurrency": "USD",
-        "description": "Monthly subscription: 50 platform accounts, 8 automation profiles, 500 points per paid billing cycle."
-      },
-      {
-        "@type": "Offer",
-        "name": "Pro",
-        "price": "99",
-        "priceCurrency": "USD",
-        "description": "One-time payment, permanent activation: 50 platform accounts, 8 automation profiles, 3,000 points once."
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What are the main differences between the three plans?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Free supports 3 accounts and 1 configuration. Standard and Pro each support 50 accounts and 8 configurations."
+    {
+      "@type": "WebSite",
+      "@id": "https://media.hiitun.top/en/#website",
+      "url": "https://media.hiitun.top/en/",
+      "name": "HIITUN Multi-Account Media Workspace",
+      "publisher": { "@id": "https://media.hiitun.top/#organization" },
+      "inLanguage": ["en", "zh-CN"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://media.hiitun.top/#app",
+      "name": "HIITUN Matrix",
+      "alternateName": "HIITUN Multi-Account Media Workspace",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": ["Windows 10", "Windows 11", "macOS Apple Silicon"],
+      "softwareRequirements": "Windows 10/11 (x64) or macOS (Apple Silicon)",
+      "url": "https://media.hiitun.top/en/",
+      "downloadUrl": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.34/HIITUN-Matrix-0.1.34-mac-arm64.dmg",
+      "installUrl": "https://media.hiitun.top/en/#download",
+      "screenshot": "https://media.hiitun.top/og-image.png",
+      "softwareVersion": "0.1.34",
+      "releaseNotes": "v0.1.34 adds Instagram sign-in & publishing, isolated manual vs. automated queues, and light-theme contrast polish.",
+      "inLanguage": ["en", "zh-CN"],
+      "publisher": { "@id": "https://media.hiitun.top/#organization" },
+      "description": "Local-first desktop workspace for Windows and Apple Silicon Macs. Isolate up to 50 social accounts across 16 Chinese and global platforms, adapt copy with AI, and run manual or automated publishing queues while drafts and cookies stay on-device.",
+      "featureList": [
+        "16 supported channels: Douyin, Xiaohongshu, WeChat Channels, WeChat Official, Weibo, Bilibili, Toutiao, Zhihu, Kuaishou, Sohu Follow, X, Facebook, Instagram, YouTube, TikTok, and Telegram",
+        "Isolated multi-account sessions with background keep-alive health checks (up to 50 accounts and 8 profiles)",
+        "Manual batch publishing and AI automated cross-platform adaptation in separate, isolated queues",
+        "Local-first storage architecture keeping drafts, media assets, and tokens on-device"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Explore",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free plan: 3 platform accounts, 1 workspace profile."
+        },
+        {
+          "@type": "Offer",
+          "name": "Standard",
+          "price": "19",
+          "priceCurrency": "USD",
+          "description": "Monthly subscription: 50 platform accounts, 8 workspace profiles, 500 points per paid billing cycle."
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro",
+          "price": "99",
+          "priceCurrency": "USD",
+          "description": "One-time payment, permanent activation: 50 platform accounts, 8 workspace profiles, 3,000 points once."
         }
-      },
-      {
-        "@type": "Question",
-        "name": "How is AI usage billed?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "AI text generation or rewriting costs 1 point per successful request."
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://media.hiitun.top/en/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between the three plans?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Free supports 3 accounts and 1 configuration. Standard and Pro each support 50 accounts and 8 configurations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is AI usage billed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI text generation or rewriting costs 1 point per successful request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are drafts and assets uploaded to HIITUN’s cloud?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Drafts and assets stay on-device; platforms and AI connect when you act. Account and subscription data follow the Privacy Policy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I sign in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Select “Log in” and use the HIITUN account email and password from the desktop app."
+          }
         }
-      },
-      {
-        "@type": "Question",
-        "name": "Are drafts and assets uploaded to HIITUN's cloud?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Drafts, assets, tasks, social authorizations, and settings stay on your device. The software sends necessary information to a social platform or your chosen AI provider only when you initiate an action. See the Privacy Policy for account, subscription, and website log information."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I sign in?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Select “Log in” in the header or on a plan card, then use the HIITUN account email and password registered in the desktop app."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Which platforms does HIITUN Matrix support?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "16 platforms: Douyin, Xiaohongshu, Bilibili, Weibo, Zhihu, Toutiao, Kuaishou, Sohu Follow, WeChat Video, WeChat Official Account, X (Twitter), Instagram, Facebook, YouTube, TikTok and Telegram."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How do points work?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "AI text generation or rewriting costs 1 point per successful request. A points pack costs $1 for 1,000 points in the app."
-        }
-      }
-    ]
-  }
-]
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>

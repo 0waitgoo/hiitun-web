@@ -5,12 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f8fbff">
-  <meta name="description" content="HIITUN 多账号运营工作台：登录一个账号，管理多平台账号，使用 AI 自动运营和发布，并按清晰的订阅计划扩展规模。">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="HIITUN 多账号运营工作台（v0.1.34）：一次创作同步发往 16 个国内外社媒平台，多号独立隔离保活，AI 自动适配并分发，草稿与账号留在本机。">
+  <meta name="keywords" content="HIITUN, HIITUN Matrix, 多账号运营, 自媒体矩阵工具, 多平台发布软件, 小红书抖音X同步发布, 本地优先运营工作台">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://media.hiitun.top/">
   <link rel="alternate" hreflang="zh-CN" href="https://media.hiitun.top/">
   <link rel="alternate" hreflang="en" href="https://media.hiitun.top/en/">
   <link rel="alternate" hreflang="x-default" href="https://media.hiitun.top/">
+  <link rel="alternate" type="text/markdown" title="Markdown Overview" href="https://media.hiitun.top/index.md">
+  <link rel="alternate" type="text/plain" title="LLM Context" href="https://media.hiitun.top/llms.txt">
   <meta property="og:url" content="https://media.hiitun.top/">
   <meta property="og:image" content="https://media.hiitun.top/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -35,109 +39,117 @@
   <link rel="stylesheet" href="/downloads.css">
   <script src="/app.js" defer></script>
   <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "HIITUN Matrix",
-    "alternateName": "HIITUN 多账号运营工作台",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": [
-      "Windows",
-      "macOS"
-    ],
-    "url": "https://media.hiitun.top/",
-    "downloadUrl": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.34/HIITUN-Matrix-0.1.34-mac-arm64.dmg",
-    "softwareVersion": "0.1.34",
-    "inLanguage": [
-      "en",
-      "zh-CN"
-    ],
-    "author": {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
       "@type": "Organization",
+      "@id": "https://media.hiitun.top/#organization",
       "name": "HIITUN",
-      "url": "https://media.hiitun.top/"
+      "legalName": "佛山市南海区合豚互联网服务部",
+      "url": "https://media.hiitun.top/",
+      "logo": "https://media.hiitun.top/assets/hiitun-media-logo.svg",
+      "email": "support@hiitun.com",
+      "sameAs": [
+        "https://github.com/0waitgoo/hiitun-web",
+        "https://www.producthunt.com/posts/hiitun-matrix"
+      ]
     },
-    "description": "Desktop workspace for Windows and macOS. Manage multiple social accounts across 16 platforms from one place, write with AI using points, and publish everywhere. Drafts, content and account tokens stay local by default.",
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Explore",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "Free plan: 3 platform accounts, 1 automation profile."
-      },
-      {
-        "@type": "Offer",
-        "name": "Standard",
-        "price": "19",
-        "priceCurrency": "USD",
-        "description": "Monthly subscription: 50 platform accounts, 8 automation profiles, 500 points per paid billing cycle."
-      },
-      {
-        "@type": "Offer",
-        "name": "Pro",
-        "price": "99",
-        "priceCurrency": "USD",
-        "description": "One-time payment, permanent activation: 50 platform accounts, 8 automation profiles, 3,000 points once."
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "三个计划的主要区别是什么？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "体验版支持 3 个平台账号和 1 个配置。标准版和专业版均支持 50 个平台账号和 8 个配置。"
+    {
+      "@type": "WebSite",
+      "@id": "https://media.hiitun.top/#website",
+      "url": "https://media.hiitun.top/",
+      "name": "HIITUN 多账号运营工作台",
+      "publisher": { "@id": "https://media.hiitun.top/#organization" },
+      "inLanguage": ["zh-CN", "en"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://media.hiitun.top/#app",
+      "name": "HIITUN Matrix",
+      "alternateName": "HIITUN 多账号运营工作台",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": ["Windows 10", "Windows 11", "macOS Apple Silicon"],
+      "softwareRequirements": "Windows 10/11 (x64) or macOS (Apple Silicon)",
+      "url": "https://media.hiitun.top/",
+      "downloadUrl": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.34/HIITUN-Matrix-0.1.34-mac-arm64.dmg",
+      "installUrl": "https://media.hiitun.top/#download",
+      "screenshot": "https://media.hiitun.top/og-image.png",
+      "softwareVersion": "0.1.34",
+      "releaseNotes": "v0.1.34 新增 Instagram 登录与发布支持、手动与自动运营队列彻底隔离及浅色主题优化。",
+      "inLanguage": ["zh-CN", "en"],
+      "publisher": { "@id": "https://media.hiitun.top/#organization" },
+      "description": "支持 Windows 与 macOS 的本地优先自媒体多账号工作台。可一屏隔离管理最多 50 个账号，覆盖抖音、小红书、视频号、公众号、微博、B站、X、Instagram、YouTube、TikTok 等 16 个国内外平台，支持 AI 适配改写与手动/自动双轨发布，草稿与账号凭据仅留在本机。",
+      "featureList": [
+        "覆盖抖音、小红书、视频号、公众号、微博、哔哩哔哩、今日头条、知乎、快手、搜狐关注流及 X、Facebook、Instagram、YouTube、TikTok、Telegram 共 16 个平台",
+        "同平台多账号独立指纹环境与自动巡检保活，最多支持 50 个平台账号与 8 个运营配置",
+        "AI 多平台口吻改写适配，支持手动精准群发与自动运营队列双轨隔离执行",
+        "本地优先存储架构，草稿、本地素材库与账号登录态留在本机设备"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "体验版",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "0 元免费版：支持 3 个平台账号与 1 个运营配置。"
+        },
+        {
+          "@type": "Offer",
+          "name": "标准版",
+          "price": "19",
+          "priceCurrency": "USD",
+          "description": "按月订阅：支持 50 个平台账号与 8 个运营配置，每个成功付款周期赠 500 积分。"
+        },
+        {
+          "@type": "Offer",
+          "name": "专业版",
+          "price": "99",
+          "priceCurrency": "USD",
+          "description": "一次付款永久激活：支持 50 个平台账号与 8 个运营配置，一次赠 3,000 积分。"
         }
-      },
-      {
-        "@type": "Question",
-        "name": "使用 AI 如何计费？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "AI 文本每次成功生成或改写扣 1 积分。"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://media.hiitun.top/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "三个计划的主要区别是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "体验版支持 3 个平台账号和 1 个配置。标准版和专业版均支持 50 个平台账号和 8 个配置。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "使用 AI 如何计费？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI 文本每次成功生成或改写扣 1 积分。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "草稿和素材会上传到 HIITUN 云端吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "草稿和素材保存在本机，操作时才连接平台或 AI。账号与订阅信息按隐私政策处理。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何登录？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "点击“登录”，使用桌面软件注册的 HIITUN 账号邮箱和密码登录。"
+          }
         }
-      },
-      {
-        "@type": "Question",
-        "name": "草稿和素材会上传到 HIITUN 云端吗？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "草稿和素材保存在本机，操作时才连接平台或 AI。账号与订阅信息按隐私政策处理。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "如何登录？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "点击“登录”，使用桌面软件注册的 HIITUN 账号邮箱和密码登录。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "HIITUN Matrix 支持哪些平台？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "共 16 个平台：抖音、小红书、哔哩哔哩、微博、知乎、今日头条、快手、搜狐关注流、微信视频号、微信公众号、X（Twitter）、Instagram、Facebook、YouTube、TikTok、Telegram。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "积分怎么计费？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "AI 文本每次成功生成或改写扣 1 积分。积分包在客户端购买，每 1 美元兑换 1,000 积分。"
-        }
-      }
-    ]
-  }
-]
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>

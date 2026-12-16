@@ -1,35 +1,46 @@
 # HIITUN Matrix
 
-> HIITUN Matrix is a desktop workspace for Windows and macOS that manages multiple social media accounts from one place. Log in once per account, write once with built-in AI or your own AI API, and publish to 16 platforms. Drafts, content and account tokens stay on the local device by default.
+> HIITUN Matrix (`v0.1.34`) is a local-first desktop workspace for Windows and macOS (Apple Silicon) that manages up to 50 social media accounts across 16 Chinese and global platforms from one screen. Sign in once with isolated sessions and background keep-alive, adapt content with AI, and publish manually or via isolated automated queues while keeping drafts and cookies on your device.
 
-## Platforms
+## Version & Platforms
 
-- 16 platforms: Douyin, Xiaohongshu, Bilibili, Weibo, Zhihu, Toutiao, Kuaishou, Sohu Follow, WeChat Video, WeChat Official Account, X (Twitter), Instagram, Facebook, YouTube, TikTok, Telegram
+- Current Release: `v0.1.34` (adds native Instagram login & publishing, isolated manual vs. automated publishing queues, clear-all-logs, and frosted Light Mode + Dark Mode UI)
+- 16 Platforms (10 Chinese + 6 Global):
+  - Chinese (10): Douyin, Xiaohongshu, WeChat Channels (Video), WeChat Official Account, Weibo, Bilibili, Toutiao, Zhihu, Kuaishou, Sohu Follow
+  - Global (6): X (Twitter), Instagram, Facebook, YouTube, TikTok, Telegram
+
+## Core Capabilities
+
+- Isolated Multi-Account Keep-Alive: Run multiple accounts per platform in isolated environments with automatic health checks every 3–5 hours to reduce QR re-logins.
+- Dual Publishing Lanes: Use Manual Publish for multi-account batch publishing (images, plain text, local video, layout cards) or AI Automation for scheduled cross-platform queues—kept completely isolated from each other.
+- Local Asset Library: Store cover kits, templates, images, and videos locally on disk with zero forced cloud sync.
 
 ## Plans (USD)
 
-- Explore: free, 3 platform accounts, 1 automation profile, 0 starting points
-- Standard: $19 per month, 50 platform accounts, 8 automation profiles, 500 points per paid billing cycle
-- Pro: $99 one-time payment, permanent activation, 50 platform accounts, 8 automation profiles, 3,000 points once
-- Standard and Pro have the same features; only the payment method differs.
-- Points: $1 buys 1,000 points in the app. Built-in AI costs 1 point per successful generation or rewrite. Using your own AI API costs no points; you pay the provider directly.
-- Plans cover software use only; third-party API fees are separate.
+- Explore ($0 / Free): 3 platform accounts, 1 workspace profile, 0 starting points
+- Standard ($19 / month): 50 platform accounts, 8 workspace profiles, 500 points per paid billing cycle
+- Pro ($99 / lifetime, one-time payment): 50 platform accounts, 8 workspace profiles, 3,000 points once
+- Standard and Pro include identical software capabilities; only the billing model differs.
+- Points: $1 buys 1,000 points in the app. AI text generation or rewriting costs 1 point per successful request.
+- Plans cover software usage only; third-party AI API costs (if used) are billed separately by your chosen provider.
 
-## Download
+## Download (v0.1.34)
 
-- Windows x64 and macOS (Apple Silicon) installers are available on the website and as direct GitHub Releases downloads, no account needed.
-- The macOS installers are currently unsigned and not notarized by Apple.
+- Windows x64 (`422 MB`, Windows 10/11 `.exe`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.34/HIITUN-Matrix-0.1.34-win-x64-Setup.exe
+- Mac Apple Silicon (`316 MB`, `.dmg`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.34/HIITUN-Matrix-0.1.34-mac-arm64.dmg
+- China Mirror (Baidu Netdisk, includes v0.1.33 installers, extraction code `jndf`): https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf
+- Note: The macOS Apple Silicon `.dmg` installer is currently unsigned and not notarized by Apple.
 
 ## Documentation
 
-- [HIITUN Matrix — Product Overview](https://media.hiitun.top/en.md): What HIITUN Matrix does, the 16 supported platforms, the three-step workflow, local-first data, download links, plans and FAQ.
-- [Account / Log in](https://media.hiitun.top/account.md): Sign in with the HIITUN account email and password registered in the desktop app; buy or manage Standard and Pro memberships.
-- [Privacy Policy](https://media.hiitun.top/privacy-policy-en.md): What information HIITUN processes, local storage, AI and platform disclosures, retention, and U.S. privacy rights.
-- [Terms of Service](https://media.hiitun.top/terms-en.md): Plans, prices, renewal and cancellation, refunds, user conduct, and third-party platform terms.
+- [HIITUN Matrix — Product Overview (English)](https://media.hiitun.top/en.md): Full product overview, 16 supported platforms, dual publishing workflow, downloads, pricing, and FAQ.
+- [HIITUN 多账号运营工作台 (Chinese)](https://media.hiitun.top/index.md): 中文产品介绍、16 大国内外平台清单、核心功能、v0.1.34 下载与套餐说明。
+- [Account / Log in](https://media.hiitun.top/account.md): Sign in, purchase Standard/Pro memberships via Waffo checkout, or redeem codes.
+- [Privacy Policy (English)](https://media.hiitun.top/privacy-policy-en.md): Data handling, local-first storage, AI & platform disclosures, and U.S. privacy rights.
+- [Terms of Service (English)](https://media.hiitun.top/terms-en.md): Plans, billing, cancellation, refunds, and third-party platform rules.
 
 ## Optional
 
-- [HIITUN 多账号运营工作台 (Chinese)](https://media.hiitun.top/index.md): Chinese version of the product overview: features, platforms, plans and FAQ.
-- [Privacy Policy (Chinese)](https://media.hiitun.top/privacy-policy.md): Chinese version of the Privacy Policy.
-- [Terms of Service (Chinese)](https://media.hiitun.top/terms.md): Chinese version of the Terms of Service.
+- [Privacy Policy (Chinese)](https://media.hiitun.top/privacy-policy.md): 隐私政策（简体中文）。
+- [Terms of Service (Chinese)](https://media.hiitun.top/terms.md): 服务条款（简体中文）。
 - [Product Hunt launch](https://www.producthunt.com/posts/hiitun-matrix): HIITUN Matrix on Product Hunt.

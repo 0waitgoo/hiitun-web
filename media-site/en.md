@@ -1,25 +1,21 @@
-# HIITUN Multi-Account Media Workspace
+# HIITUN Multi-Account Media Workspace (HIITUN Matrix v0.1.34)
 
-> Sign in once to connect Chinese and global platforms, publish with AI, and choose a monthly plan for your account volume.
+> Create once, reach 16 platforms. Manage Chinese and global social media accounts locally, adapt copy per channel with AI, and publish together. Free Explore plan starts at $0 for Windows 10/11 and Mac Apple Silicon.
 
-## One account, manage every platform
+## Key Advantages
 
-Sign in once, connect Chinese and global platforms, and use AI to create and publish with fewer switches.
+- **Isolated Keep-Alive**: Run multiple accounts per platform in isolated environments with background patrol checks every 3–5 hours to reduce QR re-logins.
+- **Manual + AI Dual Track**: Use Manual Publish for multi-account batch publishing (images, text, local video, styled cards) or AI Automation for scheduled cross-platform queues—kept isolated from each other.
+- **Chinese & Global in One UI**: Manage 10 Chinese platforms and 6 global platforms under one local-first desktop workflow.
+- **Local-First Architecture**: Drafts, media libraries, and account cookies stay on your device by default; external requests happen only when you publish or run AI.
 
-- 16 Chinese and global platforms
-- AI content generation and publishing
-- Free to start
-- Three plans, upgrade anytime
+## Supported Platforms (16 Total)
 
-## Chinese and global platforms, in one workspace
-
-16 platforms, one view of account status and publishing. Available capabilities depend on platform authorization.
-
-### Chinese platforms (9)
+### Chinese Platforms (10)
 
 - Douyin
 - Xiaohongshu
-- WeChat Video (WeChat Channels)
+- WeChat Channels (WeChat Video)
 - WeChat Official Account
 - Weibo
 - Bilibili
@@ -28,77 +24,48 @@ Sign in once, connect Chinese and global platforms, and use AI to create and pub
 - Kuaishou
 - Sohu Follow
 
-### Global platforms (6)
+### Global Platforms (6)
 
 - X (formerly Twitter)
 - Facebook
-- Instagram
+- Instagram (native sign-in & publishing added in v0.1.34)
 - YouTube
 - TikTok
 - Telegram
 
-## Sign in once, the full workflow
+## Workflow Comparison
 
-Accounts, AI tasks, and publishing queues in one app: Home, platform accounts, AI automation, publishing history, and settings.
+- **Manual switching (~45 min / post)**: Tab chaos, frequent QR re-logins, rewriting copy 6 times by hand, scattered files.
+- **HIITUN Matrix (~3 min / post)**: Up to 50 isolated keep-alive accounts, one-click AI tone adaptation per platform, and separate manual/auto queues.
 
-- Platform account center: connect accounts and view account status and publishing health.
-- AI automation: content generation, platform adaptation, and an automated publishing queue.
+## Download HIITUN v0.1.34
 
-Interface preview below uses sample data, not real accounts.
+v0.1.34 adds Instagram login & publishing, isolated manual vs. automated queues with clear-all-logs, and frosted light-theme polish.
 
-### Interface preview (sample data)
+- **Windows x64** (Windows 10 / 11 · `.exe` · 422 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.34/HIITUN-Matrix-0.1.34-win-x64-Setup.exe>
+- **Apple Silicon** (macOS Apple Silicon · `.dmg` · 316 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.34/HIITUN-Matrix-0.1.34-mac-arm64.dmg>
+- **Baidu Netdisk (China Mirror, includes v0.1.33 installers, code `jndf`)**: <https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf>
 
-- Account workspace: 8 of 10 connected accounts, 2 of 2 workspace profiles, 14 local drafts saved on this device.
-- Connected accounts: 12 platform accounts across 6 platforms; 10 healthy connections, 2 need attention (re-sign-in).
-- AI automation: 3 tasks running today; 8 items in the automated publishing queue.
-- Sample accounts: X @hiitun_matrix (healthy), Instagram @hiitun_daily (healthy), YouTube HIITUN Channel (healthy), TikTok HIITUN Studio (needs attention).
+Note: The Mac installer is currently unsigned and not notarized by Apple.
 
-## Three steps, to get started
+## Pricing Plans (USD)
 
-1. **Connect accounts** — Connect accounts and choose a workspace profile. Limits follow your plan.
-2. **Prepare content** — Organize content, add AI when needed. Stored locally.
-3. **Review and publish** — Check accounts, confirm publishing. You confirm.
-
-## Your content stays on your own device
-
-Drafts and assets stay local; platforms and AI connect when you act.
-
-- **Stored locally** — Drafts, assets, and settings stay on-device.
-- **Sent when you act** — Connect platforms when you act.
-- **Use your chosen AI** — AI requests go only to your chosen provider.
-
-Accounts, subscriptions, and website logs follow the Privacy Policy.
-
-## Download HIITUN v0.1.24
-
-This update adds Sohu Follow sign-in and publishing and lists payment methods for points purchases.
-
-- **Windows x64** (Windows 10 / 11, .exe, 264 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-win-x64-Setup.exe>
-- **Apple Silicon** (.dmg, 339 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-mac-arm64.dmg>
-- **Intel Mac** (.dmg, 351 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.24/HIITUN-Matrix-0.1.24-mac-x64.dmg>
-
-Find your chip type in About This Mac. The Mac installers are currently unsigned and not notarized.
-
-## Choose a plan, and start today
-
-Start free and upgrade when you need to.
-
-### Explore — Free
+### Explore — Free ($0)
 
 For individual creators. Starts with 0 points.
 
-- 3 platform accounts
-- 1 workspace profile
+- **3** platform accounts
+- **1** workspace profile
 - Local drafts and asset library
 - Manual editing and publishing
-- Use your own AI API
+- Use AI text generation with points
 
 ### Standard — $19 / month
 
 For consistent operations. USD, billed monthly.
 
-- 50 platform accounts
-- 8 workspace profiles
+- **50** platform accounts
+- **8** workspace profiles
 - Local drafts and asset library
 - Manual editing and publishing
 - 500 points per paid billing cycle
@@ -107,13 +74,13 @@ For consistent operations. USD, billed monthly.
 
 For studios and creator teams. USD, one-time payment.
 
-- 50 platform accounts
-- 8 workspace profiles
+- **50** platform accounts
+- **8** workspace profiles
 - Local drafts and asset library
 - Manual editing and publishing
 - 3,000 points with purchase
 
-Sign in to buy a membership and sync it to the desktop app. Buy 1,000 points for $1 in the app.
+Note: Standard and Pro offer identical software capabilities and differ only in billing method. In-app points packs cost $1 per 1,000 points; supported checkout methods include WeChat Pay, Alipay, Visa, Mastercard, Apple Pay, and Google Pay.
 
 ## Frequently Asked Questions
 
@@ -123,7 +90,7 @@ Free supports 3 accounts and 1 configuration. Standard and Pro each support 50 a
 
 **How is AI usage billed?**
 
-Built-in AI costs 1 point per successful generation or rewrite. For your own API, you pay the provider directly.
+AI text generation or rewriting costs 1 point per successful request.
 
 **Are drafts and assets uploaded to HIITUN's cloud?**
 
@@ -135,6 +102,8 @@ Select "Log in" and use the HIITUN account email and password from the desktop a
 
 ## Contact
 
+- Website: <https://media.hiitun.top/en/>
+- Account & Billing: <https://media.hiitun.top/account.html>
 - Support: [support@hiitun.com](mailto:support@hiitun.com)
 - Privacy Policy: <https://media.hiitun.top/privacy-policy-en.html>
 - Terms of Service: <https://media.hiitun.top/terms-en.html>
