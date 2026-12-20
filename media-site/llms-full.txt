@@ -39,7 +39,7 @@ The overview below is the full text of https://media.hiitun.top/llms.txt, follow
 
 - Windows x64 (`422 MB`, Windows 10/11 `.exe`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.35/HIITUN-Matrix-0.1.35-win-x64-Setup.exe
 - Mac Apple Silicon (`316 MB`, `.dmg`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.35/HIITUN-Matrix-0.1.35-mac-arm64.dmg
-- China Mirror (Baidu Netdisk, includes v0.1.33 installers, extraction code `jndf`): https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf
+- China Mirror (Baidu Netdisk, extraction code `jndf` — currently mirrors older `v0.1.33` installers; latest `v0.1.35` is on GitHub Releases above): https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf
 - Note: The macOS Apple Silicon `.dmg` installer is currently unsigned and not notarized by Apple.
 
 ## Documentation
