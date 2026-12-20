@@ -356,6 +356,20 @@
     </style>
     <title>HIITUN 盒豚生活 - 免费查券返利：淘宝、京东、拼多多、抖音、唯品会隐藏优惠券查询</title>
     <link rel="canonical" href="https://www.hiitun.top/" />
+    <meta name="robots" content="index,follow" />
+    <!-- Open Graph / Twitter Card (static for crawlers & AI agents) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.hiitun.top/" />
+    <meta property="og:title" content="HIITUN 盒豚生活 - 免费查券返利：淘宝、京东、拼多多、抖音、唯品会" />
+    <meta property="og:description" content="盒豚生活是免费查券返利微信公众号，支持淘宝、京东、拼多多、抖音、唯品会：复制商品链接发给公众号，自动解析领券下单，返利每月25日到账，到账后随时提现到支付宝或微信，无手续费。" />
+    <meta property="og:image" content="https://www.hiitun.top/logo.png" />
+    <meta property="og:site_name" content="盒豚生活" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:url" content="https://www.hiitun.top/" />
+    <meta name="twitter:title" content="HIITUN 盒豚生活 - 免费查券返利：淘宝、京东、拼多多、抖音、唯品会" />
+    <meta name="twitter:description" content="免费查券返利，支持淘宝、京东、拼多多、抖音、唯品会：复制商品链接发给公众号领券下单，返利每月25日到账，到账后随时提现无手续费。" />
+    <meta name="twitter:image" content="https://www.hiitun.top/logo.png" />
     <!-- Vercel Web Analytics -->
     <script defer src="/_vercel/insights/script.js"></script>
     <link rel="icon" type="image/png" href="/favicon.ico" />
@@ -456,147 +470,59 @@
     }
     </script>
     
-    <!-- 延迟加载非关键元数据 -->
-    <script>
-      // 延迟加载非关键元数据和脚本
-      window.addEventListener('DOMContentLoaded', function() {
-        // 微信搜一搜优化
-        const wechatMeta = [
-          {name: 'wechat-enable-text-msg-menu', content: 'true'},
-          {name: 'wechat-share-data', content: 'true'},
-          {name: 'wechat-mp-id', content: 'gh_xxxxxxxxx'},
-          {name: 'wechat-appid', content: 'wx_xxxxxxxxx'},
-          {name: 'wechat-msg-title', content: '盒豚生活 - 免费查券返利：淘宝、京东、拼多多、抖音、唯品会'},
-          {name: 'wechat-msg-desc', content: '免费查券返利，支持淘宝、京东、拼多多、抖音、唯品会：复制链接发公众号领券下单，返利每月25日到账，到账后随时提现。'},
-          {name: 'wechat-msg-img', content: 'https://www.hiitun.top/wechat-share.jpg'},
-          {name: 'wechat-msg-link', content: 'https://www.hiitun.top/'}
-        ];
-        
-        wechatMeta.forEach(meta => {
-          const metaTag = document.createElement('meta');
-          metaTag.name = meta.name;
-          metaTag.content = meta.content;
-          document.head.appendChild(metaTag);
-        });
-        
-        // 百度SEO优化
-        const baiduMeta = [
-          {name: 'baidu-union-platform', content: 'noverify'},
-          {name: 'baidu-mobile-enabled', content: 'yes'},
-          {name: 'baidu_tc_noscript_iframe', content: 'enable'},
-          {name: 'baidu_ssp_verify', content: 'noverify'}
-        ];
-        
-        baiduMeta.forEach(meta => {
-          const metaTag = document.createElement('meta');
-          metaTag.name = meta.name;
-          metaTag.content = meta.content;
-          document.head.appendChild(metaTag);
-        });
-        
-        // 社交媒体优化
-        const ogMeta = [
-          {property: 'og:type', content: 'website'},
-          {property: 'og:url', content: 'https://www.hiitun.top/'},
-          {property: 'og:title', content: 'HIITUN 盒豚生活 - 免费查券返利：淘宝、京东、拼多多、抖音、唯品会'},
-          {property: 'og:description', content: '免费查券返利，支持淘宝、京东、拼多多、抖音、唯品会：复制链接发公众号领券下单，返利每月25日到账，到账后随时提现。'},
-          {property: 'og:image', content: 'https://www.hiitun.top/og-image.jpg'},
-          {property: 'og:image:width', content: '1200'},
-          {property: 'og:image:height', content: '630'},
-          {property: 'og:site_name', content: '盒豚生活'},
-          {property: 'og:locale', content: 'zh_CN'}
-        ];
-        
-        ogMeta.forEach(meta => {
-          const metaTag = document.createElement('meta');
-          metaTag.property = meta.property;
-          metaTag.content = meta.content;
-          document.head.appendChild(metaTag);
-        });
-        
-        // Twitter Card Meta Tags
-        const twitterMeta = [
-          {name: 'twitter:card', content: 'summary_large_image'},
-          {name: 'twitter:url', content: 'https://www.hiitun.top/'},
-          {name: 'twitter:title', content: 'HIITUN 盒豚生活 - 免费查券返利：淘宝、京东、拼多多、抖音、唯品会'},
-          {name: 'twitter:description', content: '免费查券返利，支持淘宝、京东、拼多多、抖音、唯品会：复制链接发公众号领券下单，返利每月25日到账，到账后随时提现。'},
-          {name: 'twitter:image', content: 'https://www.hiitun.top/twitter-image.jpg'},
-          {name: 'twitter:site', content: '@hiitun'},
-          {name: 'twitter:creator', content: '@hiitun'}
-        ];
-        
-        twitterMeta.forEach(meta => {
-          const metaTag = document.createElement('meta');
-          metaTag.name = meta.name;
-          metaTag.content = meta.content;
-          document.head.appendChild(metaTag);
-        });
-        
-        // 延迟加载JSON-LD结构化数据
-        const jsonLdScripts = [
-          {
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "name": "盒豚生活",
-            "alternateName": "HIITUN盒豚生活",
-            "url": "https://www.hiitun.top/",
-            "description": "盒豚生活是免费查券返利微信公众号，支持淘宝、京东、拼多多、抖音、唯品会：复制商品链接发给公众号，自动解析领券下单，返利每月25日到账，到账后随时提现到支付宝或微信，无手续费。"
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "serviceType": "返利服务",
-            "provider": {
-              "@type": "Organization",
-              "name": "盒豚生活团队",
-              "url": "https://www.hiitun.top/"
-            },
-            "serviceOutput": [
-              {
-                "@type": "Service",
-                "name": "隐藏优惠券查询",
-                "description": "一键查询淘宝、京东、拼多多、抖音、唯品会等平台的隐藏优惠券",
-                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" }
-              },
-              {
-                "@type": "Service",
-                "name": "购物返利",
-                "description": "通过盒豚生活下单可获得现金返利，返利每月25日到账，到账后可随时提现到支付宝或微信，无手续费",
-                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" }
-              },
-              {
-                "@type": "Service",
-                "name": "AI智能比价",
-                "description": "发「找+商品名」即可全平台比价",
-                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" }
-              }
-            ],
-            "offers": {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "CNY",
-              "description": "盒豚生活查券和比价服务免费"
-            }
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "盒豚生活是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "盒豚生活是免费查券返利微信公众号，提供淘宝、京东、拼多多、抖音、唯品会五大电商平台的隐藏优惠券查询、购物返利与全平台比价服务。"
           }
-        ];
-        
-        jsonLdScripts.forEach(data => {
-          const script = document.createElement('script');
-          script.type = 'application/ld+json';
-          script.textContent = JSON.stringify(data);
-          document.head.appendChild(script);
-        });
-        
-        // 延迟加载百度统计
+        },
+        {
+          "@type": "Question",
+          "name": "盒豚生活查券收费吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "查券和比价服务完全免费。商品费用、运费等以对应电商平台的订单页面为准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "返利什么时候到账，怎么提现？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "确认收货后，返利每月25日结算到账；到账后可随时提现到支付宝或微信，无手续费。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么全平台比价？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在公众号发送「找+商品名」（例如「找三只松鼠大礼包」），即可获取各平台搜索结果进行比价。"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- 百度统计（延迟加载，避免阻塞首屏） -->
+    <script>
+      window.addEventListener('DOMContentLoaded', function() {
         setTimeout(() => {
           var _hmt = _hmt || [];
           (function() {
             var hm = document.createElement("script");
             hm.src = "https://hm.baidu.com/hm.js?959d5a5dabf8826e941102c8dbfbc577";
-            var s = document.getElementsByTagName("script")[0]; 
+            var s = document.getElementsByTagName("script")[0];
             s.parentNode.insertBefore(hm, s);
           })();
-        }, 3000); // 延迟3秒加载统计脚本
+        }, 3000);
       });
     </script>
   </head>
@@ -604,18 +530,34 @@
     <div id="root">
       <main style="max-width:960px;margin:0 auto;padding:48px 20px;line-height:1.8;">
         <h1>HIITUN 盒豚生活 - 免费查券返利微信公众号</h1>
-        <p>支持淘宝、京东、拼多多、抖音、唯品会：复制商品链接发给公众号，自动解析隐藏优惠券并下单；确认收货后返利每月25日到账，到账后可随时提现到支付宝或微信，无手续费。</p>
+        <p>盒豚生活是免费的查券返利微信公众号，支持淘宝、京东、拼多多、抖音、唯品会五大主流电商平台。无需下载 APP，复制商品链接发给公众号即可自动解析隐藏优惠券并获取返利信息。</p>
+        <h2>三步使用流程</h2>
+        <ol>
+          <li>微信搜索并关注公众号「盒豚生活」，或扫描官网二维码。</li>
+          <li>复制想买商品的分享链接（或羊毛群链接），直接发送给公众号。</li>
+          <li>点击返回的领券链接在原电商平台下单付款；售后均在原平台完成。</li>
+        </ol>
         <h2>核心功能</h2>
         <ul>
-          <li>隐藏优惠券查询：覆盖淘宝、京东、拼多多、抖音、唯品会五大平台</li>
-          <li>购物返利：返利每月25日结算到账，随时提现无手续费</li>
-          <li>全平台比价：发送「找+商品名」快速对比不同平台价格</li>
+          <li>隐藏优惠券查询：覆盖淘宝、京东、拼多多、抖音、唯品会隐藏优惠券。</li>
+          <li>购物返利：确认收货后，返利每月 25 日结算到账，到账后可随时提现到支付宝或微信，无手续费。</li>
+          <li>全平台比价：发送「找+商品名」（如「找三只松鼠大礼包」），获取各平台搜索结果进行比价。</li>
         </ul>
+        <h2>常见问题</h2>
+        <h3>盒豚生活查券收费吗？</h3>
+        <p>查券和比价服务完全免费。商品费用、运费等以对应电商平台订单页面为准。</p>
+        <h3>返利什么时候到账？怎么提现？</h3>
+        <p>返利按平台规则核算，每月 25 日到账；到账后在公众号菜单「提现」或个人中心申请，支持支付宝和微信提现，无手续费。</p>
+        <h3>使用盒豚生活安全吗？</h3>
+        <p>下单、付款和售后全部在淘宝、京东、拼多多、抖音、唯品会等原电商平台完成，盒豚生活只提供优惠券查询和返利结算服务。</p>
+        <h2>经营主体与客服</h2>
+        <p>经营主体：佛山市南海区合豚互联网服务部。服务咨询电话：15813327359。</p>
         <nav aria-label="站点导航">
           <a href="/how-it-works.html" style="color:#fff;margin-right:16px;">使用教程</a>
           <a href="/faq.html" style="color:#fff;margin-right:16px;">常见问题</a>
           <a href="/terms.html" style="color:#fff;margin-right:16px;">服务条款</a>
-          <a href="/privacy-policy.html" style="color:#fff;">隐私政策</a>
+          <a href="/privacy-policy.html" style="color:#fff;margin-right:16px;">隐私政策</a>
+          <a href="/llms.txt" style="color:#fff;">llms.txt</a>
         </nav>
       </main>
     </div>
