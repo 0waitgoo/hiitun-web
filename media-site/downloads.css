@@ -84,7 +84,15 @@
 }
 .download-mirror .download-link:hover { background: rgba(13, 181, 159, 0.18); }
 .download-code { color: var(--muted); font-size: 13px; font-weight: 650; white-space: nowrap; padding: 7px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-raised); }
-.download-help { margin: 14px 0 0; font-size: 13px; }
+.download-help {
+  margin: 14px 0 0;
+  padding: 11px 15px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface-soft);
+  font-size: 13px;
+  line-height: 1.6;
+}
 @media (max-width: 760px) {
   .download-grid { grid-template-columns: 1fr; }
   .download-mirror { flex-direction: column; align-items: stretch; }

@@ -111,7 +111,7 @@
     '前往百度网盘': 'Open Baidu Netdisk',
     'AI 文本按积分使用': 'Use AI text generation with points',
     '界面预览 · 示例数据': 'Interface preview · Sample data',
-    'Mac 安装包目前未通过 Apple 签名和公证。': 'The Mac installer is currently unsigned and not notarized.',
+    'Mac 首次打开如提示“未验证开发者”：右键 App 选择「打开」，或在「系统设置 → 隐私与安全性」点击「仍要打开」。': 'First launch on Mac: if macOS prompts about an unidentified developer, right-click the app and choose "Open", or click "Open Anyway" in System Settings → Privacy & Security.',
     '付款方式': 'Payment methods',
     '微信支付': 'WeChat Pay',
     '支付宝': 'Alipay',
@@ -446,7 +446,31 @@
     source: element.getAttribute('aria-label')
   }));
 
-  let language = readSetting('hiitun-site-language', 'zh');
+  function detectPreferredLanguage() {
+    try {
+      const param = new URLSearchParams(window.location.search).get('lang');
+      if (param === 'en' || param === 'zh') {
+        saveSetting('hiitun-site-language', param);
+        return param;
+      }
+      const saved = localStorage.getItem('hiitun-site-language');
+      if (saved === 'en' || saved === 'zh') return saved;
+    } catch { /* Ignore storage/URL access errors. */ }
+    const langs = Array.isArray(navigator.languages) && navigator.languages.length
+      ? navigator.languages
+      : [navigator.language || ''];
+    return langs.some((item) => String(item).toLowerCase().startsWith('zh')) ? 'zh' : 'en';
+  }
+
+  function trackEvent(name, data) {
+    try {
+      if (typeof window.va === 'function') {
+        window.va('event', data ? { name, data } : { name });
+      }
+    } catch { /* Analytics is optional. */ }
+  }
+
+  let language = detectPreferredLanguage();
   let theme = readSetting('hiitun-site-theme', root.dataset.theme || 'light');
   if (language !== 'en') language = 'zh';
   if (theme !== 'dark') theme = 'light';
@@ -819,6 +843,7 @@
     }
     if (target.closest('#preview-sim-queue')) {
       aiQueueSimulated = !aiQueueSimulated;
+      trackEvent('preview_simulate', { mode: 'ai_queue', active: aiQueueSimulated });
       renderPreviewStage();
       return;
     }
@@ -843,6 +868,7 @@
     if (target.closest('#preview-sim-manual')) {
       if (manualSelected.size > 0) {
         manualSimulated = !manualSimulated;
+        trackEvent('preview_simulate', { mode: 'manual_publish', selectedCount: manualSelected.size });
         renderPreviewStage();
       }
       return;
@@ -859,8 +885,27 @@
       const nextTab = btn.dataset.previewTab;
       if (!nextTab) return;
       currentPreviewTab = nextTab;
+      trackEvent('preview_tab', { tab: nextTab });
       renderPreviewStage();
     });
+  });
+
+  document.addEventListener('click', (event) => {
+    const link = event.target instanceof Element ? event.target.closest('a') : null;
+    if (!link) return;
+    const href = link.getAttribute('href') || '';
+    if (link.classList.contains('download-link')) {
+      const target = href.includes('win-x64') ? 'windows' : href.includes('mac-arm64') ? 'mac' : href.includes('pan.baidu.com') ? 'baidu' : 'other';
+      trackEvent('download_click', { target, source: 'download_card', language });
+    } else if (link.id === 'hero-download-cta' || link.id === 'footer-download-cta') {
+      trackEvent('download_click', { target: detectVisitorOs() || 'anchor', source: link.id === 'hero-download-cta' ? 'hero' : 'footer', language });
+    } else if (link.classList.contains('plan-button')) {
+      const card = link.closest('.plan-card');
+      const plan = card?.classList.contains('plan-pro') ? 'pro' : card?.classList.contains('plan-standard') ? 'standard' : 'explore';
+      trackEvent('plan_cta_click', { plan, language });
+    } else if (href === '/account.html') {
+      trackEvent('account_cta_click', { language });
+    }
   });
 
   function applyTheme(nextTheme, persist = false) {

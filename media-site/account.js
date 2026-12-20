@@ -31,7 +31,9 @@
     'HIITUN ACCOUNT': 'HIITUN ACCOUNT',
     '登录 HIITUN': 'Log in to HIITUN',
     '设置密码': 'Set your password',
-    '使用桌面软件中注册的邮箱和密码登录。': 'Sign in with the email and password you use in the desktop app.',
+    '使用桌面端账号登录，或直接验证邮箱注册并购买会员。': 'Sign in with your HIITUN account, or verify your email below to register & subscribe directly.',
+    '还没有账号，或忘记密码？': 'New user or forgot password?',
+    '邮箱验证注册 / 重置密码': 'Sign up with email / reset password',
     '请输入邮箱验证码设置或重置密码。': 'Verify your email to set or reset your password.',
     '账号共用，工作资料保存在本机。': 'One account; work data stays on your device.',
     '草稿、素材、社媒授权与配置目前保存在桌面设备，不会因网页登录而上传或同步。': 'Drafts, assets, social authorizations, and settings stay on your desktop device. Signing in here does not upload or sync them.',
@@ -128,7 +130,31 @@
     '请输入 6 位验证码': 'Enter the 6-digit verification code.'
   };
 
-  let language = readSetting(LANGUAGE_KEY, 'zh') === 'en' ? 'en' : 'zh';
+  function detectPreferredLanguage() {
+    try {
+      const param = new URLSearchParams(window.location.search).get('lang');
+      if (param === 'en' || param === 'zh') {
+        saveSetting(LANGUAGE_KEY, param);
+        return param;
+      }
+      const saved = localStorage.getItem(LANGUAGE_KEY);
+      if (saved === 'en' || saved === 'zh') return saved;
+    } catch { /* Ignore storage/URL access errors. */ }
+    const langs = Array.isArray(navigator.languages) && navigator.languages.length
+      ? navigator.languages
+      : [navigator.language || ''];
+    return langs.some((item) => String(item).toLowerCase().startsWith('zh')) ? 'zh' : 'en';
+  }
+
+  function trackEvent(name, data) {
+    try {
+      if (typeof window.va === 'function') {
+        window.va('event', data ? { name, data } : { name });
+      }
+    } catch { /* Analytics is optional. */ }
+  }
+
+  let language = detectPreferredLanguage();
   let theme = readSetting(THEME_KEY, root.dataset.theme || 'light') === 'dark' ? 'dark' : 'light';
   let mode = 'login';
   let codeTimer = null;
@@ -232,7 +258,7 @@
     document.title = language === 'en' ? 'Log in · HIITUN Multi-Account Operations' : '登录 · HIITUN 多账号运营';
     document.querySelector('meta[name="description"]')?.setAttribute('content', language === 'en' ? 'Sign in to your HIITUN multi-account media workspace.' : '登录 HIITUN 多账号运营工作台账号。');
     document.querySelector('#account-title').textContent = text(mode === 'login' ? '登录 HIITUN' : '设置密码');
-    document.querySelector('#account-intro').textContent = text(mode === 'login' ? '使用桌面软件中注册的邮箱和密码登录。' : '请输入邮箱验证码设置或重置密码。');
+    document.querySelector('#account-intro').textContent = text(mode === 'login' ? '使用桌面端账号登录，或直接验证邮箱注册并购买会员。' : '请输入邮箱验证码设置或重置密码。');
     updateControls();
     if (signedInUser) renderMembership();
     if (persist) saveSetting(LANGUAGE_KEY, language);
@@ -256,7 +282,7 @@
     const title = document.querySelector('#account-title');
     const intro = document.querySelector('#account-intro');
     title.textContent = text(mode === 'login' ? '登录 HIITUN' : '设置密码');
-    intro.textContent = text(mode === 'login' ? '使用桌面软件中注册的邮箱和密码登录。' : '请输入邮箱验证码设置或重置密码。');
+    intro.textContent = text(mode === 'login' ? '使用桌面端账号登录，或直接验证邮箱注册并购买会员。' : '请输入邮箱验证码设置或重置密码。');
     setStatus(loginStatus, '', '');
     setStatus(setupStatus, '', '');
     if (mode === 'setup') {
@@ -369,10 +395,12 @@
     const submit = loginForm.querySelector('.account-submit');
     submit.disabled = true;
     submit.textContent = text('登录中…');
+    trackEvent('auth_submit', { mode: 'login', language });
     try {
       const result = await request('/auth/login', { email, password: passwordInput.value });
       if (!result.token || !result.user?.email) throw new Error('登录服务暂时不可用');
       localStorage.setItem(TOKEN_KEY, result.token);
+      trackEvent('auth_success', { mode: 'login', language });
       showSignedIn(result.user);
     } catch (error) {
       setStatus(loginStatus, localizeServerError(error.message));
@@ -413,10 +441,12 @@
     const submit = setupForm.querySelector('.account-submit');
     submit.disabled = true;
     submit.textContent = text('正在验证…');
+    trackEvent('auth_submit', { mode: 'register', language });
     try {
       const result = await request('/auth/register', { email, code: codeInput.value.trim(), password: passwordInput.value });
       if (!result.token || !result.user?.email) throw new Error('登录服务暂时不可用');
       localStorage.setItem(TOKEN_KEY, result.token);
+      trackEvent('auth_success', { mode: 'register', language });
       showSignedIn(result.user);
     } catch (error) {
       setStatus(setupStatus, localizeServerError(error.message));
@@ -463,12 +493,14 @@
 
     const checkoutWindow = window.open('about:blank', '_blank');
     if (checkoutWindow) checkoutWindow.opener = null;
+    trackEvent('checkout_start', { plan: button.dataset.plan, language });
     try {
       const result = await request('/api/waffo/checkout', { plan: button.dataset.plan });
       const checkoutUrl = new URL(result.checkoutUrl);
       if (checkoutUrl.protocol !== 'https:') throw new Error('支付服务暂时不可用，请稍后重试');
       if (checkoutWindow) {
         checkoutWindow.location.replace(checkoutUrl.toString());
+        trackEvent('checkout_opened', { plan: button.dataset.plan, language });
         setStatus(checkoutStatus, text('已在新标签页打开 Waffo 安全结账。'), 'success');
       } else {
         if (checkoutLink) {
@@ -521,6 +553,7 @@
     if (!code || button.disabled) return;
     button.disabled = true;
     setStatus(status, '', '');
+    trackEvent('redeem_attempt', { language });
     try {
       const result = await request('/auth/redeem', { code });
       input.value = '';
