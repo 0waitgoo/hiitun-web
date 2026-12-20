@@ -18,8 +18,8 @@
 ## Plans (USD)
 
 - Explore ($0 / Free): 3 platform accounts, 1 workspace profile, 0 starting points
-- Standard ($19 / month): 50 platform accounts, 8 workspace profiles, 500 points per paid billing cycle
-- Pro ($99 / lifetime, one-time payment): 50 platform accounts, 8 workspace profiles, 3,000 points once
+- Standard ($9.5 / month promo, reg. $19 / month): 50 platform accounts, 8 workspace profiles, 500 points per paid billing cycle
+- Pro ($49.5 / lifetime promo, reg. $99 one-time payment): 50 platform accounts, 8 workspace profiles, 3,000 points once
 - Standard and Pro include identical software capabilities; only the billing model differs.
 - Points: $1 buys 1,000 points in the app. AI text generation or rewriting costs 1 point per successful request.
 - Plans cover software usage only; third-party AI API costs (if used) are billed separately by your chosen provider.

@@ -25,9 +25,9 @@
   <script src="/theme-init.js"></script>
   <script src="/analytics.js"></script>
   <script defer src="/_vercel/insights/script.js"></script>
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/account.css">
-  <script src="/account.js?v=20261214" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261221">
+  <link rel="stylesheet" href="/account.css?v=20261221">
+  <script src="/account.js?v=20261221" defer></script>
 </head>
 <body class="account-page">
   <a class="skip-link" href="#main" data-i18n="跳转到主要内容">跳转到主要内容</a>
@@ -114,10 +114,10 @@
             </form>
           </section>
           <section class="account-plan-picker" aria-labelledby="account-plan-title">
-            <h3 id="account-plan-title" data-i18n="选择会员计划">选择会员计划</h3>
+            <h3 id="account-plan-title"><span data-i18n="选择会员计划">选择会员计划</span><span class="account-promo-pill" data-i18n="限时 5 折活动">限时 5 折活动</span></h3>
             <div class="account-plan-grid" id="account-plan-grid">
-              <button class="account-plan-button" type="button" data-plan="standard"><span data-i18n="标准版">标准版</span><strong>$19 <small data-i18n="/ 月">/ 月</small></strong></button>
-              <button class="account-plan-button account-plan-pro" type="button" data-plan="pro"><span data-i18n="专业版">专业版</span><strong>$99 <small data-i18n="/ 永久">/ 永久</small></strong></button>
+              <button class="account-plan-button" type="button" data-plan="standard"><span class="account-plan-head"><span data-i18n="标准版">标准版</span><span class="account-plan-tag" data-i18n="5 折">5 折</span></span><strong>$9.5 <small data-i18n="/ 月">/ 月</small><s class="account-price-was">$19</s></strong></button>
+              <button class="account-plan-button account-plan-pro" type="button" data-plan="pro"><span class="account-plan-head"><span data-i18n="专业版">专业版</span><span class="account-plan-tag" data-i18n="5 折">5 折</span></span><strong>$49.5 <small data-i18n="/ 永久">/ 永久</small><s class="account-price-was">$99</s></strong></button>
             </div>
             <div class="account-payment-icons" aria-label="微信支付、支付宝、Visa、Mastercard、Apple Pay、Google Pay">
               <img src="/assets/payments/wechat-pay.svg" alt="微信支付" width="32" height="21">

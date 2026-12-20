@@ -153,12 +153,16 @@
 .account-membership p { flex: 0 0 auto; margin: 0; color: var(--muted); font-size: 11.5px; text-align: right; }
 .account-membership-sync { margin: 0 0 14px; color: var(--quiet); font-size: 11.5px; }
 .account-plan-picker { width: 100%; margin: 0 0 18px; text-align: left; }
-.account-plan-picker h3 { margin: 0 0 10px; color: var(--text); font-size: 14px; font-weight: 700; }
+.account-plan-picker h3 { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 0 10px; color: var(--text); font-size: 14px; font-weight: 700; }
+.account-promo-pill { padding: 2px 8px; border: 1px solid var(--mint-border); border-radius: 999px; background: var(--mint-soft); color: var(--mint-deep); font-size: 10.5px; font-weight: 700; }
 .account-plan-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .account-plan-button { display: flex; min-height: 66px; flex-direction: column; align-items: flex-start; justify-content: center; gap: 4px; padding: 10px 14px; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--surface-soft); color: var(--text); text-align: left; cursor: pointer; transition: border-color 0.18s ease, background 0.18s ease; }
 .account-plan-button:hover:not(:disabled) { border-color: var(--mint); background: var(--mint-soft); }
-.account-plan-button strong { color: var(--text); font-size: 15px; font-weight: 700; }
+.account-plan-head { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 6px; }
+.account-plan-tag { padding: 1px 6px; border: 1px solid var(--mint-border); border-radius: 999px; background: var(--mint-soft); color: var(--mint-deep); font-size: 10px; font-weight: 700; }
+.account-plan-button strong { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px; color: var(--text); font-size: 15px; font-weight: 700; }
 .account-plan-button small { color: var(--muted); font-size: 11px; font-weight: 550; }
+.account-price-was { margin-left: 4px; color: var(--quiet); font-size: 11.5px; font-weight: 550; text-decoration: line-through; }
 .account-plan-button:disabled { opacity: 0.6; cursor: not-allowed; }
 .account-plan-pro { border-color: var(--mint-border); background: var(--mint-soft); }
 .account-payment-icons { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 12px 0 6px; }

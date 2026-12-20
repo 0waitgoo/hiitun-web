@@ -29,8 +29,8 @@ The overview below is the full text of https://media.hiitun.top/llms.txt, follow
 ## Plans (USD)
 
 - Explore ($0 / Free): 3 platform accounts, 1 workspace profile, 0 starting points
-- Standard ($19 / month): 50 platform accounts, 8 workspace profiles, 500 points per paid billing cycle
-- Pro ($99 / lifetime, one-time payment): 50 platform accounts, 8 workspace profiles, 3,000 points once
+- Standard ($9.5 / month promo, reg. $19 / month): 50 platform accounts, 8 workspace profiles, 500 points per paid billing cycle
+- Pro ($49.5 / lifetime promo, reg. $99 one-time payment): 50 platform accounts, 8 workspace profiles, 3,000 points once
 - Standard and Pro include identical software capabilities; only the billing model differs.
 - Points: $1 buys 1,000 points in the app. AI text generation or rewriting costs 1 point per successful request.
 - Plans cover software usage only; third-party AI API costs (if used) are billed separately by your chosen provider.
@@ -125,7 +125,7 @@ For individual creators. Starts with 0 points.
 - Manual editing and publishing
 - Use AI text generation with points
 
-### Standard — $19 / month
+### Standard — $9.5 / month (50% OFF promo, reg. $19)
 
 For consistent operations. USD, billed monthly.
 
@@ -135,7 +135,7 @@ For consistent operations. USD, billed monthly.
 - Manual editing and publishing
 - 500 points per paid billing cycle
 
-### Pro — $99 / lifetime
+### Pro — $49.5 / lifetime (50% OFF promo, reg. $99)
 
 For studios and creator teams. USD, one-time payment.
 
@@ -242,7 +242,7 @@ v0.1.34：新增 Instagram 登录与发布支持、隔离手自动发布队列�
 - 手动编辑和发布
 - AI 文本按积分使用
 
-### 标准版——$19 / 月
+### 标准版——$9.5 / 月（限时 5 折，原价 $19）
 
 适合稳定运营，美元按月订阅。
 
@@ -252,7 +252,7 @@ v0.1.34：新增 Instagram 登录与发布支持、隔离手自动发布队列�
 - 手动编辑和发布
 - 每个成功付款周期赠 500 积分
 
-### 专业版——$99 / 永久
+### 专业版——$49.5 / 永久（限时 5 折，原价 $99）
 
 适合团队与矩阵运营，美元一次付款永久激活。
 
@@ -317,8 +317,8 @@ Source: https://media.hiitun.top/account.md
 
 ### 选择会员计划
 
-- **标准版**：$19 / 月。
-- **专业版**：$99 / 永久。
+- **标准版**：$9.5 / 月（限时 5 折，原价 $19）。
+- **专业版**：$49.5 / 永久（限时 5 折，原价 $99）。
 
 付款由 Waffo 安全处理；确认后会员状态会同步到桌面软件。可打开安全结账页面、刷新会员状态、取消自动续费。
 

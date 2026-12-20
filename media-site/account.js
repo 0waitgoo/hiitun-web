@@ -68,6 +68,8 @@
     '/ 永久': '/ lifetime',
     '会员状态与桌面软件共用同一账号数据。': 'Your membership status is shared with the desktop app through your HIITUN account.',
     '选择会员计划': 'Choose a plan',
+    '限时 5 折活动': 'Limited 50% OFF',
+    '5 折': '50% OFF',
     '兑换积分或会员': 'Redeem points or membership',
     '兑换码': 'Redemption code',
     '输入兑换码': 'Enter redemption code',

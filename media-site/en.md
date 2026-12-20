@@ -60,7 +60,7 @@ For individual creators. Starts with 0 points.
 - Manual editing and publishing
 - Use AI text generation with points
 
-### Standard — $19 / month
+### Standard — $9.5 / month (50% OFF promo, reg. $19)
 
 For consistent operations. USD, billed monthly.
 
@@ -70,7 +70,7 @@ For consistent operations. USD, billed monthly.
 - Manual editing and publishing
 - 500 points per paid billing cycle
 
-### Pro — $99 / lifetime
+### Pro — $49.5 / lifetime (50% OFF promo, reg. $99)
 
 For studios and creator teams. USD, one-time payment.
 

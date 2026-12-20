@@ -1126,11 +1126,21 @@ h1 span, .section-heading h2 span, .privacy-copy h2 span {
 .plan-code { color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: 0.14em; }
 .plan-mark { color: var(--quiet); font-size: 12px; font-weight: 700; }
 .featured-label { padding: 4px 10px; border: 1px solid var(--mint-border); border-radius: 999px; background: var(--mint-soft); color: var(--mint-deep); font-size: 10.5px; font-weight: 680; }
+.promo-badge {
+  padding: 3px 10px;
+  border: 1px solid var(--mint-border);
+  border-radius: 999px;
+  background: var(--mint-soft);
+  color: var(--mint-deep);
+  font-size: 10.5px;
+  font-weight: 700;
+}
 .plan-card h3 { margin: 16px 0 4px; font-size: 21px; font-weight: 700; color: var(--text); }
 .plan-intro { min-height: 40px; margin-bottom: 12px; color: var(--muted); font-size: 13px; line-height: 1.65; }
-.plan-price { margin: 0; color: var(--text); font-size: 40px; font-weight: 720; letter-spacing: -0.04em; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.plan-price { display: flex; flex-wrap: wrap; align-items: baseline; margin: 0; color: var(--text); font-size: 40px; font-weight: 720; letter-spacing: -0.04em; line-height: 1.15; font-variant-numeric: tabular-nums; }
 .currency { margin-right: 2px; color: var(--mint); font-size: 22px; vertical-align: 8px; }
 .per-month { margin-left: 6px; color: var(--muted); font-size: 13px; font-weight: 550; letter-spacing: 0; }
+.plan-price .plan-price-was { margin-left: 10px; color: var(--quiet); font-size: 16px; font-weight: 600; text-decoration: line-through; letter-spacing: 0; }
 .plan-billing { margin: 5px 0 16px; color: var(--quiet); font-size: 12px; }
 .plan-rule { height: 1px; margin-bottom: 14px; background: var(--line); }
 .plan-features { display: grid; gap: 10px; margin: 0 0 22px; padding: 0; list-style: none; }
