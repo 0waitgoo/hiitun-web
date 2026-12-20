@@ -43,6 +43,3 @@ Disallow: /*.patch
 
 # Sitemap
 Sitemap: https://www.hiitun.top/sitemap.xml
-
-# 爬虫抓取频率
-Crawl-delay: 10
