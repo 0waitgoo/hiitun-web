@@ -1196,6 +1196,45 @@ h1 span, .section-heading h2 span, .privacy-copy h2 span {
 .faq-intro .eyebrow { margin-bottom: 14px; }
 .faq-intro h2 { font-size: clamp(28px, 3.2vw, 36px); }
 .faq-intro > p:not(.eyebrow) { max-width: 280px; margin: 12px 0 18px; color: var(--muted); font-size: 14px; line-height: 1.75; }
+.faq-contact-card {
+  display: grid;
+  gap: 8px;
+  max-width: 280px;
+  margin-top: 16px;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow-glass);
+}
+.faq-contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--text);
+}
+.faq-contact-row span { color: var(--muted); font-weight: 550; }
+.faq-contact-row a { color: var(--mint-deep); font-weight: 650; }
+.faq-contact-row a:hover { color: var(--mint); }
+.copy-wechat-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  border: 1px solid var(--mint-border);
+  border-radius: 999px;
+  background: var(--mint-soft);
+  color: var(--mint-deep);
+  font-size: 12px;
+  font-weight: 680;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.copy-wechat-btn:hover { transform: translateY(-1px); background: rgba(13, 181, 159, 0.18); }
+.footer-contact-inline { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); }
+.footer-contact-inline b { color: var(--text); font-weight: 650; }
 .faq-list { border-top: 1px solid var(--line); }
 .faq-list details { border-bottom: 1px solid var(--line); }
 .faq-list summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 62px; cursor: pointer; color: var(--text); font-size: 15px; font-weight: 650; list-style: none; }

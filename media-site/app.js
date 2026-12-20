@@ -383,6 +383,8 @@
     '常见问题': 'Frequently Asked Questions',
     '关于计划、AI 用量和本地数据，你可能想先了解这些。': 'Here are a few things to know about plans, AI usage, and local data.',
     '联系支持': 'Contact support',
+    '联系我': 'Contact',
+    '邮箱': 'Email',
     '三个计划的主要区别是什么？': 'What is the difference between the three plans?',
     '主要区别是可管理的平台账号数量和运营配置数量，以及付款方式：体验版免费，3 个账号、1 个配置；标准版 $19 / 月，50 个账号、8 个配置；专业版 $99 一次性，50 个账号、8 个配置。标准版和专业版功能相同，只差付款方式。': 'Plans differ mainly in the number of platform accounts and workspace profiles, and in how you pay: Explore is free with 3 accounts and 1 profile; Standard is $19 per month with 50 accounts and 8 profiles; Pro is $99 one-time with 50 accounts and 8 profiles. Standard and Pro offer the same features and differ only in how you pay.',
     'HIITUN 月费包含 AI 服务费用吗？': 'Does the HIITUN monthly price include AI service fees?',
@@ -419,7 +421,8 @@
     '软件导航': 'Software navigation',
     '软件工作区': 'Workspace modes',
     '支持的付款方式': 'Supported payment methods',
-    '立即开始': 'Get started'
+    '立即开始': 'Get started',
+    '联系方式': 'Contact'
   };
 
   const pageMeta = {
@@ -899,6 +902,17 @@
   });
 
   document.addEventListener('click', (event) => {
+    const wechatBtn = event.target instanceof Element ? event.target.closest('[data-copy-wechat]') : null;
+    if (wechatBtn) {
+      const value = wechatBtn.getAttribute('data-copy-wechat') || 'waitgoo';
+      trackEvent('contact_click', { channel: 'wechat', language });
+      const original = value;
+      navigator.clipboard?.writeText(value).then(() => {
+        wechatBtn.textContent = language === 'en' ? 'Copied: waitgoo' : '已复制: waitgoo';
+        window.setTimeout(() => { wechatBtn.textContent = original; }, 1800);
+      }).catch(() => {});
+      return;
+    }
     const link = event.target instanceof Element ? event.target.closest('a') : null;
     if (!link) return;
     const href = link.getAttribute('href') || '';

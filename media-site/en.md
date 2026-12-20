@@ -102,6 +102,8 @@ Select "Log in" and use the HIITUN account email and password from the desktop a
 
 ## Contact
 
+- WeChat: `waitgoo`
+- Direct Email: [379941321@qq.com](mailto:379941321@qq.com)
 - Website: <https://media.hiitun.top/en/>
 - Account & Billing: <https://media.hiitun.top/account.html>
 - Support: [support@hiitun.com](mailto:support@hiitun.com)

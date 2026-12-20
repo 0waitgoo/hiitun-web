@@ -102,6 +102,8 @@ AI 文本每次成功生成或改写扣 1 积分。
 
 ## 联系方式
 
+- WeChat：`waitgoo`
+- 联系邮箱：[379941321@qq.com](mailto:379941321@qq.com)
 - 官网：<https://media.hiitun.top/>
 - 账号与订阅：<https://media.hiitun.top/account.html>
 - 支持邮箱：[support@hiitun.com](mailto:support@hiitun.com)
