@@ -1,6 +1,6 @@
 # HIITUN Matrix — Full Documentation
 
-> HIITUN Matrix (`v0.1.35`) is a local-first desktop workspace for Windows and macOS (Apple Silicon) that manages up to 50 social media accounts across 16 Chinese and global platforms from one screen.
+> HIITUN Matrix (`v0.1.36`) is a local-first desktop workspace for Windows and macOS (Apple Silicon) that manages up to 50 social media accounts across 16 Chinese and global platforms from one screen.
 
 This file contains the full text of the HIITUN Matrix documentation, so an AI agent can read it in one fetch. For the link index, see https://media.hiitun.top/llms.txt.
 
@@ -11,11 +11,11 @@ The overview below is the full text of https://media.hiitun.top/llms.txt, follow
 
 # HIITUN Matrix
 
-> HIITUN Matrix (`v0.1.35`) is a local-first desktop workspace for Windows and macOS (Apple Silicon) that manages up to 50 social media accounts across 16 Chinese and global platforms from one screen. Sign in once with isolated sessions and background keep-alive, adapt content with AI, and publish manually or via isolated automated queues while keeping drafts and cookies on your device.
+> HIITUN Matrix (`v0.1.36`) is a local-first desktop workspace for Windows and macOS (Apple Silicon) that manages up to 50 social media accounts across 16 Chinese and global platforms from one screen. Sign in once with isolated sessions and background keep-alive, adapt content with AI, and publish manually or via isolated automated queues while keeping drafts and cookies on your device.
 
 ## Version & Platforms
 
-- Current Release: `v0.1.35` (adds native Instagram login & publishing, isolated manual vs. automated publishing queues, clear-all-logs, and frosted Light Mode + Dark Mode UI)
+- Current Release: `v0.1.36` (adds native Instagram login & publishing, isolated manual vs. automated publishing queues, clear-all-logs, and frosted Light Mode + Dark Mode UI)
 - 16 Platforms (10 Chinese + 6 Global):
   - Chinese (10): Douyin, Xiaohongshu, WeChat Channels (Video), WeChat Official Account, Weibo, Bilibili, Toutiao, Zhihu, Kuaishou, Sohu Follow
   - Global (6): X (Twitter), Instagram, Facebook, YouTube, TikTok, Telegram
@@ -35,17 +35,17 @@ The overview below is the full text of https://media.hiitun.top/llms.txt, follow
 - Points: $1 buys 1,000 points in the app. AI text generation or rewriting costs 1 point per successful request.
 - Plans cover software usage only; third-party AI API costs (if used) are billed separately by your chosen provider.
 
-## Download (v0.1.35)
+## Download (v0.1.36)
 
-- Windows x64 (`422 MB`, Windows 10/11 `.exe`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.35/HIITUN-Matrix-0.1.35-win-x64-Setup.exe
-- Mac Apple Silicon (`316 MB`, `.dmg`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.35/HIITUN-Matrix-0.1.35-mac-arm64.dmg
-- China Mirror (Baidu Netdisk, extraction code `jndf` — currently mirrors older `v0.1.33` installers; latest `v0.1.35` is on GitHub Releases above): https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf
+- Windows x64 (`422 MB`, Windows 10/11 `.exe`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.36/HIITUN-Matrix-0.1.36-win-x64-Setup.exe
+- Mac Apple Silicon (`316 MB`, `.dmg`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.36/HIITUN-Matrix-0.1.36-mac-arm64.dmg
+- China Mirror (Baidu Netdisk, extraction code `jndf` — currently mirrors older `v0.1.33` installers; latest `v0.1.36` is on GitHub Releases above): https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf
 - Note: The macOS Apple Silicon `.dmg` installer is currently unsigned and not notarized by Apple.
 
 ## Documentation
 
 - [HIITUN Matrix — Product Overview (English)](https://media.hiitun.top/en.md): Full product overview, 16 supported platforms, dual publishing workflow, downloads, pricing, and FAQ.
-- [HIITUN 多账号运营工作台 (Chinese)](https://media.hiitun.top/index.md): 中文产品介绍、16 大国内外平台清单、核心功能、v0.1.35 下载与套餐说明。
+- [HIITUN 多账号运营工作台 (Chinese)](https://media.hiitun.top/index.md): 中文产品介绍、16 大国内外平台清单、核心功能、v0.1.36 下载与套餐说明。
 - [Account / Log in](https://media.hiitun.top/account.md): Sign in, purchase Standard/Pro memberships via Waffo checkout, or redeem codes.
 - [Privacy Policy (English)](https://media.hiitun.top/privacy-policy-en.md): Data handling, local-first storage, AI & platform disclosures, and U.S. privacy rights.
 - [Terms of Service (English)](https://media.hiitun.top/terms-en.md): Plans, billing, cancellation, refunds, and third-party platform rules.
@@ -63,7 +63,7 @@ The overview below is the full text of https://media.hiitun.top/llms.txt, follow
 
 Source: https://media.hiitun.top/en.md
 
-# HIITUN Multi-Account Media Workspace (HIITUN Matrix v0.1.35)
+# HIITUN Multi-Account Media Workspace (HIITUN Matrix v0.1.36)
 
 > Create once, reach 16 platforms. Manage Chinese and global social media accounts locally, adapt copy per channel with AI, and publish together. Free Explore plan starts at $0 for Windows 10/11 and Mac Apple Silicon.
 
@@ -93,7 +93,7 @@ Source: https://media.hiitun.top/en.md
 
 - X (formerly Twitter)
 - Facebook
-- Instagram (native sign-in & publishing added in v0.1.35)
+- Instagram (native sign-in & publishing added in v0.1.36)
 - YouTube
 - TikTok
 - Telegram
@@ -103,12 +103,12 @@ Source: https://media.hiitun.top/en.md
 - **Manual switching (~45 min / post)**: Tab chaos, frequent QR re-logins, rewriting copy 6 times by hand, scattered files.
 - **HIITUN Matrix (~3 min / post)**: Up to 50 isolated keep-alive accounts, one-click AI tone adaptation per platform, and separate manual/auto queues.
 
-## Download HIITUN v0.1.35
+## Download HIITUN v0.1.36
 
-v0.1.35 adds Instagram login & publishing, isolated manual vs. automated queues with clear-all-logs, and frosted light-theme polish.
+v0.1.36 adds Instagram login & publishing, isolated manual vs. automated queues with clear-all-logs, and frosted light-theme polish.
 
-- **Windows x64** (Windows 10 / 11 · `.exe` · 422 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.35/HIITUN-Matrix-0.1.35-win-x64-Setup.exe>
-- **Apple Silicon** (macOS Apple Silicon · `.dmg` · 316 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.35/HIITUN-Matrix-0.1.35-mac-arm64.dmg>
+- **Windows x64** (Windows 10 / 11 · `.exe` · 422 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.36/HIITUN-Matrix-0.1.36-win-x64-Setup.exe>
+- **Apple Silicon** (macOS Apple Silicon · `.dmg` · 316 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.36/HIITUN-Matrix-0.1.36-mac-arm64.dmg>
 - **Baidu Netdisk (China Mirror, includes v0.1.33 installers, code `jndf`)**: <https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf>
 
 Note: The Mac installer is currently unsigned and not notarized by Apple.
@@ -182,7 +182,7 @@ Select "Log in" and use the HIITUN account email and password from the desktop a
 
 Source: https://media.hiitun.top/index.md
 
-# HIITUN 多账号运营工作台（HIITUN Matrix v0.1.35）
+# HIITUN 多账号运营工作台（HIITUN Matrix v0.1.36）
 
 > 一次创作，同步 16 个平台。一处管理国内外多账号，AI 自动适配并分发。支持 Windows 10/11 与 Mac Apple Silicon，体验版 0 元起，草稿与账号 Cookie 默认留在本机。
 
@@ -212,7 +212,7 @@ Source: https://media.hiitun.top/index.md
 
 - X（原 Twitter）
 - Facebook
-- Instagram（v0.1.35 新增登录与发布）
+- Instagram（v0.1.36 新增登录与发布）
 - YouTube
 - TikTok
 - Telegram
@@ -222,12 +222,12 @@ Source: https://media.hiitun.top/index.md
 - **传统手动切号（约 45 分钟/次）**：多标签切换易掉线、同一内容手改 6 遍口吻与排版、草稿素材散落各处。
 - **HIITUN 工作台（约 3 分钟/次）**：最多 50 个账号独立隔离保活、AI 一键适配各平台口吻、手动群发与自动队列隔离运行。
 
-## 下载 HIITUN v0.1.35
+## 下载 HIITUN v0.1.36
 
-v0.1.35：新增 Instagram 登录与发布支持、隔离手自动发布队列并支持清空全部日志、优化浅色毛玻璃主题对比度。
+v0.1.36：新增 Instagram 登录与发布支持、隔离手自动发布队列并支持清空全部日志、优化浅色毛玻璃主题对比度。
 
-- **Windows x64**（Windows 10 / 11 · `.exe` · 422 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.35/HIITUN-Matrix-0.1.35-win-x64-Setup.exe>
-- **Mac Apple 芯片**（Apple Silicon · `.dmg` · 316 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.35/HIITUN-Matrix-0.1.35-mac-arm64.dmg>
+- **Windows x64**（Windows 10 / 11 · `.exe` · 422 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.36/HIITUN-Matrix-0.1.36-win-x64-Setup.exe>
+- **Mac Apple 芯片**（Apple Silicon · `.dmg` · 316 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.36/HIITUN-Matrix-0.1.36-mac-arm64.dmg>
 - **百度网盘（国内分流下载，内含 v0.1.33 安装包，提取码 `jndf`）**：<https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf>
 
 说明：Mac 安装包目前未通过 Apple 签名和公证。
