@@ -1,0 +1,21 @@
+{
+  "version": "0.1.35",
+  "publishedAt": "2026-12-20T18:50:22Z",
+  "notes": "限时 5 折活动定价同步（标准版 $9.5/月，永久专业版 $49.5）；界面与稳定性优化。",
+  "mandatory": false,
+  "baiduUrl": "https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf",
+  "assets": {
+    "mac": {
+      "name": "HIITUN-Matrix-0.1.35-mac-arm64.dmg",
+      "url": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.35/HIITUN-Matrix-0.1.35-mac-arm64.dmg",
+      "size": 331578018,
+      "sha256": "0dbd522ed492cf5e6d519df7f991c0d921d16b848b37b80371ff8c3c169054fb"
+    },
+    "win": {
+      "name": "HIITUN-Matrix-0.1.35-win-x64-Setup.exe",
+      "url": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.35/HIITUN-Matrix-0.1.35-win-x64-Setup.exe",
+      "size": 442645590,
+      "sha256": "a2576289960b3802dc7579f8a1ad03cbc2b8930d25ba8d69be605d018de2e0dd"
+    }
+  }
+}
