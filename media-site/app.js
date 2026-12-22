@@ -473,13 +473,41 @@
     return langs.some((item) => String(item).toLowerCase().startsWith('zh')) ? 'zh' : 'en';
   }
 
+  const VISIT_API = 'https://api.hiitun.top/__hiitun_auth__/analytics/visit';
+  function getVisitorId() {
+    try {
+      let vid = localStorage.getItem('hiitun-vid');
+      if (!vid || !/^[A-Za-z0-9_-]{12,64}$/.test(vid)) {
+        vid = 'v_' + Math.random().toString(36).slice(2) + Date.now().toString(36);
+        localStorage.setItem('hiitun-vid', vid);
+      }
+      return vid;
+    } catch {
+      return '';
+    }
+  }
+  function sendSiteBeacon(type) {
+    try {
+      const host = window.location.hostname;
+      if (host === '127.0.0.1' || host === 'localhost') return;
+      const payload = JSON.stringify({ type, vid: getVisitorId() });
+      if (navigator.sendBeacon) {
+        const ok = navigator.sendBeacon(VISIT_API, new Blob([payload], { type: 'application/json' }));
+        if (ok) return;
+      }
+      fetch(VISIT_API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload, keepalive: true, mode: 'cors' }).catch(() => {});
+    } catch { /* Analytics is optional. */ }
+  }
+
   function trackEvent(name, data) {
     try {
       if (typeof window.va === 'function') {
         window.va('event', data ? { name, data } : { name });
       }
+      if (name === 'download_click') sendSiteBeacon('download');
     } catch { /* Analytics is optional. */ }
   }
+  sendSiteBeacon('pageview');
 
   let language = detectPreferredLanguage();
   let theme = readSetting('hiitun-site-theme', root.dataset.theme || 'light');
