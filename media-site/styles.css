@@ -1099,6 +1099,7 @@ h1 span, .section-heading h2 span, .privacy-copy h2 span {
 .plans-section { padding-top: 76px; padding-bottom: 76px; }
 .plans-heading { margin-bottom: 34px; }
 .plan-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+.plan-grid.plan-grid-free { grid-template-columns: minmax(0, 560px); justify-content: center; }
 .plan-card {
   position: relative;
   display: flex;

@@ -1,21 +1,21 @@
 {
-  "version": "0.1.36",
-  "publishedAt": "2026-12-22T13:54:46Z",
-  "notes": "新增客户端检测更新与一键下载安装（含 SHA256 校验）；启用 Electron Fuses 与核心安全混淆；支持服务端短期运行票据校验。",
+  "version": "0.1.37",
+  "publishedAt": "2026-12-23T10:41:27Z",
+  "notes": "HIITUN 矩阵全面免费开放！所有已注册账号免费解锁全部矩阵功能（账号数/运营配置全放开），仅云端 AI 写作按需使用积分。",
   "mandatory": false,
   "baiduUrl": "https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf",
   "assets": {
     "mac": {
-      "name": "HIITUN-Matrix-0.1.36-mac-arm64.dmg",
-      "url": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.36/HIITUN-Matrix-0.1.36-mac-arm64.dmg",
-      "size": 330820522,
-      "sha256": "4563e4a0f611048247df0f2929a18c388ed349bff5447220092e85e7e4dd17cd"
+      "name": "HIITUN-Matrix-0.1.37-mac-arm64.dmg",
+      "url": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.37/HIITUN-Matrix-0.1.37-mac-arm64.dmg",
+      "size": 330796123,
+      "sha256": "4da884abdcc476756518826215622b1f240d281883c1e1f5c2ce70e64e17e8cc"
     },
     "win": {
-      "name": "HIITUN-Matrix-0.1.36-win-x64-Setup.exe",
-      "url": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.36/HIITUN-Matrix-0.1.36-win-x64-Setup.exe",
-      "size": 442685188,
-      "sha256": "fc394d8b3de979ef813bb50337c264f4f218718554b7d17c04281be2aace5d7e"
+      "name": "HIITUN-Matrix-0.1.37-win-x64-Setup.exe",
+      "url": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.37/HIITUN-Matrix-0.1.37-win-x64-Setup.exe",
+      "size": 275147937,
+      "sha256": "39b2443df2918f49c18ad8513e4a0a3cba078ab67fd89533765f3b229ec5ca81"
     }
   }
 }
