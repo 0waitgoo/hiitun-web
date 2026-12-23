@@ -1,10 +1,10 @@
 # HIITUN Matrix
 
-> HIITUN Matrix (`v0.1.38`) is a local-first desktop workspace for Windows and macOS (Apple Silicon) that manages up to 50 social media accounts across 16 Chinese and global platforms from one screen. Sign in once with isolated sessions and background keep-alive, adapt content with AI, and publish manually or via isolated automated queues while keeping drafts and cookies on your device.
+> HIITUN Matrix (`v0.1.39`) is a local-first desktop workspace for Windows and macOS (Apple Silicon) that manages up to 50 social media accounts across 16 Chinese and global platforms from one screen. Sign in once with isolated sessions and background keep-alive, adapt content with AI, and publish manually or via isolated automated queues while keeping drafts and cookies on your device.
 
 ## Version & Platforms
 
-- Current Release: `v0.1.38` (adds native Instagram login & publishing, isolated manual vs. automated publishing queues, clear-all-logs, and frosted Light Mode + Dark Mode UI)
+- Current Release: `v0.1.39` (adds native Instagram login & publishing, isolated manual vs. automated publishing queues, clear-all-logs, and frosted Light Mode + Dark Mode UI)
 - 16 Platforms (10 Chinese + 6 Global):
   - Chinese (10): Douyin, Xiaohongshu, WeChat Channels (Video), WeChat Official Account, Weibo, Bilibili, Toutiao, Zhihu, Kuaishou, Sohu Follow
   - Global (6): X (Twitter), Instagram, Facebook, YouTube, TikTok, Telegram
@@ -24,17 +24,17 @@
 - Points: $1 buys 1,000 points in the app. AI text generation or rewriting costs 1 point per successful request.
 - Plans cover software usage only; third-party AI API costs (if used) are billed separately by your chosen provider.
 
-## Download (v0.1.38)
+## Download (v0.1.39)
 
-- Windows x64 (`262 MB`, Windows 10/11 `.exe`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.38/HIITUN-Matrix-0.1.38-win-x64-Setup.exe
-- Mac Apple Silicon (`315 MB`, `.dmg`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.38/HIITUN-Matrix-0.1.38-mac-arm64.dmg
-- China Mirror (Baidu Netdisk, extraction code `jndf` — currently mirrors older `v0.1.33` installers; latest `v0.1.38` is on GitHub Releases above): https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf
+- Windows x64 (`262 MB`, Windows 10/11 `.exe`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.39/HIITUN-Matrix-0.1.39-win-x64-Setup.exe
+- Mac Apple Silicon (`315 MB`, `.dmg`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.39/HIITUN-Matrix-0.1.39-mac-arm64.dmg
+- China Mirror (Baidu Netdisk, extraction code `jndf` — currently mirrors older `v0.1.33` installers; latest `v0.1.39` is on GitHub Releases above): https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf
 - Note: The macOS Apple Silicon `.dmg` installer is currently unsigned and not notarized by Apple.
 
 ## Documentation
 
 - [HIITUN Matrix — Product Overview (English)](https://media.hiitun.top/en.md): Full product overview, 16 supported platforms, dual publishing workflow, downloads, pricing, and FAQ.
-- [HIITUN 多账号运营工作台 (Chinese)](https://media.hiitun.top/index.md): 中文产品介绍、16 大国内外平台清单、核心功能、v0.1.38 下载与套餐说明。
+- [HIITUN 多账号运营工作台 (Chinese)](https://media.hiitun.top/index.md): 中文产品介绍、16 大国内外平台清单、核心功能、v0.1.39 下载与套餐说明。
 - [Account / Log in](https://media.hiitun.top/account.md): Sign in, purchase Standard/Pro memberships via Waffo checkout, or redeem codes.
 - [Privacy Policy (English)](https://media.hiitun.top/privacy-policy-en.md): Data handling, local-first storage, AI & platform disclosures, and U.S. privacy rights.
 - [Terms of Service (English)](https://media.hiitun.top/terms-en.md): Plans, billing, cancellation, refunds, and third-party platform rules.

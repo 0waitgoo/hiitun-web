@@ -1,21 +1,21 @@
 {
-  "version": "0.1.38",
-  "publishedAt": "2026-12-23T10:57:56Z",
-  "notes": "新增「软件设置 → AI 设置」第三方 OpenAI 兼容 API 接入口（DeepSeek / OpenAI / 智谱 / Kimi / 千问 / 自定义及本地 Ollama），支持拉取模型与一键测试连接，不消耗 HIITUN 积分；矩阵全功能持续免费开放。",
+  "version": "0.1.39",
+  "publishedAt": "2026-12-23T13:52:56Z",
+  "notes": "新增客户端自愿打赏功能（侧边栏咖啡杯图标 +「套餐与积分」卡片），支持 $0.50–$1,000 任意金额，全额兑换为 AI 积分（$0.01 = 10 积分）；修复「自动配置」「软件设置」「发布记录」三处浅色卡片贴边布局问题。",
   "mandatory": false,
   "baiduUrl": "https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf",
   "assets": {
     "mac": {
-      "name": "HIITUN-Matrix-0.1.38-mac-arm64.dmg",
-      "url": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.38/HIITUN-Matrix-0.1.38-mac-arm64.dmg",
-      "size": 330825782,
-      "sha256": "8e79610c8b62ba8d20a4c84ec16051aed075245900da240d80f8d1ab276e9713"
+      "name": "HIITUN-Matrix-0.1.39-mac-arm64.dmg",
+      "url": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.39/HIITUN-Matrix-0.1.39-mac-arm64.dmg",
+      "size": 330851659,
+      "sha256": "481eb2ace75e21e6e4b66ac4476868068af1648cb589e42cb18de98697d4144e"
     },
     "win": {
-      "name": "HIITUN-Matrix-0.1.38-win-x64-Setup.exe",
-      "url": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.38/HIITUN-Matrix-0.1.38-win-x64-Setup.exe",
-      "size": 275151950,
-      "sha256": "c4d617a8a302f1c2deaaaebcfc23853d75f7b1a845ddc7ca27425cd1202a65e0"
+      "name": "HIITUN-Matrix-0.1.39-win-x64-Setup.exe",
+      "url": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.39/HIITUN-Matrix-0.1.39-win-x64-Setup.exe",
+      "size": 275157219,
+      "sha256": "95ea871f7aa707cb71b60e21fdb21850b2bd71d03d83f76e683e86fe560d75d3"
     }
   }
 }
