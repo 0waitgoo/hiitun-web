@@ -1,4 +1,4 @@
-# HIITUN Multi-Account Media Workspace (HIITUN Matrix v0.1.37)
+# HIITUN Multi-Account Media Workspace (HIITUN Matrix v0.1.38)
 
 > Create once, reach 16 platforms. Manage Chinese and global social media accounts locally, adapt copy per channel with AI, and publish together. Free Explore plan starts at $0 for Windows 10/11 and Mac Apple Silicon.
 
@@ -28,7 +28,7 @@
 
 - X (formerly Twitter)
 - Facebook
-- Instagram (native sign-in & publishing added in v0.1.37)
+- Instagram (native sign-in & publishing added in v0.1.38)
 - YouTube
 - TikTok
 - Telegram
@@ -38,12 +38,12 @@
 - **Manual switching (~45 min / post)**: Tab chaos, frequent QR re-logins, rewriting copy 6 times by hand, scattered files.
 - **HIITUN Matrix (~3 min / post)**: Up to 50 isolated keep-alive accounts, one-click AI tone adaptation per platform, and separate manual/auto queues.
 
-## Download HIITUN v0.1.37
+## Download HIITUN v0.1.38
 
-v0.1.37 adds Instagram login & publishing, isolated manual vs. automated queues with clear-all-logs, and frosted light-theme polish.
+v0.1.38 adds Instagram login & publishing, isolated manual vs. automated queues with clear-all-logs, and frosted light-theme polish.
 
-- **Windows x64** (Windows 10 / 11 · `.exe` · 262 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.37/HIITUN-Matrix-0.1.37-win-x64-Setup.exe>
-- **Apple Silicon** (macOS Apple Silicon · `.dmg` · 315 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.37/HIITUN-Matrix-0.1.37-mac-arm64.dmg>
+- **Windows x64** (Windows 10 / 11 · `.exe` · 262 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.38/HIITUN-Matrix-0.1.38-win-x64-Setup.exe>
+- **Apple Silicon** (macOS Apple Silicon · `.dmg` · 315 MB): <https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.38/HIITUN-Matrix-0.1.38-mac-arm64.dmg>
 - **Baidu Netdisk (China Mirror, includes v0.1.33 installers, code `jndf`)**: <https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf>
 
 Note: The Mac installer is currently unsigned and not notarized by Apple.

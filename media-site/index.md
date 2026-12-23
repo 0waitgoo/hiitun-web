@@ -1,4 +1,4 @@
-# HIITUN 多账号运营工作台（HIITUN Matrix v0.1.37）
+# HIITUN 多账号运营工作台（HIITUN Matrix v0.1.38）
 
 > 一次创作，同步 16 个平台。一处管理国内外多账号，AI 自动适配并分发。支持 Windows 10/11 与 Mac Apple Silicon，体验版 0 元起，草稿与账号 Cookie 默认留在本机。
 
@@ -28,7 +28,7 @@
 
 - X（原 Twitter）
 - Facebook
-- Instagram（v0.1.37 新增登录与发布）
+- Instagram（v0.1.38 新增登录与发布）
 - YouTube
 - TikTok
 - Telegram
@@ -38,12 +38,12 @@
 - **传统手动切号（约 45 分钟/次）**：多标签切换易掉线、同一内容手改 6 遍口吻与排版、草稿素材散落各处。
 - **HIITUN 工作台（约 3 分钟/次）**：最多 50 个账号独立隔离保活、AI 一键适配各平台口吻、手动群发与自动队列隔离运行。
 
-## 下载 HIITUN v0.1.37
+## 下载 HIITUN v0.1.38
 
-v0.1.37：新增 Instagram 登录与发布支持、隔离手自动发布队列并支持清空全部日志、优化浅色毛玻璃主题对比度。
+v0.1.38：新增 Instagram 登录与发布支持、隔离手自动发布队列并支持清空全部日志、优化浅色毛玻璃主题对比度。
 
-- **Windows x64**（Windows 10 / 11 · `.exe` · 262 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.37/HIITUN-Matrix-0.1.37-win-x64-Setup.exe>
-- **Mac Apple 芯片**（Apple Silicon · `.dmg` · 315 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.37/HIITUN-Matrix-0.1.37-mac-arm64.dmg>
+- **Windows x64**（Windows 10 / 11 · `.exe` · 262 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.38/HIITUN-Matrix-0.1.38-win-x64-Setup.exe>
+- **Mac Apple 芯片**（Apple Silicon · `.dmg` · 315 MB）：<https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.38/HIITUN-Matrix-0.1.38-mac-arm64.dmg>
 - **百度网盘（国内分流下载，内含 v0.1.33 安装包，提取码 `jndf`）**：<https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf>
 
 说明：Mac 安装包目前未通过 Apple 签名和公证。
