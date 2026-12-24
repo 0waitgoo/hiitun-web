@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f8fbff">
+  <meta name="description" content="支持 HIITUN Matrix：免登录任意金额（$0.50–$1,000）自愿打赏，通过 Waffo 官方收银台安全支付，一次性支持不自动续费。">
+  <link rel="canonical" href="https://media.hiitun.top/sponsor">
+  <link rel="alternate" hreflang="zh-CN" href="https://media.hiitun.top/sponsor">
+  <link rel="alternate" hreflang="en" href="https://media.hiitun.top/en/sponsor">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="支持作者 · HIITUN Matrix">
+  <meta property="og:description" content="HIITUN Matrix 全面免费开放。免登录通过 Waffo 安全支持任意金额（$0.50–$1,000），一次性支持不自动续费。">
+  <meta property="og:image" content="https://media.hiitun.top/og-image.png">
+  <title>支持作者 · HIITUN Matrix</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script src="/theme-init.js"></script>
+  <script src="/analytics.js"></script>
+  <link rel="stylesheet" href="/styles.css?v=20261224-sponsor">
+  <link rel="stylesheet" href="/sponsor.css?v=20261224-sponsor">
+  <script src="/sponsor.js?v=20261224-sponsor" defer></script>
+</head>
+<body>
+  <header class="sponsor-header">
+    <div class="sponsor-header-inner">
+      <a class="sponsor-brand" href="/">
+        <img src="/assets/hiitun-media-logo.svg" alt="HIITUN">
+        <span>HIITUN MATRIX</span>
+      </a>
+      <nav class="sponsor-nav" aria-label="快捷导航">
+        <a href="https://github.com/0waitgoo/hiitun-matrix" target="_blank" rel="noopener">GitHub</a>
+        <a href="/en/sponsor">EN</a>
+        <button id="sponsor-theme-toggle" class="sponsor-theme-btn" type="button">深色</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="sponsor-main">
+    <section class="sponsor-hero">
+      <div class="sponsor-badge">☕ 自愿打赏 · 免登录直达 Waffo</div>
+      <h1>觉得好用？请作者喝杯咖啡</h1>
+      <p>HIITUN Matrix 客户端现已全面免费开放。支持任意金额（$0.50–$1,000），一次性付款不自动续费，每一份支持都将用于持续更新与维护。</p>
+    </section>
+
+    <section class="sponsor-panel" aria-label="选择打赏金额">
+      <div id="sponsor-paid" class="sponsor-notice hidden" role="status">
+        🎉 非常感谢你的支持！付款结果以 Waffo 电子收据为准。祝你创作愉快！
+      </div>
+
+      <span class="sponsor-section-label">选择快捷金额（USD）</span>
+      <div class="sponsor-tiers" role="group" aria-label="预设金额">
+        <button type="button" class="sponsor-tier" data-amount="1" aria-pressed="false">
+          <strong>$1</strong>
+          <span>一颗糖</span>
+        </button>
+        <button type="button" class="sponsor-tier" data-amount="3" aria-pressed="false">
+          <strong>$3</strong>
+          <span>一杯咖啡</span>
+        </button>
+        <button type="button" class="sponsor-tier active" data-amount="5" aria-pressed="true">
+          <strong>$5</strong>
+          <span>一份奶茶</span>
+        </button>
+        <button type="button" class="sponsor-tier" data-amount="10" aria-pressed="false">
+          <strong>$10</strong>
+          <span>一顿简餐</span>
+        </button>
+        <button type="button" class="sponsor-tier" data-amount="20" aria-pressed="false">
+          <strong>$20</strong>
+          <span>大力支持</span>
+        </button>
+      </div>
+
+      <form id="sponsor-form" novalidate>
+        <div class="sponsor-grid">
+          <div class="sponsor-field">
+            <label for="sponsor-amount">自定义金额（USD）</label>
+            <div class="sponsor-input-wrap">
+              <span class="sponsor-currency">$</span>
+              <input id="sponsor-amount" type="number" inputmode="decimal" min="0.5" max="1000" step="0.01" value="5" required>
+            </div>
+            <div class="sponsor-help">支持 $0.50 – $1,000.00，最多两位小数</div>
+          </div>
+
+          <div class="sponsor-field">
+            <label for="sponsor-email">收据邮箱（无需注册登录）</label>
+            <div class="sponsor-input-wrap">
+              <input id="sponsor-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            </div>
+            <div class="sponsor-help">仅用于 Waffo 发送付款收据，不会公开或群发</div>
+          </div>
+        </div>
+
+        <button id="sponsor-submit" class="sponsor-submit" type="submit">支持 $5 · 前往 Waffo 付款</button>
+        <div id="sponsor-error" class="sponsor-error hidden" role="alert"></div>
+        <div id="sponsor-fallback" class="sponsor-fallback hidden">
+          <span>没有自动跳转到收银台？ </span>
+          <a id="sponsor-fallback-link" href="#" target="_blank" rel="noopener">点击这里继续完成付款</a>
+        </div>
+      </form>
+
+      <div class="sponsor-meta">
+        <div class="sponsor-meta-item">
+          <strong>安全收款</strong>
+          通过 Waffo Pancake 官方收银台结算，支持常用银行卡与国际支付方式。
+        </div>
+        <div class="sponsor-meta-item">
+          <strong>一次性支持</strong>
+          不会开通任何自动续费或订阅，随心支持。
+        </div>
+        <div class="sponsor-meta-item">
+          <strong>想要 AI 积分？</strong>
+          在客户端左下角点「☕ 支持作者」登录后打赏，每 $1 自动获赠 1,000 积分。
+        </div>
+      </div>
+    </section>
+
+    <div class="sponsor-back-links">
+      <a href="/">← 返回 HIITUN 官网</a>
+      <a href="https://github.com/0waitgoo/hiitun-matrix/releases/latest" target="_blank" rel="noopener">下载客户端 v0.1.40</a>
+      <a href="https://github.com/0waitgoo/hiitun-matrix#byok" target="_blank" rel="noopener">第三方 API 接入指南</a>
+    </div>
+  </main>
+</body>
+</html>
