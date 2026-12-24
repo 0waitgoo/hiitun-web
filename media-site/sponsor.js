@@ -3,7 +3,7 @@
   const t = isEn
     ? {
         rangeErr: 'Please enter an amount between $0.50 and $1,000.00 (up to 2 decimals).',
-        emailErr: 'Please enter a valid email address for your receipt.',
+        emailErr: 'Please enter a valid email address to record your thanks & future bonus points.',
         opening: 'Opening Waffo checkout…',
         submit: (amt) => `Support $${amt} via Waffo`,
         fallback: 'Checkout did not open automatically?',
@@ -14,7 +14,7 @@
       }
     : {
         rangeErr: '请输入 $0.50 – $1,000.00 之间的金额（最多两位小数）。',
-        emailErr: '请填写用于接收电子收据的有效邮箱。',
+        emailErr: '请填写有效邮箱（用于记录感谢及后续注册获赠积分）。',
         opening: '正在跳转 Waffo 安全收银台…',
         submit: (amt) => `支持 $${amt} · 前往 Waffo 付款`,
         fallback: '没有自动跳转到收银台？',
