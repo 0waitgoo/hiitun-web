@@ -301,8 +301,14 @@
 }
 
 .sponsor-brand img {
-  width: 28px;
+  width: 84px;
   height: 28px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+:root:not([data-theme="dark"]) .sponsor-brand img {
+  filter: brightness(0) saturate(100%) invert(11%) sepia(24%) saturate(1100%) hue-rotate(188deg) brightness(95%) contrast(94%);
 }
 
 .sponsor-nav {
