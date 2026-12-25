@@ -1312,3 +1312,5 @@ h1 span, .section-heading h2 span, .privacy-copy h2 span {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+.sponsor-home-card { margin-top: 24px; }
