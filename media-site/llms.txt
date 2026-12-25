@@ -1,46 +1,45 @@
 # HIITUN Matrix
 
-> HIITUN Matrix (`v0.1.39`) is a local-first desktop workspace for Windows and macOS (Apple Silicon) that manages up to 50 social media accounts across 16 Chinese and global platforms from one screen. Sign in once with isolated sessions and background keep-alive, adapt content with AI, and publish manually or via isolated automated queues while keeping drafts and cookies on your device.
+> HIITUN Matrix (`v0.1.40`) is a free, local-first desktop workspace for Windows 10/11 (x64) and macOS (Apple Silicon) that manages up to 999 social media accounts and 99 automation profiles across 16 Chinese and global platforms from one screen. Sign in once with isolated sessions and background keep-alive, bring your own OpenAI-compatible AI API (free, zero credits), and publish manually or via isolated automated queues while keeping drafts and cookies strictly on your device.
 
-## Version & Platforms
+## Version, License & Distribution
 
-- Current Release: `v0.1.39` (adds native Instagram login & publishing, isolated manual vs. automated publishing queues, clear-all-logs, and frosted Light Mode + Dark Mode UI)
-- 16 Platforms (10 Chinese + 6 Global):
-  - Chinese (10): Douyin, Xiaohongshu, WeChat Channels (Video), WeChat Official Account, Weibo, Bilibili, Toutiao, Zhihu, Kuaishou, Sohu Follow
-  - Global (6): X (Twitter), Instagram, Facebook, YouTube, TikTok, Telegram
+- Current Release: `v0.1.40` (published on `0waitgoo/hiitun-matrix`)
+- Distribution: Compiled desktop installers only — source code is NOT published.
+- License: **CC BY-NC-ND 4.0** (free for personal, non-commercial use; resale, modification, and commercial redistribution prohibited).
+- GitHub Repository: https://github.com/0waitgoo/hiitun-matrix
+- Official Website: https://media.hiitun.top/ (English: https://media.hiitun.top/en/)
+
+## 16 Supported Platforms
+
+- **Chinese Platforms (9)**: Douyin, Xiaohongshu (publishing/drafts), WeChat Channels (Video), WeChat Official Account, Weibo, Bilibili, Toutiao, Kuaishou, Sohu Follow
+- **Global Platforms (7)**: X (Twitter), Instagram, Threads, YouTube, TikTok, Facebook (in development), Telegram (in development)
 
 ## Core Capabilities
 
-- Isolated Multi-Account Keep-Alive: Run multiple accounts per platform in isolated environments with automatic health checks every 3–5 hours to reduce QR re-logins.
-- Dual Publishing Lanes: Use Manual Publish for multi-account batch publishing (images, plain text, local video, layout cards) or AI Automation for scheduled cross-platform queues—kept completely isolated from each other.
-- Local Asset Library: Store cover kits, templates, images, and videos locally on disk with zero forced cloud sync.
+- **Isolated Multi-Account Keep-Alive**: Run multiple accounts per platform in isolated browser profiles with HTTP/SOCKS5 proxy support and automatic health checks.
+- **Dual Publishing Lanes**: Separate Manual Publishing (images, plain text, local video, cover cards) and AI Automation queues with one-click log clearing.
+- **Local-First Privacy**: Customizable local directories for drafts, automation configs, and cache; zero forced cloud sync.
+- **Bring Your Own AI API (BYOK, Free / 0 Credits)**: Connect any OpenAI `/chat/completions`-compatible endpoint via **Settings → AI 设置 → 第三方 API（自有 Key）**. Built-in presets include DeepSeek (`https://api.deepseek.com`), OpenAI (`https://api.openai.com`), Zhipu GLM (`https://open.bigmodel.cn/api/paas`), Moonshot Kimi (`https://api.moonshot.cn`), Qwen (`https://dashscope.aliyuncs.com/compatible-mode`), and custom / local Ollama (`http://127.0.0.1:11434/v1`, API key optional). API keys stay strictly on-device and are never uploaded to HIITUN servers.
+- **In-App Auto-Updater**: Checks updates with SHA256 verification and automatic download (`v0.1.36+`).
+- **Dual Theme & Languages**: Frosted glass Light Mode & Dark Mode, Chinese / English UI.
 
-## Plans (USD)
+## Free Access & Voluntary Support
 
-- HIITUN Matrix Free ($0 / Forever): 999 platform accounts, 99 workspace profiles, all local & automated publishing unlocked
-- All matrix features are FREE for every registered account (up to 999 platform accounts, 99 workspace profiles).
-- No subscription required; existing paid memberships and bonus credits remain intact.
-- Standard and Pro include identical software capabilities; only the billing model differs.
-- Points: $1 buys 1,000 points in the app. AI text generation or rewriting costs 1 point per successful request.
-- Plans cover software usage only; third-party AI API costs (if used) are billed separately by your chosen provider.
+- **Price**: **$0 / Forever** — up to 999 platform accounts and 99 automation profiles unlocked for every registered account. No subscription required.
+- **Voluntary Tipping (No login required)**: https://media.hiitun.top/sponsor (English: https://media.hiitun.top/en/sponsor) — any one-time amount (`$0.50–$1,000 USD`), no auto-renewal, no invoices or receipts issued. Signing up or signing in later with the same email automatically grants AI points (`$1 = 1,000 pts`).
+- **In-App Support**: Sidebar `☕ 支持作者` button inside the desktop app.
 
-## Download (v0.1.39)
+## Download (v0.1.40)
 
-- Windows x64 (`262 MB`, Windows 10/11 `.exe`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.39/HIITUN-Matrix-0.1.39-win-x64-Setup.exe
-- Mac Apple Silicon (`315 MB`, `.dmg`): https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.39/HIITUN-Matrix-0.1.39-mac-arm64.dmg
-- China Mirror (Baidu Netdisk, extraction code `jndf` — currently mirrors older `v0.1.33` installers; latest `v0.1.39` is on GitHub Releases above): https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf
-- Note: The macOS Apple Silicon `.dmg` installer is currently unsigned and not notarized by Apple.
+- Windows 10/11 x64 (`262 MB`, `.exe`): https://github.com/0waitgoo/hiitun-matrix/releases/download/v0.1.40/HIITUN-Matrix-0.1.40-win-x64-Setup.exe
+  - SHA256: `85a356fd6ae5ce69cbb89e92e9791e7b8e59374d81e512e42699d93af6c5792d`
+- macOS Apple Silicon (`315 MB`, `.dmg`, no Intel Mac build): https://github.com/0waitgoo/hiitun-matrix/releases/download/v0.1.40/HIITUN-Matrix-0.1.40-mac-arm64.dmg
+  - SHA256: `380536973d7f347f1912ca847b6e8908c01f1a26affd31d24c3ac32bd620252d`
+- China Mirror (Baidu Netdisk, code `jndf`): https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf
 
-## Documentation
+## Contact
 
-- [HIITUN Matrix — Product Overview (English)](https://media.hiitun.top/en.md): Full product overview, 16 supported platforms, dual publishing workflow, downloads, pricing, and FAQ.
-- [HIITUN 多账号运营工作台 (Chinese)](https://media.hiitun.top/index.md): 中文产品介绍、16 大国内外平台清单、核心功能、v0.1.39 下载与套餐说明。
-- [Account / Log in](https://media.hiitun.top/account.md): Sign in, purchase Standard/Pro memberships via Waffo checkout, or redeem codes.
-- [Privacy Policy (English)](https://media.hiitun.top/privacy-policy-en.md): Data handling, local-first storage, AI & platform disclosures, and U.S. privacy rights.
-- [Terms of Service (English)](https://media.hiitun.top/terms-en.md): Plans, billing, cancellation, refunds, and third-party platform rules.
-
-## Optional
-
-- [Privacy Policy (Chinese)](https://media.hiitun.top/privacy-policy.md): 隐私政策（简体中文）。
-- [Terms of Service (Chinese)](https://media.hiitun.top/terms.md): 服务条款（简体中文）。
-- [Product Hunt launch](https://www.producthunt.com/posts/hiitun-matrix): HIITUN Matrix on Product Hunt.
+- WeChat: `waitgoo`
+- Email: `379941321@qq.com`
+- Issues: https://github.com/0waitgoo/hiitun-matrix/issues
