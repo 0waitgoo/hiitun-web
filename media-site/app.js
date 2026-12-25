@@ -56,7 +56,7 @@
     '手动运营': 'Manual Publish',
     '账号管理': 'Account Matrix',
     '下载桌面端': 'Download app',
-    '下载完整版 v0.1.39 ↓': 'Download v0.1.39 ↓',
+    '下载完整版 v0.1.40 ↓': 'Download v0.1.40 ↓',
     'AI 一键分发': 'AI Automation',
     'AI 自动运营': 'AI Automation',
     '手动一键分发': 'Manual Publish',
@@ -85,10 +85,10 @@
     '自选 AI': 'Your AI choice',
     '仅发送至你选择的 AI 服务商。': 'Requests go only to your chosen provider.',
     '账号与订阅信息按隐私政策处理。': 'Accounts and billing follow the Privacy Policy.',
-    'v0.1.39：新增 Instagram 登录发布、手自动队列隔离与浅色主题优化。': 'v0.1.39 adds Instagram login & publishing, isolated queues, and light-theme polish.',
+    'v0.1.40：支持第三方 AI API 自有 Key、侧边栏支持作者入口、Instagram 登录发布与手自动队列隔离。': 'v0.1.40 adds free BYOK AI API support, sidebar Support button, Instagram publishing, and isolated queues.',
     '3 分钟发完 16 个平台。': 'Reach 16 platforms in 3 minutes.',
     '0 元免费体验版起，即下即用。': 'Start free with $0 Explore plan. Ready on Windows & Mac.',
-    '登录 / 查看订阅': 'Log in / Plans',
+    '☕ 支持作者': '☕ Support',
     '推荐当前设备': 'Recommended',
     '免费下载桌面端': 'Download desktop app',
     '登录 / 管理订阅': 'Log in / Manage plan',
@@ -157,7 +157,7 @@
     '平台支持': 'Platform support',
     '使用流程': 'How It Works',
     '数据与隐私': 'Data & Privacy',
-    '订阅计划': 'Plans',
+    '免费与支持': 'Free & Support',
     '账号与平台': 'Accounts & platforms',
     '登录': 'Log in',
     '让多平台运营，': 'Bring all your social channels',
@@ -603,9 +603,9 @@
     });
     if (heroDownloadCta) {
       const label = os === 'mac'
-        ? (isEn ? 'Download for Mac (v0.1.39)' : '免费下载 Mac 版 (v0.1.39)')
+        ? (isEn ? 'Download for Mac (v0.1.40)' : '免费下载 Mac 版 (v0.1.40)')
         : os === 'win'
-          ? (isEn ? 'Download for Windows (v0.1.39)' : '免费下载 Windows 版 (v0.1.39)')
+          ? (isEn ? 'Download for Windows (v0.1.40)' : '免费下载 Windows 版 (v0.1.40)')
           : (isEn ? 'Download desktop app' : '免费下载桌面端');
       heroDownloadCta.innerHTML = `${label} <span aria-hidden="true">↓</span>`;
     }
@@ -664,12 +664,12 @@
     if (currentPreviewTab === 'ai') {
       const scenes = isEn ? {
         product: {
-          brief: 'HIITUN v0.1.39: Instagram publishing & isolated queues.',
+          brief: 'HIITUN v0.1.40: Instagram publishing & isolated queues.',
           tag: '3 channels',
           cards: [
-            { plat: 'xiaohongshu', name: 'Xiaohongshu', title: '16 social channels, one workspace ✨', body: 'v0.1.39 adds Instagram sign-in, frosted glass & queue isolation.', tags: '#CreatorTools' },
-            { plat: 'x', name: 'X (Twitter)', title: 'Ship once, publish to 16 channels.', body: 'v0.1.39 brings full Instagram publishing and isolated queues.', tags: '@hiitun_matrix' },
-            { plat: 'fanhao', name: 'WeChat Official', title: 'HIITUN v0.1.39 Release', body: 'Local-first workspace with IG sync & scheduled drops.', tags: 'Long-form lead' }
+            { plat: 'xiaohongshu', name: 'Xiaohongshu', title: '16 social channels, one workspace ✨', body: 'v0.1.40 adds Instagram sign-in, frosted glass & queue isolation.', tags: '#CreatorTools' },
+            { plat: 'x', name: 'X (Twitter)', title: 'Ship once, publish to 16 channels.', body: 'v0.1.40 brings full Instagram publishing and isolated queues.', tags: '@hiitun_matrix' },
+            { plat: 'fanhao', name: 'WeChat Official', title: 'HIITUN v0.1.40 Release', body: 'Local-first workspace with IG sync & scheduled drops.', tags: 'Long-form lead' }
           ]
         },
         creator: {
@@ -692,12 +692,12 @@
         }
       } : {
         product: {
-          brief: 'HIITUN v0.1.39：支持 Instagram 发布、浅色主题与手自动队列隔离。',
+          brief: 'HIITUN v0.1.40：支持 Instagram 发布、浅色主题与手自动队列隔离。',
           tag: '适配 3 平台',
           cards: [
-            { plat: 'xiaohongshu', name: '小红书', title: '16 个自媒体平台，一屏搞定 ✨', body: 'v0.1.39 支持 IG 直连、浅色毛玻璃与隔离队列。', tags: '#自媒体效率' },
-            { plat: 'x', name: 'X (Twitter)', title: 'Ship once, publish to 16 channels.', body: 'v0.1.39 adds Instagram publishing and isolated queues.', tags: '@hiitun_matrix' },
-            { plat: 'fanhao', name: '公众号', title: 'HIITUN v0.1.39：打通 IG 与双队列隔离', body: '浅色工作台上线，支持跨平台定时排期。', tags: '长图文适配' }
+            { plat: 'xiaohongshu', name: '小红书', title: '16 个自媒体平台，一屏搞定 ✨', body: 'v0.1.40 支持 IG 直连、浅色毛玻璃与隔离队列。', tags: '#自媒体效率' },
+            { plat: 'x', name: 'X (Twitter)', title: 'Ship once, publish to 16 channels.', body: 'v0.1.40 adds Instagram publishing and isolated queues.', tags: '@hiitun_matrix' },
+            { plat: 'fanhao', name: '公众号', title: 'HIITUN v0.1.40：打通 IG 与双队列隔离', body: '浅色工作台上线，支持跨平台定时排期。', tags: '长图文适配' }
           ]
         },
         creator: {
@@ -847,7 +847,7 @@
         { badge: 'TEMPLATE', title: 'High-Retention Opening Hooks', desc: 'Reusable Xiaohongshu & X opener snippets ready to paste.' },
         { badge: 'VIDEO CLIP', title: '15s Feature Walkthrough.mp4', desc: 'Synced cleanly to Douyin, Channels, YouTube Shorts, and TikTok.' }
       ] : [
-        { badge: '4:5 封面组', title: 'v0.1.39 新品发布配图包', desc: '12 张本地高清图直存硬盘，创作时拖拽即用，零云端同步。' },
+        { badge: '4:5 封面组', title: 'v0.1.40 新品发布配图包', desc: '12 张本地高清图直存硬盘，创作时拖拽即用，零云端同步。' },
         { badge: '文案模板', title: '高点击爆款开头与结尾组件', desc: '小红书种草标签组、X 英文钩子模板随写随插入。' },
         { badge: '15s 视频', title: '桌面端工作流实录切片.mp4', desc: '一键分发至抖音、视频号、TikTok 与 YouTube Shorts。' }
       ];
