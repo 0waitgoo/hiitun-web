@@ -1,21 +1,21 @@
 {
-  "version": "0.1.39",
-  "publishedAt": "2026-12-23T13:52:56Z",
-  "notes": "新增客户端自愿打赏功能（侧边栏咖啡杯图标 +「套餐与积分」卡片），支持 $0.50–$1,000 任意金额，全额兑换为 AI 积分（$0.01 = 10 积分）；修复「自动配置」「软件设置」「发布记录」三处浅色卡片贴边布局问题。",
+  "version": "0.1.40",
+  "publishedAt": "2026-12-23T22:27:00Z",
+  "notes": "侧边栏优化：「☕ 支持作者」独立为第二行清晰展示（中英文自适应）；延续 v0.1.39 任意金额打赏兑积分（$0.50–$1,000，$0.01 = 10 积分）、三处浅色卡片不贴边修复、第三方 OpenAI 兼容 API 接入口及全面免费开放。",
   "mandatory": false,
   "baiduUrl": "https://pan.baidu.com/s/1_D3eqURs3OxJJCXEMSQhBA?pwd=jndf",
   "assets": {
     "mac": {
-      "name": "HIITUN-Matrix-0.1.39-mac-arm64.dmg",
-      "url": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.39/HIITUN-Matrix-0.1.39-mac-arm64.dmg",
-      "size": 330851659,
-      "sha256": "481eb2ace75e21e6e4b66ac4476868068af1648cb589e42cb18de98697d4144e"
+      "name": "HIITUN-Matrix-0.1.40-mac-arm64.dmg",
+      "url": "https://github.com/0waitgoo/hiitun-matrix/releases/download/v0.1.40/HIITUN-Matrix-0.1.40-mac-arm64.dmg",
+      "size": 330798834,
+      "sha256": "380536973d7f347f1912ca847b6e8908c01f1a26affd31d24c3ac32bd620252d"
     },
     "win": {
-      "name": "HIITUN-Matrix-0.1.39-win-x64-Setup.exe",
-      "url": "https://github.com/0waitgoo/hiitun-web/releases/download/v0.1.39/HIITUN-Matrix-0.1.39-win-x64-Setup.exe",
-      "size": 275157219,
-      "sha256": "95ea871f7aa707cb71b60e21fdb21850b2bd71d03d83f76e683e86fe560d75d3"
+      "name": "HIITUN-Matrix-0.1.40-win-x64-Setup.exe",
+      "url": "https://github.com/0waitgoo/hiitun-matrix/releases/download/v0.1.40/HIITUN-Matrix-0.1.40-win-x64-Setup.exe",
+      "size": 275156953,
+      "sha256": "85a356fd6ae5ce69cbb89e92e9791e7b8e59374d81e512e42699d93af6c5792d"
     }
   }
 }
