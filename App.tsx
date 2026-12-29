@@ -468,6 +468,25 @@ const App: React.FC = () => {
               隐私政策
             </a>
           </div>
+          <div className="flex flex-wrap justify-center items-center gap-x-2 gap-y-1">
+            <a
+              href="https://media.hiitun.top/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/70 hover:text-white underline decoration-white/25 underline-offset-4 transition-colors"
+            >
+              HIITUN 自媒体矩阵（免费多账号工具）
+            </a>
+            <span className="text-white/30">|</span>
+            <a
+              href="https://zahe.hiitun.top/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/70 hover:text-white underline decoration-white/25 underline-offset-4 transition-colors"
+            >
+              杂盒 ZaBox（新标签页导航）
+            </a>
+          </div>
           <a
             href="https://beian.miit.gov.cn"
             target="_blank"
