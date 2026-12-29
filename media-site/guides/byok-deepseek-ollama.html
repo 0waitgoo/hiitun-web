@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="HIITUN Matrix BYOK 教程：免费接入 DeepSeek、OpenAI、智谱 GLM、Kimi、通义千问及本地 Ollama，API Key 仅存本机不上传，零积分消耗完成多平台 AI 文案改写。">
+  <meta name="keywords" content="HIITUN 接入 DeepSeek, 自媒体 AI 改写, Ollama 本地大模型写作, OpenAI 兼容 API, BYOK 自有 Key, 免费 AI 矩阵工具">
+  <link rel="canonical" href="https://media.hiitun.top/guides/byok-deepseek-ollama.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://media.hiitun.top/guides/byok-deepseek-ollama.html">
+  <meta property="og:title" content="免费接入 DeepSeek / OpenAI / Ollama：零成本配置多平台 AI 文案改写">
+  <meta property="og:description" content="自带 API Key 或用本地 Ollama，零 HIITUN 积分消耗，隐私安全且成本极低。">
+  <meta property="og:image" content="https://media.hiitun.top/og-image.png">
+  <title>免费接入 DeepSeek / OpenAI / Ollama：零成本配置多平台 AI 文案改写｜HIITUN</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script src="/theme-init.js"></script>
+  <link rel="stylesheet" href="/legal.css?v=20261229-v40">
+  <script src="/analytics.js"></script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "免费接入 DeepSeek / OpenAI / Ollama：零成本配置多平台 AI 文案改写",
+    "author": { "@type": "Organization", "name": "HIITUN" },
+    "publisher": { "@type": "Organization", "name": "HIITUN", "url": "https://media.hiitun.top/" },
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "mainEntityOfPage": "https://media.hiitun.top/guides/byok-deepseek-ollama.html"
+  }
+  </script>
+</head>
+<body>
+  <main class="page">
+    <nav class="topbar" aria-label="页面导航">
+      <a class="brand" href="/">← HIITUN 多账号运营</a>
+      <div class="topbar-right">
+        <a href="/guides/">全部指南</a>
+        <a href="/#download">下载 v0.1.40</a>
+      </div>
+    </nav>
+    <article class="card">
+      <div class="breadcrumb"><a href="/">首页</a><span>/</span><a href="/guides/">使用指南</a><span>/</span><span>接入 DeepSeek / Ollama</span></div>
+      <h1>免费接入 DeepSeek / OpenAI / Ollama 教程</h1>
+      <p class="meta">分类：AI 零成本 · 适用版本：HIITUN Matrix v0.1.40 · 更新日期：2026-12-29</p>
+      <p class="intro">HIITUN Matrix 从 <code>v0.1.40</code> 起支持 <strong>BYOK（Bring Your Own Key）</strong>模式：你可以直接接入任意兼容 OpenAI <code>/chat/completions</code> 协议的第三方模型或本地 Ollama。<strong>不扣任何 HIITUN 积分，且 API Key 仅保存在本机数据库中，绝不上传至 HIITUN 服务器。</strong></p>
+
+      <h2>一、配置步骤</h2>
+      <ol>
+        <li>打开 HIITUN Matrix 桌面客户端，进入 <strong>「软件设置 → AI 设置」</strong>。</li>
+        <li>将 AI 模式切换为 <strong>「第三方 API（自有 Key）」</strong>。</li>
+        <li>从内置预设中选择对应服务商，填入你的 Base URL、模型名称和 API Key（本地 Ollama 可留空）。</li>
+        <li>保存后点击测试连接，确认通过即可在创作与自动运营中使用。</li>
+      </ol>
+
+      <h2>二、常用模型预设地址参考</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>服务商</th><th>Base URL</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>DeepSeek</td><td><code>https://api.deepseek.com</code></td><td>中文性价比极高，适合日常小红书/公众号/头条改写</td></tr>
+            <tr><td>OpenAI</td><td><code>https://api.openai.com</code></td><td>适合英文出海内容（X / Threads / YouTube）</td></tr>
+            <tr><td>智谱 GLM</td><td><code>https://open.bigmodel.cn/api/paas</code></td><td>国内访问稳定，支持多款高性价比模型</td></tr>
+            <tr><td>Moonshot Kimi</td><td><code>https://api.moonshot.cn</code></td><td>长文本摘要与改写体验出色</td></tr>
+            <tr><td>通义千问 Qwen</td><td><code>https://dashscope.aliyuncs.com/compatible-mode</code></td><td>阿里云百炼 OpenAI 兼容接口</td></tr>
+            <tr><td>本地 Ollama</td><td><code>http://127.0.0.1:11434/v1</code></td><td>完全离线免费运行，API Key 可留空</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>三、常见问题</h2>
+      <div class="faq-item">
+        <h3>使用自有 API Key 会扣除 HIITUN 积分吗？</h3>
+        <p>不会。切换到「第三方 API（自有 Key）」后，调用费用仅由你选择的模型服务商按量计费（本地 Ollama 则完全免费），HIITUN 零抽成、零扣积分。</p>
+      </div>
+      <div class="faq-item">
+        <h3>我的 API Key 安全吗？</h3>
+        <p>Key 仅保存在你的电脑本地设置中，请求直接从你的设备发往目标 AI 服务商，不会经过 HIITUN 服务器。</p>
+      </div>
+
+      <div class="cta-box">
+        <div>
+          <strong>零成本搭建你的 AI 内容分发工作台</strong>
+          <span>下载 HIITUN Matrix v0.1.40，立即连接 DeepSeek / Ollama</span>
+        </div>
+        <a class="cta-btn" href="/#download">免费下载桌面端 ↓</a>
+      </div>
+
+      <h2>延伸阅读</h2>
+      <div class="related-links">
+        <a href="/guides/multi-platform-sync.html">→ 16 平台一键同步发布教程</a>
+        <a href="/guides/multi-account-isolation.html">→ 多账号隔离防关联原理</a>
+        <a href="/sponsor">→ 觉得好用？自愿支持作者</a>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

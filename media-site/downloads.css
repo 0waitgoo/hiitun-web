@@ -99,3 +99,17 @@
   .download-mirror-actions { flex-direction: column; align-items: stretch; }
   .download-code { text-align: center; }
 }
+.language-toggle-link { text-decoration: none; }
+.home-guides-strip { padding-top: 20px; }
+.home-guide-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.home-guide-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--mint-border);
+  box-shadow: var(--shadow-hover);
+}

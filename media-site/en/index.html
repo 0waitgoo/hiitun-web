@@ -35,11 +35,11 @@
   <script src="/theme-init.js"></script>
   <script src="/analytics.js"></script>
   <script defer src="/_vercel/insights/script.js"></script>
-  <link rel="stylesheet" href="/styles.css?v=20261225-v40">
-  <link rel="stylesheet" href="/account.css?v=20261225-v40">
-  <link rel="stylesheet" href="/downloads.css?v=20261225-v40">
-  <script>try{localStorage.setItem('hiitun-site-language','en')}catch(e){}</script>
-  <script src="/app.js?v=20261225-v40" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261229-v40">
+  <link rel="stylesheet" href="/account.css?v=20261229-v40">
+  <link rel="stylesheet" href="/downloads.css?v=20261229-v40">
+  <script src="/en-init.js?v=20261229-v40"></script>
+  <script src="/app.js?v=20261229-v40" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -156,14 +156,14 @@
         <a href="#product-preview">Software interface</a>
         <a href="#platforms">Platform support</a>
         <a href="#workflow">How It Works</a>
-        <a href="#privacy">Data & Privacy</a>
+        <a href="/en/guides/">Guides</a>
         <a href="#plans">Free &amp; Support</a>
         <a href="/en/sponsor">☕ Support</a>
         <a href="#download">Downloads</a>
         <a class="nav-cta" href="/account.html">Log in <span aria-hidden="true">→</span></a>
         <div class="nav-tools" aria-label="Site display settings">
           <button class="utility-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="utility-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
-          <a class="utility-toggle language-toggle" href="/?lang=zh" style="text-decoration:none" aria-label="Switch language to Chinese" title="Switch language to Chinese"><span class="language-label">中文</span></a>
+          <a class="utility-toggle language-toggle language-toggle-link" href="/?lang=zh" aria-label="Switch language to Chinese" title="Switch language to Chinese"><span class="language-label">中文</span></a>
         </div>
       </nav>
     </div>
@@ -179,7 +179,7 @@
           <a class="button button-primary" id="hero-download-cta" href="#download">Download desktop app <span aria-hidden="true">↓</span></a>
           <a class="button button-quiet" href="#product-preview">▶ Try live</a>
         </div>
-        <p class="hero-trust-note"><i aria-hidden="true"></i><span>From $0 · No card required · Windows & Mac</span></p>
+        <p class="hero-trust-note"><i aria-hidden="true"></i><span>Free forever · BYOK AI API · Windows & Mac</span></p>
         <div class="hero-facts" aria-label="Product highlights">
           <div><strong>16 platforms</strong><span>CN & Global</span></div>
           <div><strong>Keep-alive</strong><span>Stay signed in</span></div>
@@ -205,7 +205,7 @@
             <div class="workspace-content">
               <div class="workspace-heading"><div><span class="workspace-overline">MATRIX DISTRIBUTION</span><h2>One-click multi-publish</h2></div><span class="period-pill">Healthy <b>⌄</b></span></div>
               <div class="metric-row">
-                <article class="metric-card"><span>Online accounts</span><strong>13 <small>/ 50</small></strong><div class="metric-track progress-80"><i></i></div></article>
+                <article class="metric-card"><span>Online accounts</span><strong>13 <small>/ 999</small></strong><div class="metric-track progress-80"><i></i></div></article>
                 <article class="metric-card"><span>Workspace profiles</span><strong>06 <small>/ 08</small></strong><div class="metric-track violet progress-100"><i></i></div></article>
                 <article class="metric-card"><span>Local assets</span><strong>14</strong><span class="metric-caption">Saved on this device</span></article>
               </div>
@@ -246,7 +246,7 @@
         <article class="compare-card compare-card-after">
           <div class="compare-head"><h3>HIITUN Matrix</h3><span class="compare-badge">~3 min / post</span></div>
           <ul class="compare-list">
-            <li><i>✓</i>Up to 50 isolated keep-alive accounts</li>
+            <li><i>✓</i>Up to 999 isolated keep-alive accounts</li>
             <li><i>✓</i>One-click AI adaptation per channel</li>
             <li><i>✓</i>Separate manual & auto publishing queues</li>
           </ul>
@@ -267,7 +267,7 @@
         <div class="platform-showcase-group">
           <div class="platform-group-heading">
             <div><span class="platform-group-kicker">DOMESTIC PLATFORMS</span><h3>Chinese platforms</h3></div>
-            <span class="platform-group-count">10 platforms</span>
+            <span class="platform-group-count">9 platforms</span>
           </div>
           <div class="platform-logo-grid" aria-label="中国平台">
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/douyin.svg" alt="Douyin"><span>Douyin</span><small>Douyin</small></a>
@@ -277,7 +277,6 @@
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/weibo.svg" alt="Weibo"><span>Weibo</span><small>Weibo</small></a>
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/bilibili.svg" alt="Bilibili"><span>Bilibili</span><small>Bilibili</small></a>
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/toutiao.svg" alt="Toutiao"><span>Toutiao</span><small>Toutiao</small></a>
-            <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/zhihu.svg" alt="Zhihu"><span>Zhihu</span><small>Zhihu</small></a>
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/kuaishou.svg" alt="Kuaishou"><span>Kuaishou</span><small>Kuaishou</small></a>
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/sohu.svg" alt="Sohu Follow"><span>Sohu Follow</span><small>Sohu Follow</small></a>
           </div>
@@ -286,12 +285,13 @@
         <div class="platform-showcase-group">
           <div class="platform-group-heading">
             <div><span class="platform-group-kicker">GLOBAL PLATFORMS</span><h3>Global platforms</h3></div>
-            <span class="platform-group-count">6 platforms</span>
+            <span class="platform-group-count">7 platforms</span>
           </div>
           <div class="platform-logo-grid platform-logo-grid-global" aria-label="全球平台">
             <a class="platform-logo-card" href="#product-preview"><img class="theme-logo-light" src="/assets/platforms/x.svg" alt="X"><img class="theme-logo-dark" src="/assets/platforms/x-dark.svg" alt=""><span>X</span><small>Formerly Twitter</small></a>
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/facebook.svg" alt="Facebook"><span>Facebook</span><small>Facebook</small></a>
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/instagram.svg" alt="Instagram"><span>Instagram</span><small>Instagram</small></a>
+            <a class="platform-logo-card" href="#product-preview"><img class="theme-logo-light" src="/assets/platforms/threads.svg" alt="Threads"><img class="theme-logo-dark" src="/assets/platforms/threads-dark.svg" alt=""><span>Threads</span><small>Threads</small></a>
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/youtube.svg" alt="YouTube"><span>YouTube</span><small>YouTube</small></a>
             <a class="platform-logo-card" href="#product-preview"><img class="theme-logo-light" src="/assets/platforms/tiktok.svg" alt="TikTok"><img class="theme-logo-dark" src="/assets/platforms/tiktok-dark.svg" alt=""><span>TikTok</span><small>TikTok</small></a>
             <a class="platform-logo-card" href="#product-preview"><img src="/assets/platforms/telegram.svg" alt="Telegram"><span>Telegram</span><small>Telegram</small></a>
@@ -397,9 +397,9 @@
       <div class="page-width section">
         <div class="section-heading workflow-heading"><div><p class="eyebrow">KEY ADVANTAGES</p><h2 id="workflow-title">Three edges,<br><span>save hours daily.</span></h2></div><p>Fewer switches, more output.</p></div>
         <div class="workflow-grid">
-          <article class="workflow-step"><span class="step-number">01</span><div class="step-icon step-icon-one" aria-hidden="true"><span>⌘</span></div><h3>Isolated keep-alive</h3><p>Run multiple accounts per platform without constant re-login.</p><span class="step-foot">Up to 50 accounts</span></article>
+          <article class="workflow-step"><span class="step-number">01</span><div class="step-icon step-icon-one" aria-hidden="true"><span>⌘</span></div><h3>Isolated keep-alive</h3><p>Run multiple accounts per platform without constant re-login.</p><span class="step-foot">Free · Up to 999 accounts</span></article>
           <article class="workflow-step"><span class="step-number">02</span><div class="step-icon step-icon-two" aria-hidden="true"><span>✎</span></div><h3>Manual + AI dual track</h3><p>One-click manual batch publish or scheduled AI queues.</p><span class="step-foot">Images · Video · Text</span></article>
-          <article class="workflow-step"><span class="step-number">03</span><div class="step-icon step-icon-three" aria-hidden="true"><span>↗</span></div><h3>CN & Global in one</h3><p>10 Chinese platforms + 6 global platforms under one UI.</p><span class="step-foot">16 channels total</span></article>
+          <article class="workflow-step"><span class="step-number">03</span><div class="step-icon step-icon-three" aria-hidden="true"><span>↗</span></div><h3>CN & Global in one</h3><p>9 Chinese platforms + 7 global platforms under one UI.</p><span class="step-foot">16 channels total</span></article>
         </div>
       </div>
     </section>
@@ -515,7 +515,7 @@
   <footer class="site-footer">
     <div class="page-width footer-main">
       <div class="footer-brand-block"><a class="brand" href="#top" aria-label="HIITUN 多账号运营首页"><img src="/assets/hiitun-media-logo.svg" alt="HIITUN"><span class="brand-divider" aria-hidden="true"></span><span class="brand-name">Multi-Account Operations</span></a><p>Multi-platform operations, together.</p></div>
-      <div class="footer-links"><div><span class="footer-label">Explore</span><a href="#product-preview">Software interface</a><a href="#platforms">Platform support</a><a href="#plans">Free &amp; Support</a><a href="/en/sponsor">Support the Author</a><a href="https://github.com/0waitgoo/hiitun-matrix" target="_blank" rel="noopener noreferrer">GitHub Releases</a><a href="#faq">FAQ</a></div><div><span class="footer-label">Contact</span><span class="footer-contact-inline">WeChat: <b>waitgoo</b></span><a href="mailto:379941321@qq.com">379941321@qq.com</a></div><div><span class="footer-label">Legal & Privacy</span><a href="/terms.html">Terms of Service (Chinese)</a><a href="/terms-en.html" lang="en">Terms of Service (English)</a><a href="/privacy-policy.html">Privacy Policy (Chinese)</a><a href="/privacy-policy-en.html" lang="en">Privacy Policy (English)</a></div></div>
+      <div class="footer-links"><div><span class="footer-label">Explore</span><a href="#product-preview">Software interface</a><a href="#platforms">Platform support</a><a href="/en/guides/">Guides &amp; Docs</a><a href="/guides/changelog.html">Changelog</a><a href="#plans">Free &amp; Support</a><a href="/en/sponsor">Support the Author</a><a href="https://github.com/0waitgoo/hiitun-matrix" target="_blank" rel="noopener noreferrer">GitHub Releases</a><a href="#faq">FAQ</a></div><div><span class="footer-label">Contact</span><span class="footer-contact-inline">WeChat: <b>waitgoo</b></span><a href="mailto:379941321@qq.com">379941321@qq.com</a></div><div><span class="footer-label">Legal & Privacy</span><a href="/terms.html">Terms of Service (Chinese)</a><a href="/terms-en.html" lang="en">Terms of Service (English)</a><a href="/privacy-policy.html">Privacy Policy (Chinese)</a><a href="/privacy-policy-en.html" lang="en">Privacy Policy (English)</a></div></div>
     </div>
     <div class="footer-bottom page-width"><div><span>© <span data-current-year>2026</span> HIITUN</span><span class="footer-separator">·</span><span>佛山市南海区合豚互联网服务部</span></div><div><a href="tel:+8615813327359">+86 158 1332 7359</a><span class="footer-separator">·</span><a href="mailto:support@hiitun.com">support@hiitun.com</a><span class="footer-separator">·</span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">Guangdong ICP filings 2024198509-5 / 2024198509-6</a></div></div>
   </footer>
